@@ -1,0 +1,289 @@
+model,seed,drug,test_only_acc
+cytobridge_full,11,(+)-JQ1,0.08333333333333333
+cytobridge_full,11,Alendronate sodium trihydrate,0.7777777777777777
+cytobridge_full,11,Aminoglutethimide,0.4444444444444444
+cytobridge_full,11,Andarine,0.5
+cytobridge_full,11,Azacitidine,0.5416666666666666
+cytobridge_full,11,Busulfan,0.5555555555555555
+cytobridge_full,11,CYC116,0.7916666666666666
+cytobridge_full,11,Curcumin,0.6041666666666666
+cytobridge_full,11,FLLL32,0.5833333333333334
+cytobridge_full,11,GSK-LSD1 2HCl,0.5666666666666668
+cytobridge_full,11,Givinostat (ITF2357),0.7000000000000001
+cytobridge_full,11,Iniparib (BSI-201),0.5
+cytobridge_full,11,JNJ-26854165 (Serdemetan),0.8333333333333334
+cytobridge_full,11,Lomustine,0.3958333333333333
+cytobridge_full,11,M344,0.8666666666666666
+cytobridge_full,11,MK-0752,0.5208333333333334
+cytobridge_full,11,PF-3845,0.25
+cytobridge_full,11,Resminostat,0.4666666666666666
+cytobridge_full,11,SL-327,0.5208333333333334
+cytobridge_full,11,SRT2104 (GSK2245840),0.75
+cytobridge_full,11,Tacedinaline (CI994),0.36666666666666664
+cytobridge_full,11,"Temsirolimus (CCI-779, NSC 683864)",0.2916666666666667
+cytobridge_full,11,Thalidomide,0.5416666666666666
+cytobridge_full,11,Tubastatin A HCl,0.5
+cytobridge_full,23,(+)-JQ1,0.125
+cytobridge_full,23,Alendronate sodium trihydrate,0.7777777777777777
+cytobridge_full,23,Aminoglutethimide,0.38888888888888884
+cytobridge_full,23,Andarine,0.4444444444444444
+cytobridge_full,23,Azacitidine,0.5416666666666666
+cytobridge_full,23,Busulfan,0.4444444444444444
+cytobridge_full,23,CYC116,0.8125
+cytobridge_full,23,Curcumin,0.6666666666666666
+cytobridge_full,23,FLLL32,0.625
+cytobridge_full,23,GSK-LSD1 2HCl,0.6666666666666666
+cytobridge_full,23,Givinostat (ITF2357),0.7999999999999999
+cytobridge_full,23,Iniparib (BSI-201),0.4583333333333333
+cytobridge_full,23,JNJ-26854165 (Serdemetan),0.6458333333333334
+cytobridge_full,23,Lomustine,0.3958333333333333
+cytobridge_full,23,M344,0.8666666666666666
+cytobridge_full,23,MK-0752,0.5
+cytobridge_full,23,PF-3845,0.3333333333333333
+cytobridge_full,23,Resminostat,0.39999999999999997
+cytobridge_full,23,SL-327,0.5208333333333334
+cytobridge_full,23,SRT2104 (GSK2245840),0.75
+cytobridge_full,23,Tacedinaline (CI994),0.26666666666666666
+cytobridge_full,23,"Temsirolimus (CCI-779, NSC 683864)",0.16666666666666666
+cytobridge_full,23,Thalidomide,0.5416666666666666
+cytobridge_full,23,Tubastatin A HCl,0.7666666666666666
+cytobridge_full,42,(+)-JQ1,0.125
+cytobridge_full,42,Alendronate sodium trihydrate,0.7222222222222222
+cytobridge_full,42,Aminoglutethimide,0.38888888888888884
+cytobridge_full,42,Andarine,0.5
+cytobridge_full,42,Azacitidine,0.5416666666666666
+cytobridge_full,42,Busulfan,0.3888888888888889
+cytobridge_full,42,CYC116,0.8125
+cytobridge_full,42,Curcumin,0.6458333333333334
+cytobridge_full,42,FLLL32,0.6666666666666666
+cytobridge_full,42,GSK-LSD1 2HCl,0.7333333333333334
+cytobridge_full,42,Givinostat (ITF2357),0.3333333333333333
+cytobridge_full,42,Iniparib (BSI-201),0.4166666666666667
+cytobridge_full,42,JNJ-26854165 (Serdemetan),0.6458333333333334
+cytobridge_full,42,Lomustine,0.3541666666666667
+cytobridge_full,42,M344,0.8333333333333334
+cytobridge_full,42,MK-0752,0.4583333333333333
+cytobridge_full,42,PF-3845,0.3333333333333333
+cytobridge_full,42,Resminostat,0.36666666666666664
+cytobridge_full,42,SL-327,0.5416666666666666
+cytobridge_full,42,SRT2104 (GSK2245840),0.7916666666666666
+cytobridge_full,42,Tacedinaline (CI994),0.5
+cytobridge_full,42,"Temsirolimus (CCI-779, NSC 683864)",0.1875
+cytobridge_full,42,Thalidomide,0.5625
+cytobridge_full,42,Tubastatin A HCl,0.9666666666666667
+cytobridge_full,67,(+)-JQ1,0.16666666666666666
+cytobridge_full,67,Alendronate sodium trihydrate,0.7777777777777777
+cytobridge_full,67,Aminoglutethimide,0.4444444444444444
+cytobridge_full,67,Andarine,0.5555555555555556
+cytobridge_full,67,Azacitidine,0.5416666666666666
+cytobridge_full,67,Busulfan,0.27777777777777773
+cytobridge_full,67,CYC116,0.7916666666666666
+cytobridge_full,67,Curcumin,0.6041666666666666
+cytobridge_full,67,FLLL32,0.625
+cytobridge_full,67,GSK-LSD1 2HCl,0.6666666666666666
+cytobridge_full,67,Givinostat (ITF2357),0.9
+cytobridge_full,67,Iniparib (BSI-201),0.5
+cytobridge_full,67,JNJ-26854165 (Serdemetan),0.625
+cytobridge_full,67,Lomustine,0.3958333333333333
+cytobridge_full,67,M344,0.8666666666666666
+cytobridge_full,67,MK-0752,0.4583333333333333
+cytobridge_full,67,PF-3845,0.3333333333333333
+cytobridge_full,67,Resminostat,0.5666666666666667
+cytobridge_full,67,SL-327,0.5416666666666666
+cytobridge_full,67,SRT2104 (GSK2245840),0.75
+cytobridge_full,67,Tacedinaline (CI994),0.2333333333333333
+cytobridge_full,67,"Temsirolimus (CCI-779, NSC 683864)",0.20833333333333334
+cytobridge_full,67,Thalidomide,0.5416666666666666
+cytobridge_full,67,Tubastatin A HCl,0.9333333333333332
+cytobridge_full,101,(+)-JQ1,0.20833333333333334
+cytobridge_full,101,Alendronate sodium trihydrate,0.7222222222222222
+cytobridge_full,101,Aminoglutethimide,0.4444444444444444
+cytobridge_full,101,Andarine,0.5
+cytobridge_full,101,Azacitidine,0.5833333333333334
+cytobridge_full,101,Busulfan,0.3333333333333333
+cytobridge_full,101,CYC116,0.7916666666666666
+cytobridge_full,101,Curcumin,0.625
+cytobridge_full,101,FLLL32,0.5416666666666666
+cytobridge_full,101,GSK-LSD1 2HCl,0.6666666666666666
+cytobridge_full,101,Givinostat (ITF2357),0.6999999999999998
+cytobridge_full,101,Iniparib (BSI-201),0.4583333333333333
+cytobridge_full,101,JNJ-26854165 (Serdemetan),0.6666666666666666
+cytobridge_full,101,Lomustine,0.3958333333333333
+cytobridge_full,101,M344,0.8666666666666666
+cytobridge_full,101,MK-0752,0.4791666666666667
+cytobridge_full,101,PF-3845,0.3541666666666667
+cytobridge_full,101,Resminostat,0.5666666666666668
+cytobridge_full,101,SL-327,0.5416666666666666
+cytobridge_full,101,SRT2104 (GSK2245840),0.7083333333333334
+cytobridge_full,101,Tacedinaline (CI994),0.3
+cytobridge_full,101,"Temsirolimus (CCI-779, NSC 683864)",0.14583333333333334
+cytobridge_full,101,Thalidomide,0.5416666666666666
+cytobridge_full,101,Tubastatin A HCl,0.9666666666666667
+trained_random,11,(+)-JQ1,0.2916666666666667
+trained_random,11,Alendronate sodium trihydrate,0.7777777777777777
+trained_random,11,Aminoglutethimide,0.38888888888888884
+trained_random,11,Andarine,0.4444444444444444
+trained_random,11,Azacitidine,0.4583333333333333
+trained_random,11,Busulfan,0.611111111111111
+trained_random,11,CYC116,0.7291666666666666
+trained_random,11,Curcumin,0.5208333333333334
+trained_random,11,FLLL32,0.5833333333333334
+trained_random,11,GSK-LSD1 2HCl,0.7666666666666666
+trained_random,11,Givinostat (ITF2357),0.03333333333333333
+trained_random,11,Iniparib (BSI-201),0.5416666666666666
+trained_random,11,JNJ-26854165 (Serdemetan),0.5625
+trained_random,11,Lomustine,0.4791666666666667
+trained_random,11,M344,0.3
+trained_random,11,MK-0752,0.5
+trained_random,11,PF-3845,0.3125
+trained_random,11,Resminostat,0.5
+trained_random,11,SL-327,0.5
+trained_random,11,SRT2104 (GSK2245840),0.75
+trained_random,11,Tacedinaline (CI994),0.6333333333333334
+trained_random,11,"Temsirolimus (CCI-779, NSC 683864)",0.14583333333333334
+trained_random,11,Thalidomide,0.5208333333333334
+trained_random,11,Tubastatin A HCl,0.9666666666666667
+trained_random,23,(+)-JQ1,0.25
+trained_random,23,Alendronate sodium trihydrate,0.7777777777777777
+trained_random,23,Aminoglutethimide,0.3333333333333333
+trained_random,23,Andarine,0.5
+trained_random,23,Azacitidine,0.375
+trained_random,23,Busulfan,0.5
+trained_random,23,CYC116,0.7916666666666666
+trained_random,23,Curcumin,0.6666666666666666
+trained_random,23,FLLL32,0.4583333333333333
+trained_random,23,GSK-LSD1 2HCl,0.7333333333333334
+trained_random,23,Givinostat (ITF2357),0.0
+trained_random,23,Iniparib (BSI-201),0.4583333333333333
+trained_random,23,JNJ-26854165 (Serdemetan),0.5625
+trained_random,23,Lomustine,0.4166666666666667
+trained_random,23,M344,0.3333333333333333
+trained_random,23,MK-0752,0.5
+trained_random,23,PF-3845,0.3541666666666667
+trained_random,23,Resminostat,0.39999999999999997
+trained_random,23,SL-327,0.5
+trained_random,23,SRT2104 (GSK2245840),0.7083333333333334
+trained_random,23,Tacedinaline (CI994),0.6333333333333334
+trained_random,23,"Temsirolimus (CCI-779, NSC 683864)",0.16666666666666666
+trained_random,23,Thalidomide,0.5208333333333334
+trained_random,23,Tubastatin A HCl,0.9666666666666667
+trained_random,42,(+)-JQ1,0.16666666666666666
+trained_random,42,Alendronate sodium trihydrate,0.7777777777777777
+trained_random,42,Aminoglutethimide,0.3333333333333333
+trained_random,42,Andarine,0.4444444444444444
+trained_random,42,Azacitidine,0.4583333333333333
+trained_random,42,Busulfan,0.6666666666666666
+trained_random,42,CYC116,0.875
+trained_random,42,Curcumin,0.6458333333333334
+trained_random,42,FLLL32,0.5833333333333334
+trained_random,42,GSK-LSD1 2HCl,0.7333333333333334
+trained_random,42,Givinostat (ITF2357),0.06666666666666667
+trained_random,42,Iniparib (BSI-201),0.4583333333333333
+trained_random,42,JNJ-26854165 (Serdemetan),0.625
+trained_random,42,Lomustine,0.4166666666666667
+trained_random,42,M344,0.26666666666666666
+trained_random,42,MK-0752,0.5
+trained_random,42,PF-3845,0.3541666666666667
+trained_random,42,Resminostat,0.5
+trained_random,42,SL-327,0.5416666666666666
+trained_random,42,SRT2104 (GSK2245840),0.7083333333333334
+trained_random,42,Tacedinaline (CI994),0.6333333333333333
+trained_random,42,"Temsirolimus (CCI-779, NSC 683864)",0.16666666666666666
+trained_random,42,Thalidomide,0.5208333333333334
+trained_random,42,Tubastatin A HCl,0.9666666666666667
+trained_random,67,(+)-JQ1,0.125
+trained_random,67,Alendronate sodium trihydrate,0.7777777777777777
+trained_random,67,Aminoglutethimide,0.38888888888888884
+trained_random,67,Andarine,0.5555555555555556
+trained_random,67,Azacitidine,0.5416666666666666
+trained_random,67,Busulfan,0.38888888888888884
+trained_random,67,CYC116,0.7916666666666666
+trained_random,67,Curcumin,0.6666666666666666
+trained_random,67,FLLL32,0.5416666666666666
+trained_random,67,GSK-LSD1 2HCl,0.7333333333333334
+trained_random,67,Givinostat (ITF2357),0.06666666666666667
+trained_random,67,Iniparib (BSI-201),0.4583333333333333
+trained_random,67,JNJ-26854165 (Serdemetan),0.5833333333333334
+trained_random,67,Lomustine,0.4583333333333333
+trained_random,67,M344,0.3333333333333333
+trained_random,67,MK-0752,0.4583333333333333
+trained_random,67,PF-3845,0.3541666666666667
+trained_random,67,Resminostat,0.3333333333333333
+trained_random,67,SL-327,0.5208333333333334
+trained_random,67,SRT2104 (GSK2245840),0.7083333333333334
+trained_random,67,Tacedinaline (CI994),0.6333333333333333
+trained_random,67,"Temsirolimus (CCI-779, NSC 683864)",0.1875
+trained_random,67,Thalidomide,0.4791666666666667
+trained_random,67,Tubastatin A HCl,0.9666666666666667
+trained_random,101,(+)-JQ1,0.20833333333333334
+trained_random,101,Alendronate sodium trihydrate,0.7777777777777777
+trained_random,101,Aminoglutethimide,0.38888888888888884
+trained_random,101,Andarine,0.4444444444444444
+trained_random,101,Azacitidine,0.4583333333333333
+trained_random,101,Busulfan,0.5
+trained_random,101,CYC116,0.7916666666666666
+trained_random,101,Curcumin,0.625
+trained_random,101,FLLL32,0.5
+trained_random,101,GSK-LSD1 2HCl,0.46666666666666673
+trained_random,101,Givinostat (ITF2357),0.03333333333333333
+trained_random,101,Iniparib (BSI-201),0.5
+trained_random,101,JNJ-26854165 (Serdemetan),0.6458333333333334
+trained_random,101,Lomustine,0.3541666666666667
+trained_random,101,M344,0.3333333333333333
+trained_random,101,MK-0752,0.4583333333333333
+trained_random,101,PF-3845,0.3541666666666667
+trained_random,101,Resminostat,0.36666666666666664
+trained_random,101,SL-327,0.5416666666666666
+trained_random,101,SRT2104 (GSK2245840),0.7083333333333334
+trained_random,101,Tacedinaline (CI994),0.6
+trained_random,101,"Temsirolimus (CCI-779, NSC 683864)",0.14583333333333334
+trained_random,101,Thalidomide,0.5416666666666666
+trained_random,101,Tubastatin A HCl,0.9666666666666667
+ridge,NA_single,(+)-JQ1,0.875
+ridge,NA_single,Alendronate sodium trihydrate,0.6666666666666666
+ridge,NA_single,Aminoglutethimide,0.4444444444444444
+ridge,NA_single,Andarine,0.3333333333333333
+ridge,NA_single,Azacitidine,0.5
+ridge,NA_single,Busulfan,0.5
+ridge,NA_single,CYC116,0.625
+ridge,NA_single,Curcumin,0.3541666666666667
+ridge,NA_single,FLLL32,0.5
+ridge,NA_single,GSK-LSD1 2HCl,0.16666666666666666
+ridge,NA_single,Givinostat (ITF2357),0.9666666666666667
+ridge,NA_single,Iniparib (BSI-201),0.25
+ridge,NA_single,JNJ-26854165 (Serdemetan),0.9583333333333334
+ridge,NA_single,Lomustine,0.5
+ridge,NA_single,M344,0.7666666666666666
+ridge,NA_single,MK-0752,0.2708333333333333
+ridge,NA_single,PF-3845,0.3333333333333333
+ridge,NA_single,Resminostat,0.6666666666666666
+ridge,NA_single,SL-327,0.3125
+ridge,NA_single,SRT2104 (GSK2245840),0.2916666666666667
+ridge,NA_single,Tacedinaline (CI994),0.39999999999999997
+ridge,NA_single,"Temsirolimus (CCI-779, NSC 683864)",0.4791666666666667
+ridge,NA_single,Thalidomide,0.4791666666666667
+ridge,NA_single,Tubastatin A HCl,0.16666666666666666
+contextmean,NA_single,(+)-JQ1,1.0
+contextmean,NA_single,Alendronate sodium trihydrate,0.6666666666666666
+contextmean,NA_single,Aminoglutethimide,0.5555555555555556
+contextmean,NA_single,Andarine,0.3333333333333333
+contextmean,NA_single,Azacitidine,0.375
+contextmean,NA_single,Busulfan,0.4444444444444444
+contextmean,NA_single,CYC116,0.4166666666666667
+contextmean,NA_single,Curcumin,0.4166666666666667
+contextmean,NA_single,FLLL32,0.6666666666666666
+contextmean,NA_single,GSK-LSD1 2HCl,0.03333333333333333
+contextmean,NA_single,Givinostat (ITF2357),0.8333333333333334
+contextmean,NA_single,Iniparib (BSI-201),0.20833333333333334
+contextmean,NA_single,JNJ-26854165 (Serdemetan),0.9791666666666666
+contextmean,NA_single,Lomustine,0.4791666666666667
+contextmean,NA_single,M344,0.7333333333333334
+contextmean,NA_single,MK-0752,0.4583333333333333
+contextmean,NA_single,PF-3845,0.375
+contextmean,NA_single,Resminostat,0.8333333333333334
+contextmean,NA_single,SL-327,0.5208333333333334
+contextmean,NA_single,SRT2104 (GSK2245840),0.25
+contextmean,NA_single,Tacedinaline (CI994),0.3333333333333333
+contextmean,NA_single,"Temsirolimus (CCI-779, NSC 683864)",0.5416666666666666
+contextmean,NA_single,Thalidomide,0.3125
+contextmean,NA_single,Tubastatin A HCl,0.2333333333333333

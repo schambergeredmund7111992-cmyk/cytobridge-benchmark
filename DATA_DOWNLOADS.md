@@ -6,6 +6,12 @@ This repository contains only source code (~30K lines). Large binary files — d
 pretrained checkpoints, cached embeddings, trained model weights, and experiment results —
 are distributed via Google Drive and Zenodo.
 
+## Current evaluation replay
+
+The current code, benchmark targets, frozen results and plotting sources are in [evaluation_replay/](evaluation_replay/). Three prediction downloads are available under [evaluation-replay-20261212](https://github.com/schambergeredmund7111992-cmyk/cytobridge-benchmark/releases/tag/evaluation-replay-20261212). Run `python run_all.py --out replayed` there after extracting the prediction assets. This covers the human-only six-model sci-Plex evaluation and the bounded four-model Tahoe check; it requires no GPU or retraining.
+
+The older workflows and release_asoc/ below retain their historical protocols and results. They do not replace this version's protocol or numeric references.
+
 ## Google Drive (recommended for large datasets)
 
 All binary artifacts live in one shared folder:
@@ -90,9 +96,9 @@ python -m data.combine_fit_splits \
   --out data/processed/tahoe_accept/fit
 ```
 
-### Results (regenerate paper figures)
+### Results (regenerate legacy plots)
 
-The paper figures are in [`release_asoc/figures/`](release_asoc/figures/); every
+The legacy plots are in [`release_asoc/figures/`](release_asoc/figures/); every
 reported number is reproduced by one command (no downloads beyond this
 repository):
 
@@ -102,7 +108,7 @@ python reproduce.py
 ```
 
 `reproduce.py` reads the frozen split and the stored predictions and prints a
-PAPER vs RECOMPUTED verdict per row; the per-cell treated/control counts and
+reference-comparison verdict per row; the per-cell treated/control counts and
 the gene order it needs are shipped inside `release_asoc/`.
 
 ## Compute environment

@@ -1,0 +1,1681 @@
+model,seed,item_index,drug,context,batch,score
+cytobridge_full,11,0,8-Hydroxyquinoline,CVCL_0023,plate4,0.3076923076923077
+cytobridge_full,11,1,8-Hydroxyquinoline,CVCL_0131,plate4,0.38461538461538464
+cytobridge_full,11,2,8-Hydroxyquinoline,CVCL_0293,plate4,1.0
+cytobridge_full,11,3,8-Hydroxyquinoline,CVCL_0399,plate4,0.23076923076923078
+cytobridge_full,11,4,8-Hydroxyquinoline,CVCL_0459,plate4,0.15384615384615385
+cytobridge_full,11,5,8-Hydroxyquinoline,CVCL_0480,plate4,0.3076923076923077
+cytobridge_full,11,6,8-Hydroxyquinoline,CVCL_0546,plate4,0.0
+cytobridge_full,11,7,8-Hydroxyquinoline,CVCL_1056,plate4,0.23076923076923078
+cytobridge_full,11,8,8-Hydroxyquinoline,CVCL_1285,plate4,0.15384615384615385
+cytobridge_full,11,9,8-Hydroxyquinoline,CVCL_1517,plate4,0.3076923076923077
+cytobridge_full,11,10,Aliskiren,CVCL_0023,plate4,1.0
+cytobridge_full,11,11,Aliskiren,CVCL_0131,plate4,0.6923076923076923
+cytobridge_full,11,12,Aliskiren,CVCL_0293,plate4,0.7692307692307693
+cytobridge_full,11,13,Aliskiren,CVCL_0399,plate4,1.0
+cytobridge_full,11,14,Aliskiren,CVCL_0459,plate4,0.46153846153846156
+cytobridge_full,11,15,Aliskiren,CVCL_0480,plate4,0.5384615384615384
+cytobridge_full,11,16,Aliskiren,CVCL_0546,plate4,0.3076923076923077
+cytobridge_full,11,17,Aliskiren,CVCL_1056,plate4,0.9230769230769231
+cytobridge_full,11,18,Aliskiren,CVCL_1285,plate4,0.3076923076923077
+cytobridge_full,11,19,Aliskiren,CVCL_1517,plate4,0.6153846153846154
+cytobridge_full,11,20,Baicalin,CVCL_0023,plate4,0.7692307692307693
+cytobridge_full,11,21,Baicalin,CVCL_0131,plate4,0.46153846153846156
+cytobridge_full,11,22,Baicalin,CVCL_0293,plate4,0.7692307692307693
+cytobridge_full,11,23,Baicalin,CVCL_0399,plate4,0.7692307692307693
+cytobridge_full,11,24,Baicalin,CVCL_0459,plate4,0.6153846153846154
+cytobridge_full,11,25,Baicalin,CVCL_0480,plate4,0.23076923076923078
+cytobridge_full,11,26,Baicalin,CVCL_0546,plate4,0.6153846153846154
+cytobridge_full,11,27,Baicalin,CVCL_1056,plate4,0.38461538461538464
+cytobridge_full,11,28,Baicalin,CVCL_1285,plate4,0.3076923076923077
+cytobridge_full,11,29,Baicalin,CVCL_1517,plate4,0.6153846153846154
+cytobridge_full,11,30,Busulfan,CVCL_0023,plate4,0.46153846153846156
+cytobridge_full,11,31,Busulfan,CVCL_0131,plate4,0.07692307692307693
+cytobridge_full,11,32,Busulfan,CVCL_0293,plate4,0.5384615384615384
+cytobridge_full,11,33,Busulfan,CVCL_0399,plate4,0.6153846153846154
+cytobridge_full,11,34,Busulfan,CVCL_0459,plate4,0.0
+cytobridge_full,11,35,Busulfan,CVCL_0480,plate4,0.15384615384615385
+cytobridge_full,11,36,Busulfan,CVCL_0546,plate4,0.46153846153846156
+cytobridge_full,11,37,Busulfan,CVCL_1056,plate4,0.46153846153846156
+cytobridge_full,11,38,Busulfan,CVCL_1285,plate4,0.46153846153846156
+cytobridge_full,11,39,Busulfan,CVCL_1517,plate4,0.15384615384615385
+cytobridge_full,11,40,Chlorhexidine (diacetate),CVCL_0023,plate4,0.23076923076923078
+cytobridge_full,11,41,Chlorhexidine (diacetate),CVCL_0131,plate4,0.0
+cytobridge_full,11,42,Chlorhexidine (diacetate),CVCL_0293,plate4,0.15384615384615385
+cytobridge_full,11,43,Chlorhexidine (diacetate),CVCL_0399,plate4,0.0
+cytobridge_full,11,44,Chlorhexidine (diacetate),CVCL_0459,plate4,0.38461538461538464
+cytobridge_full,11,45,Chlorhexidine (diacetate),CVCL_0480,plate4,0.07692307692307693
+cytobridge_full,11,46,Chlorhexidine (diacetate),CVCL_0546,plate4,0.38461538461538464
+cytobridge_full,11,47,Chlorhexidine (diacetate),CVCL_1056,plate4,0.0
+cytobridge_full,11,48,Chlorhexidine (diacetate),CVCL_1285,plate4,0.07692307692307693
+cytobridge_full,11,49,Chlorhexidine (diacetate),CVCL_1517,plate4,0.07692307692307693
+cytobridge_full,11,50,Fusidic acid,CVCL_0023,plate4,0.6153846153846154
+cytobridge_full,11,51,Fusidic acid,CVCL_0131,plate4,0.5384615384615384
+cytobridge_full,11,52,Fusidic acid,CVCL_0293,plate4,0.38461538461538464
+cytobridge_full,11,53,Fusidic acid,CVCL_0399,plate4,0.5384615384615384
+cytobridge_full,11,54,Fusidic acid,CVCL_0459,plate4,0.7692307692307693
+cytobridge_full,11,55,Fusidic acid,CVCL_0480,plate4,0.6153846153846154
+cytobridge_full,11,56,Fusidic acid,CVCL_0546,plate4,0.0
+cytobridge_full,11,57,Fusidic acid,CVCL_1056,plate4,0.5384615384615384
+cytobridge_full,11,58,Fusidic acid,CVCL_1285,plate4,0.7692307692307693
+cytobridge_full,11,59,Fusidic acid,CVCL_1517,plate4,0.7692307692307693
+cytobridge_full,11,60,Gallic acid,CVCL_0023,plate4,0.8461538461538461
+cytobridge_full,11,61,Gallic acid,CVCL_0131,plate4,0.9230769230769231
+cytobridge_full,11,62,Gallic acid,CVCL_0293,plate4,0.6923076923076923
+cytobridge_full,11,63,Gallic acid,CVCL_0399,plate4,0.3076923076923077
+cytobridge_full,11,64,Gallic acid,CVCL_0459,plate4,0.38461538461538464
+cytobridge_full,11,65,Gallic acid,CVCL_0480,plate4,0.6923076923076923
+cytobridge_full,11,66,Gallic acid,CVCL_0546,plate4,0.7692307692307693
+cytobridge_full,11,67,Gallic acid,CVCL_1056,plate4,0.7692307692307693
+cytobridge_full,11,68,Gallic acid,CVCL_1285,plate4,0.9230769230769231
+cytobridge_full,11,69,Gallic acid,CVCL_1517,plate4,0.8461538461538461
+cytobridge_full,11,70,Idarubicin (hydrochloride),CVCL_0023,plate4,0.38461538461538464
+cytobridge_full,11,71,Idarubicin (hydrochloride),CVCL_0131,plate4,0.6153846153846154
+cytobridge_full,11,72,Idarubicin (hydrochloride),CVCL_0293,plate4,0.9230769230769231
+cytobridge_full,11,73,Idarubicin (hydrochloride),CVCL_0399,plate4,0.15384615384615385
+cytobridge_full,11,74,Idarubicin (hydrochloride),CVCL_0459,plate4,1.0
+cytobridge_full,11,75,Idarubicin (hydrochloride),CVCL_0480,plate4,1.0
+cytobridge_full,11,76,Idarubicin (hydrochloride),CVCL_0546,plate4,0.8461538461538461
+cytobridge_full,11,77,Idarubicin (hydrochloride),CVCL_1056,plate4,0.6923076923076923
+cytobridge_full,11,78,Idarubicin (hydrochloride),CVCL_1285,plate4,0.8461538461538461
+cytobridge_full,11,79,Idarubicin (hydrochloride),CVCL_1517,plate4,1.0
+cytobridge_full,11,80,Larotrectinib,CVCL_0023,plate4,0.9230769230769231
+cytobridge_full,11,81,Larotrectinib,CVCL_0131,plate4,1.0
+cytobridge_full,11,82,Larotrectinib,CVCL_0293,plate4,0.6153846153846154
+cytobridge_full,11,83,Larotrectinib,CVCL_0399,plate4,0.6923076923076923
+cytobridge_full,11,84,Larotrectinib,CVCL_0459,plate4,0.23076923076923078
+cytobridge_full,11,85,Larotrectinib,CVCL_0480,plate4,0.9230769230769231
+cytobridge_full,11,86,Larotrectinib,CVCL_0546,plate4,1.0
+cytobridge_full,11,87,Larotrectinib,CVCL_1056,plate4,1.0
+cytobridge_full,11,88,Larotrectinib,CVCL_1285,plate4,1.0
+cytobridge_full,11,89,Larotrectinib,CVCL_1517,plate4,0.9230769230769231
+cytobridge_full,11,90,Lenalidomide (hemihydrate),CVCL_0023,plate4,0.0
+cytobridge_full,11,91,Lenalidomide (hemihydrate),CVCL_0131,plate4,0.23076923076923078
+cytobridge_full,11,92,Lenalidomide (hemihydrate),CVCL_0293,plate4,0.07692307692307693
+cytobridge_full,11,93,Lenalidomide (hemihydrate),CVCL_0399,plate4,0.46153846153846156
+cytobridge_full,11,94,Lenalidomide (hemihydrate),CVCL_0459,plate4,0.0
+cytobridge_full,11,95,Lenalidomide (hemihydrate),CVCL_0480,plate4,0.0
+cytobridge_full,11,96,Lenalidomide (hemihydrate),CVCL_0546,plate4,0.15384615384615385
+cytobridge_full,11,97,Lenalidomide (hemihydrate),CVCL_1056,plate4,0.07692307692307693
+cytobridge_full,11,98,Lenalidomide (hemihydrate),CVCL_1285,plate4,0.0
+cytobridge_full,11,99,Lenalidomide (hemihydrate),CVCL_1517,plate4,0.07692307692307693
+cytobridge_full,11,100,Quinestrol,CVCL_0023,plate4,0.15384615384615385
+cytobridge_full,11,101,Quinestrol,CVCL_0131,plate4,0.8461538461538461
+cytobridge_full,11,102,Quinestrol,CVCL_0293,plate4,0.38461538461538464
+cytobridge_full,11,103,Quinestrol,CVCL_0399,plate4,0.9230769230769231
+cytobridge_full,11,104,Quinestrol,CVCL_0459,plate4,0.6923076923076923
+cytobridge_full,11,105,Quinestrol,CVCL_0480,plate4,0.8461538461538461
+cytobridge_full,11,106,Quinestrol,CVCL_0546,plate4,0.23076923076923078
+cytobridge_full,11,107,Quinestrol,CVCL_1056,plate4,0.7692307692307693
+cytobridge_full,11,108,Quinestrol,CVCL_1285,plate4,0.6923076923076923
+cytobridge_full,11,109,Quinestrol,CVCL_1517,plate4,0.46153846153846156
+cytobridge_full,11,110,Triamcinolone,CVCL_0023,plate4,0.6923076923076923
+cytobridge_full,11,111,Triamcinolone,CVCL_0131,plate4,0.15384615384615385
+cytobridge_full,11,112,Triamcinolone,CVCL_0293,plate4,0.3076923076923077
+cytobridge_full,11,113,Triamcinolone,CVCL_0399,plate4,0.38461538461538464
+cytobridge_full,11,114,Triamcinolone,CVCL_0459,plate4,0.8461538461538461
+cytobridge_full,11,115,Triamcinolone,CVCL_0480,plate4,0.46153846153846156
+cytobridge_full,11,116,Triamcinolone,CVCL_0546,plate4,0.5384615384615384
+cytobridge_full,11,117,Triamcinolone,CVCL_1056,plate4,0.23076923076923078
+cytobridge_full,11,118,Triamcinolone,CVCL_1285,plate4,0.6153846153846154
+cytobridge_full,11,119,Triamcinolone,CVCL_1517,plate4,0.15384615384615385
+cytobridge_full,11,120,Vilanterol,CVCL_0023,plate4,0.5384615384615384
+cytobridge_full,11,121,Vilanterol,CVCL_0131,plate4,0.3076923076923077
+cytobridge_full,11,122,Vilanterol,CVCL_0293,plate4,0.23076923076923078
+cytobridge_full,11,123,Vilanterol,CVCL_0399,plate4,0.8461538461538461
+cytobridge_full,11,124,Vilanterol,CVCL_0459,plate4,0.9230769230769231
+cytobridge_full,11,125,Vilanterol,CVCL_0480,plate4,0.38461538461538464
+cytobridge_full,11,126,Vilanterol,CVCL_0546,plate4,0.6923076923076923
+cytobridge_full,11,127,Vilanterol,CVCL_1056,plate4,0.15384615384615385
+cytobridge_full,11,128,Vilanterol,CVCL_1285,plate4,0.23076923076923078
+cytobridge_full,11,129,Vilanterol,CVCL_1517,plate4,0.38461538461538464
+cytobridge_full,11,130,Vinblastine (sulfate),CVCL_0023,plate4,0.07692307692307693
+cytobridge_full,11,131,Vinblastine (sulfate),CVCL_0131,plate4,0.8461538461538461
+cytobridge_full,11,132,Vinblastine (sulfate),CVCL_0293,plate4,0.0
+cytobridge_full,11,133,Vinblastine (sulfate),CVCL_0399,plate4,0.07692307692307693
+cytobridge_full,11,134,Vinblastine (sulfate),CVCL_0459,plate4,0.3076923076923077
+cytobridge_full,11,135,Vinblastine (sulfate),CVCL_0480,plate4,0.6153846153846154
+cytobridge_full,11,136,Vinblastine (sulfate),CVCL_0546,plate4,0.9230769230769231
+cytobridge_full,11,137,Vinblastine (sulfate),CVCL_1056,plate4,0.6153846153846154
+cytobridge_full,11,138,Vinblastine (sulfate),CVCL_1285,plate4,0.6153846153846154
+cytobridge_full,11,139,Vinblastine (sulfate),CVCL_1517,plate4,0.7692307692307693
+cytobridge_full,23,0,8-Hydroxyquinoline,CVCL_0023,plate4,0.3076923076923077
+cytobridge_full,23,1,8-Hydroxyquinoline,CVCL_0131,plate4,0.3076923076923077
+cytobridge_full,23,2,8-Hydroxyquinoline,CVCL_0293,plate4,1.0
+cytobridge_full,23,3,8-Hydroxyquinoline,CVCL_0399,plate4,0.3076923076923077
+cytobridge_full,23,4,8-Hydroxyquinoline,CVCL_0459,plate4,0.15384615384615385
+cytobridge_full,23,5,8-Hydroxyquinoline,CVCL_0480,plate4,0.3076923076923077
+cytobridge_full,23,6,8-Hydroxyquinoline,CVCL_0546,plate4,0.07692307692307693
+cytobridge_full,23,7,8-Hydroxyquinoline,CVCL_1056,plate4,0.3076923076923077
+cytobridge_full,23,8,8-Hydroxyquinoline,CVCL_1285,plate4,0.07692307692307693
+cytobridge_full,23,9,8-Hydroxyquinoline,CVCL_1517,plate4,0.38461538461538464
+cytobridge_full,23,10,Aliskiren,CVCL_0023,plate4,1.0
+cytobridge_full,23,11,Aliskiren,CVCL_0131,plate4,0.6923076923076923
+cytobridge_full,23,12,Aliskiren,CVCL_0293,plate4,0.6923076923076923
+cytobridge_full,23,13,Aliskiren,CVCL_0399,plate4,1.0
+cytobridge_full,23,14,Aliskiren,CVCL_0459,plate4,0.38461538461538464
+cytobridge_full,23,15,Aliskiren,CVCL_0480,plate4,0.5384615384615384
+cytobridge_full,23,16,Aliskiren,CVCL_0546,plate4,0.38461538461538464
+cytobridge_full,23,17,Aliskiren,CVCL_1056,plate4,0.8461538461538461
+cytobridge_full,23,18,Aliskiren,CVCL_1285,plate4,0.3076923076923077
+cytobridge_full,23,19,Aliskiren,CVCL_1517,plate4,0.6923076923076923
+cytobridge_full,23,20,Baicalin,CVCL_0023,plate4,0.7692307692307693
+cytobridge_full,23,21,Baicalin,CVCL_0131,plate4,0.38461538461538464
+cytobridge_full,23,22,Baicalin,CVCL_0293,plate4,0.8461538461538461
+cytobridge_full,23,23,Baicalin,CVCL_0399,plate4,0.7692307692307693
+cytobridge_full,23,24,Baicalin,CVCL_0459,plate4,0.6153846153846154
+cytobridge_full,23,25,Baicalin,CVCL_0480,plate4,0.23076923076923078
+cytobridge_full,23,26,Baicalin,CVCL_0546,plate4,0.6153846153846154
+cytobridge_full,23,27,Baicalin,CVCL_1056,plate4,0.23076923076923078
+cytobridge_full,23,28,Baicalin,CVCL_1285,plate4,0.46153846153846156
+cytobridge_full,23,29,Baicalin,CVCL_1517,plate4,0.6153846153846154
+cytobridge_full,23,30,Busulfan,CVCL_0023,plate4,0.38461538461538464
+cytobridge_full,23,31,Busulfan,CVCL_0131,plate4,0.07692307692307693
+cytobridge_full,23,32,Busulfan,CVCL_0293,plate4,0.38461538461538464
+cytobridge_full,23,33,Busulfan,CVCL_0399,plate4,0.38461538461538464
+cytobridge_full,23,34,Busulfan,CVCL_0459,plate4,0.07692307692307693
+cytobridge_full,23,35,Busulfan,CVCL_0480,plate4,0.15384615384615385
+cytobridge_full,23,36,Busulfan,CVCL_0546,plate4,0.46153846153846156
+cytobridge_full,23,37,Busulfan,CVCL_1056,plate4,0.46153846153846156
+cytobridge_full,23,38,Busulfan,CVCL_1285,plate4,0.5384615384615384
+cytobridge_full,23,39,Busulfan,CVCL_1517,plate4,0.23076923076923078
+cytobridge_full,23,40,Chlorhexidine (diacetate),CVCL_0023,plate4,0.23076923076923078
+cytobridge_full,23,41,Chlorhexidine (diacetate),CVCL_0131,plate4,0.0
+cytobridge_full,23,42,Chlorhexidine (diacetate),CVCL_0293,plate4,0.07692307692307693
+cytobridge_full,23,43,Chlorhexidine (diacetate),CVCL_0399,plate4,0.0
+cytobridge_full,23,44,Chlorhexidine (diacetate),CVCL_0459,plate4,0.6923076923076923
+cytobridge_full,23,45,Chlorhexidine (diacetate),CVCL_0480,plate4,0.07692307692307693
+cytobridge_full,23,46,Chlorhexidine (diacetate),CVCL_0546,plate4,0.3076923076923077
+cytobridge_full,23,47,Chlorhexidine (diacetate),CVCL_1056,plate4,0.0
+cytobridge_full,23,48,Chlorhexidine (diacetate),CVCL_1285,plate4,0.23076923076923078
+cytobridge_full,23,49,Chlorhexidine (diacetate),CVCL_1517,plate4,0.07692307692307693
+cytobridge_full,23,50,Fusidic acid,CVCL_0023,plate4,0.6153846153846154
+cytobridge_full,23,51,Fusidic acid,CVCL_0131,plate4,0.5384615384615384
+cytobridge_full,23,52,Fusidic acid,CVCL_0293,plate4,0.5384615384615384
+cytobridge_full,23,53,Fusidic acid,CVCL_0399,plate4,0.6153846153846154
+cytobridge_full,23,54,Fusidic acid,CVCL_0459,plate4,0.7692307692307693
+cytobridge_full,23,55,Fusidic acid,CVCL_0480,plate4,0.6153846153846154
+cytobridge_full,23,56,Fusidic acid,CVCL_0546,plate4,0.0
+cytobridge_full,23,57,Fusidic acid,CVCL_1056,plate4,0.46153846153846156
+cytobridge_full,23,58,Fusidic acid,CVCL_1285,plate4,0.7692307692307693
+cytobridge_full,23,59,Fusidic acid,CVCL_1517,plate4,0.7692307692307693
+cytobridge_full,23,60,Gallic acid,CVCL_0023,plate4,0.8461538461538461
+cytobridge_full,23,61,Gallic acid,CVCL_0131,plate4,0.9230769230769231
+cytobridge_full,23,62,Gallic acid,CVCL_0293,plate4,0.6923076923076923
+cytobridge_full,23,63,Gallic acid,CVCL_0399,plate4,0.23076923076923078
+cytobridge_full,23,64,Gallic acid,CVCL_0459,plate4,0.38461538461538464
+cytobridge_full,23,65,Gallic acid,CVCL_0480,plate4,0.7692307692307693
+cytobridge_full,23,66,Gallic acid,CVCL_0546,plate4,0.7692307692307693
+cytobridge_full,23,67,Gallic acid,CVCL_1056,plate4,0.9230769230769231
+cytobridge_full,23,68,Gallic acid,CVCL_1285,plate4,0.8461538461538461
+cytobridge_full,23,69,Gallic acid,CVCL_1517,plate4,0.8461538461538461
+cytobridge_full,23,70,Idarubicin (hydrochloride),CVCL_0023,plate4,0.46153846153846156
+cytobridge_full,23,71,Idarubicin (hydrochloride),CVCL_0131,plate4,0.6153846153846154
+cytobridge_full,23,72,Idarubicin (hydrochloride),CVCL_0293,plate4,0.9230769230769231
+cytobridge_full,23,73,Idarubicin (hydrochloride),CVCL_0399,plate4,0.07692307692307693
+cytobridge_full,23,74,Idarubicin (hydrochloride),CVCL_0459,plate4,1.0
+cytobridge_full,23,75,Idarubicin (hydrochloride),CVCL_0480,plate4,1.0
+cytobridge_full,23,76,Idarubicin (hydrochloride),CVCL_0546,plate4,0.9230769230769231
+cytobridge_full,23,77,Idarubicin (hydrochloride),CVCL_1056,plate4,0.6923076923076923
+cytobridge_full,23,78,Idarubicin (hydrochloride),CVCL_1285,plate4,0.9230769230769231
+cytobridge_full,23,79,Idarubicin (hydrochloride),CVCL_1517,plate4,0.9230769230769231
+cytobridge_full,23,80,Larotrectinib,CVCL_0023,plate4,0.9230769230769231
+cytobridge_full,23,81,Larotrectinib,CVCL_0131,plate4,1.0
+cytobridge_full,23,82,Larotrectinib,CVCL_0293,plate4,0.46153846153846156
+cytobridge_full,23,83,Larotrectinib,CVCL_0399,plate4,0.6923076923076923
+cytobridge_full,23,84,Larotrectinib,CVCL_0459,plate4,0.23076923076923078
+cytobridge_full,23,85,Larotrectinib,CVCL_0480,plate4,0.9230769230769231
+cytobridge_full,23,86,Larotrectinib,CVCL_0546,plate4,1.0
+cytobridge_full,23,87,Larotrectinib,CVCL_1056,plate4,1.0
+cytobridge_full,23,88,Larotrectinib,CVCL_1285,plate4,1.0
+cytobridge_full,23,89,Larotrectinib,CVCL_1517,plate4,1.0
+cytobridge_full,23,90,Lenalidomide (hemihydrate),CVCL_0023,plate4,0.0
+cytobridge_full,23,91,Lenalidomide (hemihydrate),CVCL_0131,plate4,0.15384615384615385
+cytobridge_full,23,92,Lenalidomide (hemihydrate),CVCL_0293,plate4,0.0
+cytobridge_full,23,93,Lenalidomide (hemihydrate),CVCL_0399,plate4,0.5384615384615384
+cytobridge_full,23,94,Lenalidomide (hemihydrate),CVCL_0459,plate4,0.0
+cytobridge_full,23,95,Lenalidomide (hemihydrate),CVCL_0480,plate4,0.0
+cytobridge_full,23,96,Lenalidomide (hemihydrate),CVCL_0546,plate4,0.15384615384615385
+cytobridge_full,23,97,Lenalidomide (hemihydrate),CVCL_1056,plate4,0.07692307692307693
+cytobridge_full,23,98,Lenalidomide (hemihydrate),CVCL_1285,plate4,0.0
+cytobridge_full,23,99,Lenalidomide (hemihydrate),CVCL_1517,plate4,0.0
+cytobridge_full,23,100,Quinestrol,CVCL_0023,plate4,0.15384615384615385
+cytobridge_full,23,101,Quinestrol,CVCL_0131,plate4,0.8461538461538461
+cytobridge_full,23,102,Quinestrol,CVCL_0293,plate4,0.6153846153846154
+cytobridge_full,23,103,Quinestrol,CVCL_0399,plate4,0.9230769230769231
+cytobridge_full,23,104,Quinestrol,CVCL_0459,plate4,0.5384615384615384
+cytobridge_full,23,105,Quinestrol,CVCL_0480,plate4,0.8461538461538461
+cytobridge_full,23,106,Quinestrol,CVCL_0546,plate4,0.23076923076923078
+cytobridge_full,23,107,Quinestrol,CVCL_1056,plate4,0.7692307692307693
+cytobridge_full,23,108,Quinestrol,CVCL_1285,plate4,0.6923076923076923
+cytobridge_full,23,109,Quinestrol,CVCL_1517,plate4,0.46153846153846156
+cytobridge_full,23,110,Triamcinolone,CVCL_0023,plate4,0.7692307692307693
+cytobridge_full,23,111,Triamcinolone,CVCL_0131,plate4,0.23076923076923078
+cytobridge_full,23,112,Triamcinolone,CVCL_0293,plate4,0.3076923076923077
+cytobridge_full,23,113,Triamcinolone,CVCL_0399,plate4,0.38461538461538464
+cytobridge_full,23,114,Triamcinolone,CVCL_0459,plate4,0.8461538461538461
+cytobridge_full,23,115,Triamcinolone,CVCL_0480,plate4,0.46153846153846156
+cytobridge_full,23,116,Triamcinolone,CVCL_0546,plate4,0.5384615384615384
+cytobridge_full,23,117,Triamcinolone,CVCL_1056,plate4,0.38461538461538464
+cytobridge_full,23,118,Triamcinolone,CVCL_1285,plate4,0.6153846153846154
+cytobridge_full,23,119,Triamcinolone,CVCL_1517,plate4,0.15384615384615385
+cytobridge_full,23,120,Vilanterol,CVCL_0023,plate4,0.5384615384615384
+cytobridge_full,23,121,Vilanterol,CVCL_0131,plate4,0.46153846153846156
+cytobridge_full,23,122,Vilanterol,CVCL_0293,plate4,0.23076923076923078
+cytobridge_full,23,123,Vilanterol,CVCL_0399,plate4,0.8461538461538461
+cytobridge_full,23,124,Vilanterol,CVCL_0459,plate4,0.9230769230769231
+cytobridge_full,23,125,Vilanterol,CVCL_0480,plate4,0.38461538461538464
+cytobridge_full,23,126,Vilanterol,CVCL_0546,plate4,0.6923076923076923
+cytobridge_full,23,127,Vilanterol,CVCL_1056,plate4,0.15384615384615385
+cytobridge_full,23,128,Vilanterol,CVCL_1285,plate4,0.07692307692307693
+cytobridge_full,23,129,Vilanterol,CVCL_1517,plate4,0.3076923076923077
+cytobridge_full,23,130,Vinblastine (sulfate),CVCL_0023,plate4,0.07692307692307693
+cytobridge_full,23,131,Vinblastine (sulfate),CVCL_0131,plate4,0.7692307692307693
+cytobridge_full,23,132,Vinblastine (sulfate),CVCL_0293,plate4,0.3076923076923077
+cytobridge_full,23,133,Vinblastine (sulfate),CVCL_0399,plate4,0.15384615384615385
+cytobridge_full,23,134,Vinblastine (sulfate),CVCL_0459,plate4,0.3076923076923077
+cytobridge_full,23,135,Vinblastine (sulfate),CVCL_0480,plate4,0.6153846153846154
+cytobridge_full,23,136,Vinblastine (sulfate),CVCL_0546,plate4,0.8461538461538461
+cytobridge_full,23,137,Vinblastine (sulfate),CVCL_1056,plate4,0.6153846153846154
+cytobridge_full,23,138,Vinblastine (sulfate),CVCL_1285,plate4,0.46153846153846156
+cytobridge_full,23,139,Vinblastine (sulfate),CVCL_1517,plate4,0.5384615384615384
+cytobridge_full,42,0,8-Hydroxyquinoline,CVCL_0023,plate4,0.23076923076923078
+cytobridge_full,42,1,8-Hydroxyquinoline,CVCL_0131,plate4,0.38461538461538464
+cytobridge_full,42,2,8-Hydroxyquinoline,CVCL_0293,plate4,1.0
+cytobridge_full,42,3,8-Hydroxyquinoline,CVCL_0399,plate4,0.23076923076923078
+cytobridge_full,42,4,8-Hydroxyquinoline,CVCL_0459,plate4,0.15384615384615385
+cytobridge_full,42,5,8-Hydroxyquinoline,CVCL_0480,plate4,0.3076923076923077
+cytobridge_full,42,6,8-Hydroxyquinoline,CVCL_0546,plate4,0.07692307692307693
+cytobridge_full,42,7,8-Hydroxyquinoline,CVCL_1056,plate4,0.23076923076923078
+cytobridge_full,42,8,8-Hydroxyquinoline,CVCL_1285,plate4,0.07692307692307693
+cytobridge_full,42,9,8-Hydroxyquinoline,CVCL_1517,plate4,0.46153846153846156
+cytobridge_full,42,10,Aliskiren,CVCL_0023,plate4,1.0
+cytobridge_full,42,11,Aliskiren,CVCL_0131,plate4,0.6923076923076923
+cytobridge_full,42,12,Aliskiren,CVCL_0293,plate4,0.9230769230769231
+cytobridge_full,42,13,Aliskiren,CVCL_0399,plate4,1.0
+cytobridge_full,42,14,Aliskiren,CVCL_0459,plate4,0.38461538461538464
+cytobridge_full,42,15,Aliskiren,CVCL_0480,plate4,0.5384615384615384
+cytobridge_full,42,16,Aliskiren,CVCL_0546,plate4,0.3076923076923077
+cytobridge_full,42,17,Aliskiren,CVCL_1056,plate4,0.8461538461538461
+cytobridge_full,42,18,Aliskiren,CVCL_1285,plate4,0.46153846153846156
+cytobridge_full,42,19,Aliskiren,CVCL_1517,plate4,0.7692307692307693
+cytobridge_full,42,20,Baicalin,CVCL_0023,plate4,0.6923076923076923
+cytobridge_full,42,21,Baicalin,CVCL_0131,plate4,0.46153846153846156
+cytobridge_full,42,22,Baicalin,CVCL_0293,plate4,0.7692307692307693
+cytobridge_full,42,23,Baicalin,CVCL_0399,plate4,0.7692307692307693
+cytobridge_full,42,24,Baicalin,CVCL_0459,plate4,0.6923076923076923
+cytobridge_full,42,25,Baicalin,CVCL_0480,plate4,0.23076923076923078
+cytobridge_full,42,26,Baicalin,CVCL_0546,plate4,0.6153846153846154
+cytobridge_full,42,27,Baicalin,CVCL_1056,plate4,0.3076923076923077
+cytobridge_full,42,28,Baicalin,CVCL_1285,plate4,0.38461538461538464
+cytobridge_full,42,29,Baicalin,CVCL_1517,plate4,0.6153846153846154
+cytobridge_full,42,30,Busulfan,CVCL_0023,plate4,0.5384615384615384
+cytobridge_full,42,31,Busulfan,CVCL_0131,plate4,0.07692307692307693
+cytobridge_full,42,32,Busulfan,CVCL_0293,plate4,0.46153846153846156
+cytobridge_full,42,33,Busulfan,CVCL_0399,plate4,0.6923076923076923
+cytobridge_full,42,34,Busulfan,CVCL_0459,plate4,0.07692307692307693
+cytobridge_full,42,35,Busulfan,CVCL_0480,plate4,0.15384615384615385
+cytobridge_full,42,36,Busulfan,CVCL_0546,plate4,0.5384615384615384
+cytobridge_full,42,37,Busulfan,CVCL_1056,plate4,0.5384615384615384
+cytobridge_full,42,38,Busulfan,CVCL_1285,plate4,0.5384615384615384
+cytobridge_full,42,39,Busulfan,CVCL_1517,plate4,0.23076923076923078
+cytobridge_full,42,40,Chlorhexidine (diacetate),CVCL_0023,plate4,0.15384615384615385
+cytobridge_full,42,41,Chlorhexidine (diacetate),CVCL_0131,plate4,0.0
+cytobridge_full,42,42,Chlorhexidine (diacetate),CVCL_0293,plate4,0.23076923076923078
+cytobridge_full,42,43,Chlorhexidine (diacetate),CVCL_0399,plate4,0.0
+cytobridge_full,42,44,Chlorhexidine (diacetate),CVCL_0459,plate4,0.5384615384615384
+cytobridge_full,42,45,Chlorhexidine (diacetate),CVCL_0480,plate4,0.07692307692307693
+cytobridge_full,42,46,Chlorhexidine (diacetate),CVCL_0546,plate4,0.38461538461538464
+cytobridge_full,42,47,Chlorhexidine (diacetate),CVCL_1056,plate4,0.0
+cytobridge_full,42,48,Chlorhexidine (diacetate),CVCL_1285,plate4,0.15384615384615385
+cytobridge_full,42,49,Chlorhexidine (diacetate),CVCL_1517,plate4,0.07692307692307693
+cytobridge_full,42,50,Fusidic acid,CVCL_0023,plate4,0.6153846153846154
+cytobridge_full,42,51,Fusidic acid,CVCL_0131,plate4,0.5384615384615384
+cytobridge_full,42,52,Fusidic acid,CVCL_0293,plate4,0.5384615384615384
+cytobridge_full,42,53,Fusidic acid,CVCL_0399,plate4,0.5384615384615384
+cytobridge_full,42,54,Fusidic acid,CVCL_0459,plate4,0.7692307692307693
+cytobridge_full,42,55,Fusidic acid,CVCL_0480,plate4,0.6153846153846154
+cytobridge_full,42,56,Fusidic acid,CVCL_0546,plate4,0.0
+cytobridge_full,42,57,Fusidic acid,CVCL_1056,plate4,0.46153846153846156
+cytobridge_full,42,58,Fusidic acid,CVCL_1285,plate4,0.7692307692307693
+cytobridge_full,42,59,Fusidic acid,CVCL_1517,plate4,0.6923076923076923
+cytobridge_full,42,60,Gallic acid,CVCL_0023,plate4,0.8461538461538461
+cytobridge_full,42,61,Gallic acid,CVCL_0131,plate4,0.9230769230769231
+cytobridge_full,42,62,Gallic acid,CVCL_0293,plate4,0.6923076923076923
+cytobridge_full,42,63,Gallic acid,CVCL_0399,plate4,0.3076923076923077
+cytobridge_full,42,64,Gallic acid,CVCL_0459,plate4,0.46153846153846156
+cytobridge_full,42,65,Gallic acid,CVCL_0480,plate4,0.7692307692307693
+cytobridge_full,42,66,Gallic acid,CVCL_0546,plate4,0.7692307692307693
+cytobridge_full,42,67,Gallic acid,CVCL_1056,plate4,0.9230769230769231
+cytobridge_full,42,68,Gallic acid,CVCL_1285,plate4,0.9230769230769231
+cytobridge_full,42,69,Gallic acid,CVCL_1517,plate4,0.8461538461538461
+cytobridge_full,42,70,Idarubicin (hydrochloride),CVCL_0023,plate4,0.38461538461538464
+cytobridge_full,42,71,Idarubicin (hydrochloride),CVCL_0131,plate4,0.6153846153846154
+cytobridge_full,42,72,Idarubicin (hydrochloride),CVCL_0293,plate4,0.8461538461538461
+cytobridge_full,42,73,Idarubicin (hydrochloride),CVCL_0399,plate4,0.15384615384615385
+cytobridge_full,42,74,Idarubicin (hydrochloride),CVCL_0459,plate4,1.0
+cytobridge_full,42,75,Idarubicin (hydrochloride),CVCL_0480,plate4,1.0
+cytobridge_full,42,76,Idarubicin (hydrochloride),CVCL_0546,plate4,0.9230769230769231
+cytobridge_full,42,77,Idarubicin (hydrochloride),CVCL_1056,plate4,0.6923076923076923
+cytobridge_full,42,78,Idarubicin (hydrochloride),CVCL_1285,plate4,0.8461538461538461
+cytobridge_full,42,79,Idarubicin (hydrochloride),CVCL_1517,plate4,1.0
+cytobridge_full,42,80,Larotrectinib,CVCL_0023,plate4,0.9230769230769231
+cytobridge_full,42,81,Larotrectinib,CVCL_0131,plate4,1.0
+cytobridge_full,42,82,Larotrectinib,CVCL_0293,plate4,0.38461538461538464
+cytobridge_full,42,83,Larotrectinib,CVCL_0399,plate4,0.6153846153846154
+cytobridge_full,42,84,Larotrectinib,CVCL_0459,plate4,0.23076923076923078
+cytobridge_full,42,85,Larotrectinib,CVCL_0480,plate4,0.9230769230769231
+cytobridge_full,42,86,Larotrectinib,CVCL_0546,plate4,1.0
+cytobridge_full,42,87,Larotrectinib,CVCL_1056,plate4,1.0
+cytobridge_full,42,88,Larotrectinib,CVCL_1285,plate4,1.0
+cytobridge_full,42,89,Larotrectinib,CVCL_1517,plate4,0.9230769230769231
+cytobridge_full,42,90,Lenalidomide (hemihydrate),CVCL_0023,plate4,0.0
+cytobridge_full,42,91,Lenalidomide (hemihydrate),CVCL_0131,plate4,0.23076923076923078
+cytobridge_full,42,92,Lenalidomide (hemihydrate),CVCL_0293,plate4,0.0
+cytobridge_full,42,93,Lenalidomide (hemihydrate),CVCL_0399,plate4,0.46153846153846156
+cytobridge_full,42,94,Lenalidomide (hemihydrate),CVCL_0459,plate4,0.0
+cytobridge_full,42,95,Lenalidomide (hemihydrate),CVCL_0480,plate4,0.0
+cytobridge_full,42,96,Lenalidomide (hemihydrate),CVCL_0546,plate4,0.15384615384615385
+cytobridge_full,42,97,Lenalidomide (hemihydrate),CVCL_1056,plate4,0.07692307692307693
+cytobridge_full,42,98,Lenalidomide (hemihydrate),CVCL_1285,plate4,0.0
+cytobridge_full,42,99,Lenalidomide (hemihydrate),CVCL_1517,plate4,0.0
+cytobridge_full,42,100,Quinestrol,CVCL_0023,plate4,0.23076923076923078
+cytobridge_full,42,101,Quinestrol,CVCL_0131,plate4,0.8461538461538461
+cytobridge_full,42,102,Quinestrol,CVCL_0293,plate4,0.6153846153846154
+cytobridge_full,42,103,Quinestrol,CVCL_0399,plate4,0.9230769230769231
+cytobridge_full,42,104,Quinestrol,CVCL_0459,plate4,0.5384615384615384
+cytobridge_full,42,105,Quinestrol,CVCL_0480,plate4,0.8461538461538461
+cytobridge_full,42,106,Quinestrol,CVCL_0546,plate4,0.23076923076923078
+cytobridge_full,42,107,Quinestrol,CVCL_1056,plate4,0.7692307692307693
+cytobridge_full,42,108,Quinestrol,CVCL_1285,plate4,0.6923076923076923
+cytobridge_full,42,109,Quinestrol,CVCL_1517,plate4,0.38461538461538464
+cytobridge_full,42,110,Triamcinolone,CVCL_0023,plate4,0.7692307692307693
+cytobridge_full,42,111,Triamcinolone,CVCL_0131,plate4,0.15384615384615385
+cytobridge_full,42,112,Triamcinolone,CVCL_0293,plate4,0.3076923076923077
+cytobridge_full,42,113,Triamcinolone,CVCL_0399,plate4,0.38461538461538464
+cytobridge_full,42,114,Triamcinolone,CVCL_0459,plate4,0.8461538461538461
+cytobridge_full,42,115,Triamcinolone,CVCL_0480,plate4,0.46153846153846156
+cytobridge_full,42,116,Triamcinolone,CVCL_0546,plate4,0.46153846153846156
+cytobridge_full,42,117,Triamcinolone,CVCL_1056,plate4,0.23076923076923078
+cytobridge_full,42,118,Triamcinolone,CVCL_1285,plate4,0.6153846153846154
+cytobridge_full,42,119,Triamcinolone,CVCL_1517,plate4,0.15384615384615385
+cytobridge_full,42,120,Vilanterol,CVCL_0023,plate4,0.46153846153846156
+cytobridge_full,42,121,Vilanterol,CVCL_0131,plate4,0.38461538461538464
+cytobridge_full,42,122,Vilanterol,CVCL_0293,plate4,0.15384615384615385
+cytobridge_full,42,123,Vilanterol,CVCL_0399,plate4,0.8461538461538461
+cytobridge_full,42,124,Vilanterol,CVCL_0459,plate4,0.9230769230769231
+cytobridge_full,42,125,Vilanterol,CVCL_0480,plate4,0.38461538461538464
+cytobridge_full,42,126,Vilanterol,CVCL_0546,plate4,0.6923076923076923
+cytobridge_full,42,127,Vilanterol,CVCL_1056,plate4,0.15384615384615385
+cytobridge_full,42,128,Vilanterol,CVCL_1285,plate4,0.15384615384615385
+cytobridge_full,42,129,Vilanterol,CVCL_1517,plate4,0.3076923076923077
+cytobridge_full,42,130,Vinblastine (sulfate),CVCL_0023,plate4,0.07692307692307693
+cytobridge_full,42,131,Vinblastine (sulfate),CVCL_0131,plate4,0.7692307692307693
+cytobridge_full,42,132,Vinblastine (sulfate),CVCL_0293,plate4,0.07692307692307693
+cytobridge_full,42,133,Vinblastine (sulfate),CVCL_0399,plate4,0.07692307692307693
+cytobridge_full,42,134,Vinblastine (sulfate),CVCL_0459,plate4,0.3076923076923077
+cytobridge_full,42,135,Vinblastine (sulfate),CVCL_0480,plate4,0.6923076923076923
+cytobridge_full,42,136,Vinblastine (sulfate),CVCL_0546,plate4,0.7692307692307693
+cytobridge_full,42,137,Vinblastine (sulfate),CVCL_1056,plate4,0.6153846153846154
+cytobridge_full,42,138,Vinblastine (sulfate),CVCL_1285,plate4,0.3076923076923077
+cytobridge_full,42,139,Vinblastine (sulfate),CVCL_1517,plate4,0.5384615384615384
+cytobridge_full,67,0,8-Hydroxyquinoline,CVCL_0023,plate4,0.15384615384615385
+cytobridge_full,67,1,8-Hydroxyquinoline,CVCL_0131,plate4,0.6153846153846154
+cytobridge_full,67,2,8-Hydroxyquinoline,CVCL_0293,plate4,1.0
+cytobridge_full,67,3,8-Hydroxyquinoline,CVCL_0399,plate4,0.23076923076923078
+cytobridge_full,67,4,8-Hydroxyquinoline,CVCL_0459,plate4,0.15384615384615385
+cytobridge_full,67,5,8-Hydroxyquinoline,CVCL_0480,plate4,0.3076923076923077
+cytobridge_full,67,6,8-Hydroxyquinoline,CVCL_0546,plate4,0.15384615384615385
+cytobridge_full,67,7,8-Hydroxyquinoline,CVCL_1056,plate4,0.23076923076923078
+cytobridge_full,67,8,8-Hydroxyquinoline,CVCL_1285,plate4,0.07692307692307693
+cytobridge_full,67,9,8-Hydroxyquinoline,CVCL_1517,plate4,0.46153846153846156
+cytobridge_full,67,10,Aliskiren,CVCL_0023,plate4,1.0
+cytobridge_full,67,11,Aliskiren,CVCL_0131,plate4,0.6923076923076923
+cytobridge_full,67,12,Aliskiren,CVCL_0293,plate4,0.9230769230769231
+cytobridge_full,67,13,Aliskiren,CVCL_0399,plate4,0.8461538461538461
+cytobridge_full,67,14,Aliskiren,CVCL_0459,plate4,0.38461538461538464
+cytobridge_full,67,15,Aliskiren,CVCL_0480,plate4,0.5384615384615384
+cytobridge_full,67,16,Aliskiren,CVCL_0546,plate4,0.38461538461538464
+cytobridge_full,67,17,Aliskiren,CVCL_1056,plate4,0.9230769230769231
+cytobridge_full,67,18,Aliskiren,CVCL_1285,plate4,0.23076923076923078
+cytobridge_full,67,19,Aliskiren,CVCL_1517,plate4,0.5384615384615384
+cytobridge_full,67,20,Baicalin,CVCL_0023,plate4,0.7692307692307693
+cytobridge_full,67,21,Baicalin,CVCL_0131,plate4,0.38461538461538464
+cytobridge_full,67,22,Baicalin,CVCL_0293,plate4,0.7692307692307693
+cytobridge_full,67,23,Baicalin,CVCL_0399,plate4,0.6923076923076923
+cytobridge_full,67,24,Baicalin,CVCL_0459,plate4,0.6153846153846154
+cytobridge_full,67,25,Baicalin,CVCL_0480,plate4,0.23076923076923078
+cytobridge_full,67,26,Baicalin,CVCL_0546,plate4,0.46153846153846156
+cytobridge_full,67,27,Baicalin,CVCL_1056,plate4,0.3076923076923077
+cytobridge_full,67,28,Baicalin,CVCL_1285,plate4,0.38461538461538464
+cytobridge_full,67,29,Baicalin,CVCL_1517,plate4,0.6923076923076923
+cytobridge_full,67,30,Busulfan,CVCL_0023,plate4,0.38461538461538464
+cytobridge_full,67,31,Busulfan,CVCL_0131,plate4,0.07692307692307693
+cytobridge_full,67,32,Busulfan,CVCL_0293,plate4,0.5384615384615384
+cytobridge_full,67,33,Busulfan,CVCL_0399,plate4,0.6153846153846154
+cytobridge_full,67,34,Busulfan,CVCL_0459,plate4,0.0
+cytobridge_full,67,35,Busulfan,CVCL_0480,plate4,0.15384615384615385
+cytobridge_full,67,36,Busulfan,CVCL_0546,plate4,0.46153846153846156
+cytobridge_full,67,37,Busulfan,CVCL_1056,plate4,0.38461538461538464
+cytobridge_full,67,38,Busulfan,CVCL_1285,plate4,0.3076923076923077
+cytobridge_full,67,39,Busulfan,CVCL_1517,plate4,0.15384615384615385
+cytobridge_full,67,40,Chlorhexidine (diacetate),CVCL_0023,plate4,0.23076923076923078
+cytobridge_full,67,41,Chlorhexidine (diacetate),CVCL_0131,plate4,0.0
+cytobridge_full,67,42,Chlorhexidine (diacetate),CVCL_0293,plate4,0.3076923076923077
+cytobridge_full,67,43,Chlorhexidine (diacetate),CVCL_0399,plate4,0.0
+cytobridge_full,67,44,Chlorhexidine (diacetate),CVCL_0459,plate4,0.7692307692307693
+cytobridge_full,67,45,Chlorhexidine (diacetate),CVCL_0480,plate4,0.07692307692307693
+cytobridge_full,67,46,Chlorhexidine (diacetate),CVCL_0546,plate4,0.3076923076923077
+cytobridge_full,67,47,Chlorhexidine (diacetate),CVCL_1056,plate4,0.0
+cytobridge_full,67,48,Chlorhexidine (diacetate),CVCL_1285,plate4,0.23076923076923078
+cytobridge_full,67,49,Chlorhexidine (diacetate),CVCL_1517,plate4,0.23076923076923078
+cytobridge_full,67,50,Fusidic acid,CVCL_0023,plate4,0.6153846153846154
+cytobridge_full,67,51,Fusidic acid,CVCL_0131,plate4,0.5384615384615384
+cytobridge_full,67,52,Fusidic acid,CVCL_0293,plate4,0.38461538461538464
+cytobridge_full,67,53,Fusidic acid,CVCL_0399,plate4,0.5384615384615384
+cytobridge_full,67,54,Fusidic acid,CVCL_0459,plate4,0.5384615384615384
+cytobridge_full,67,55,Fusidic acid,CVCL_0480,plate4,0.6923076923076923
+cytobridge_full,67,56,Fusidic acid,CVCL_0546,plate4,0.07692307692307693
+cytobridge_full,67,57,Fusidic acid,CVCL_1056,plate4,0.46153846153846156
+cytobridge_full,67,58,Fusidic acid,CVCL_1285,plate4,0.7692307692307693
+cytobridge_full,67,59,Fusidic acid,CVCL_1517,plate4,0.8461538461538461
+cytobridge_full,67,60,Gallic acid,CVCL_0023,plate4,0.8461538461538461
+cytobridge_full,67,61,Gallic acid,CVCL_0131,plate4,0.9230769230769231
+cytobridge_full,67,62,Gallic acid,CVCL_0293,plate4,0.6923076923076923
+cytobridge_full,67,63,Gallic acid,CVCL_0399,plate4,0.3076923076923077
+cytobridge_full,67,64,Gallic acid,CVCL_0459,plate4,0.46153846153846156
+cytobridge_full,67,65,Gallic acid,CVCL_0480,plate4,0.6923076923076923
+cytobridge_full,67,66,Gallic acid,CVCL_0546,plate4,0.5384615384615384
+cytobridge_full,67,67,Gallic acid,CVCL_1056,plate4,0.7692307692307693
+cytobridge_full,67,68,Gallic acid,CVCL_1285,plate4,0.9230769230769231
+cytobridge_full,67,69,Gallic acid,CVCL_1517,plate4,0.8461538461538461
+cytobridge_full,67,70,Idarubicin (hydrochloride),CVCL_0023,plate4,0.46153846153846156
+cytobridge_full,67,71,Idarubicin (hydrochloride),CVCL_0131,plate4,0.6153846153846154
+cytobridge_full,67,72,Idarubicin (hydrochloride),CVCL_0293,plate4,0.8461538461538461
+cytobridge_full,67,73,Idarubicin (hydrochloride),CVCL_0399,plate4,0.23076923076923078
+cytobridge_full,67,74,Idarubicin (hydrochloride),CVCL_0459,plate4,1.0
+cytobridge_full,67,75,Idarubicin (hydrochloride),CVCL_0480,plate4,1.0
+cytobridge_full,67,76,Idarubicin (hydrochloride),CVCL_0546,plate4,0.8461538461538461
+cytobridge_full,67,77,Idarubicin (hydrochloride),CVCL_1056,plate4,0.6923076923076923
+cytobridge_full,67,78,Idarubicin (hydrochloride),CVCL_1285,plate4,0.8461538461538461
+cytobridge_full,67,79,Idarubicin (hydrochloride),CVCL_1517,plate4,0.9230769230769231
+cytobridge_full,67,80,Larotrectinib,CVCL_0023,plate4,0.9230769230769231
+cytobridge_full,67,81,Larotrectinib,CVCL_0131,plate4,1.0
+cytobridge_full,67,82,Larotrectinib,CVCL_0293,plate4,0.15384615384615385
+cytobridge_full,67,83,Larotrectinib,CVCL_0399,plate4,0.46153846153846156
+cytobridge_full,67,84,Larotrectinib,CVCL_0459,plate4,0.23076923076923078
+cytobridge_full,67,85,Larotrectinib,CVCL_0480,plate4,0.9230769230769231
+cytobridge_full,67,86,Larotrectinib,CVCL_0546,plate4,1.0
+cytobridge_full,67,87,Larotrectinib,CVCL_1056,plate4,1.0
+cytobridge_full,67,88,Larotrectinib,CVCL_1285,plate4,1.0
+cytobridge_full,67,89,Larotrectinib,CVCL_1517,plate4,1.0
+cytobridge_full,67,90,Lenalidomide (hemihydrate),CVCL_0023,plate4,0.0
+cytobridge_full,67,91,Lenalidomide (hemihydrate),CVCL_0131,plate4,0.23076923076923078
+cytobridge_full,67,92,Lenalidomide (hemihydrate),CVCL_0293,plate4,0.07692307692307693
+cytobridge_full,67,93,Lenalidomide (hemihydrate),CVCL_0399,plate4,0.7692307692307693
+cytobridge_full,67,94,Lenalidomide (hemihydrate),CVCL_0459,plate4,0.07692307692307693
+cytobridge_full,67,95,Lenalidomide (hemihydrate),CVCL_0480,plate4,0.0
+cytobridge_full,67,96,Lenalidomide (hemihydrate),CVCL_0546,plate4,0.0
+cytobridge_full,67,97,Lenalidomide (hemihydrate),CVCL_1056,plate4,0.07692307692307693
+cytobridge_full,67,98,Lenalidomide (hemihydrate),CVCL_1285,plate4,0.0
+cytobridge_full,67,99,Lenalidomide (hemihydrate),CVCL_1517,plate4,0.0
+cytobridge_full,67,100,Quinestrol,CVCL_0023,plate4,0.23076923076923078
+cytobridge_full,67,101,Quinestrol,CVCL_0131,plate4,0.8461538461538461
+cytobridge_full,67,102,Quinestrol,CVCL_0293,plate4,0.5384615384615384
+cytobridge_full,67,103,Quinestrol,CVCL_0399,plate4,0.8461538461538461
+cytobridge_full,67,104,Quinestrol,CVCL_0459,plate4,0.6923076923076923
+cytobridge_full,67,105,Quinestrol,CVCL_0480,plate4,0.8461538461538461
+cytobridge_full,67,106,Quinestrol,CVCL_0546,plate4,0.23076923076923078
+cytobridge_full,67,107,Quinestrol,CVCL_1056,plate4,0.8461538461538461
+cytobridge_full,67,108,Quinestrol,CVCL_1285,plate4,0.6923076923076923
+cytobridge_full,67,109,Quinestrol,CVCL_1517,plate4,0.46153846153846156
+cytobridge_full,67,110,Triamcinolone,CVCL_0023,plate4,0.6923076923076923
+cytobridge_full,67,111,Triamcinolone,CVCL_0131,plate4,0.15384615384615385
+cytobridge_full,67,112,Triamcinolone,CVCL_0293,plate4,0.46153846153846156
+cytobridge_full,67,113,Triamcinolone,CVCL_0399,plate4,0.38461538461538464
+cytobridge_full,67,114,Triamcinolone,CVCL_0459,plate4,0.9230769230769231
+cytobridge_full,67,115,Triamcinolone,CVCL_0480,plate4,0.46153846153846156
+cytobridge_full,67,116,Triamcinolone,CVCL_0546,plate4,0.6153846153846154
+cytobridge_full,67,117,Triamcinolone,CVCL_1056,plate4,0.38461538461538464
+cytobridge_full,67,118,Triamcinolone,CVCL_1285,plate4,0.6923076923076923
+cytobridge_full,67,119,Triamcinolone,CVCL_1517,plate4,0.07692307692307693
+cytobridge_full,67,120,Vilanterol,CVCL_0023,plate4,0.5384615384615384
+cytobridge_full,67,121,Vilanterol,CVCL_0131,plate4,0.3076923076923077
+cytobridge_full,67,122,Vilanterol,CVCL_0293,plate4,0.23076923076923078
+cytobridge_full,67,123,Vilanterol,CVCL_0399,plate4,1.0
+cytobridge_full,67,124,Vilanterol,CVCL_0459,plate4,0.8461538461538461
+cytobridge_full,67,125,Vilanterol,CVCL_0480,plate4,0.3076923076923077
+cytobridge_full,67,126,Vilanterol,CVCL_0546,plate4,0.7692307692307693
+cytobridge_full,67,127,Vilanterol,CVCL_1056,plate4,0.15384615384615385
+cytobridge_full,67,128,Vilanterol,CVCL_1285,plate4,0.15384615384615385
+cytobridge_full,67,129,Vilanterol,CVCL_1517,plate4,0.3076923076923077
+cytobridge_full,67,130,Vinblastine (sulfate),CVCL_0023,plate4,0.07692307692307693
+cytobridge_full,67,131,Vinblastine (sulfate),CVCL_0131,plate4,0.8461538461538461
+cytobridge_full,67,132,Vinblastine (sulfate),CVCL_0293,plate4,0.0
+cytobridge_full,67,133,Vinblastine (sulfate),CVCL_0399,plate4,0.15384615384615385
+cytobridge_full,67,134,Vinblastine (sulfate),CVCL_0459,plate4,0.3076923076923077
+cytobridge_full,67,135,Vinblastine (sulfate),CVCL_0480,plate4,0.38461538461538464
+cytobridge_full,67,136,Vinblastine (sulfate),CVCL_0546,plate4,0.9230769230769231
+cytobridge_full,67,137,Vinblastine (sulfate),CVCL_1056,plate4,0.6153846153846154
+cytobridge_full,67,138,Vinblastine (sulfate),CVCL_1285,plate4,0.5384615384615384
+cytobridge_full,67,139,Vinblastine (sulfate),CVCL_1517,plate4,0.6923076923076923
+cytobridge_full,101,0,8-Hydroxyquinoline,CVCL_0023,plate4,0.15384615384615385
+cytobridge_full,101,1,8-Hydroxyquinoline,CVCL_0131,plate4,0.38461538461538464
+cytobridge_full,101,2,8-Hydroxyquinoline,CVCL_0293,plate4,1.0
+cytobridge_full,101,3,8-Hydroxyquinoline,CVCL_0399,plate4,0.3076923076923077
+cytobridge_full,101,4,8-Hydroxyquinoline,CVCL_0459,plate4,0.15384615384615385
+cytobridge_full,101,5,8-Hydroxyquinoline,CVCL_0480,plate4,0.3076923076923077
+cytobridge_full,101,6,8-Hydroxyquinoline,CVCL_0546,plate4,0.07692307692307693
+cytobridge_full,101,7,8-Hydroxyquinoline,CVCL_1056,plate4,0.23076923076923078
+cytobridge_full,101,8,8-Hydroxyquinoline,CVCL_1285,plate4,0.07692307692307693
+cytobridge_full,101,9,8-Hydroxyquinoline,CVCL_1517,plate4,0.46153846153846156
+cytobridge_full,101,10,Aliskiren,CVCL_0023,plate4,1.0
+cytobridge_full,101,11,Aliskiren,CVCL_0131,plate4,0.6923076923076923
+cytobridge_full,101,12,Aliskiren,CVCL_0293,plate4,0.8461538461538461
+cytobridge_full,101,13,Aliskiren,CVCL_0399,plate4,0.9230769230769231
+cytobridge_full,101,14,Aliskiren,CVCL_0459,plate4,0.38461538461538464
+cytobridge_full,101,15,Aliskiren,CVCL_0480,plate4,0.5384615384615384
+cytobridge_full,101,16,Aliskiren,CVCL_0546,plate4,0.38461538461538464
+cytobridge_full,101,17,Aliskiren,CVCL_1056,plate4,0.8461538461538461
+cytobridge_full,101,18,Aliskiren,CVCL_1285,plate4,0.46153846153846156
+cytobridge_full,101,19,Aliskiren,CVCL_1517,plate4,0.6923076923076923
+cytobridge_full,101,20,Baicalin,CVCL_0023,plate4,0.6923076923076923
+cytobridge_full,101,21,Baicalin,CVCL_0131,plate4,0.46153846153846156
+cytobridge_full,101,22,Baicalin,CVCL_0293,plate4,0.7692307692307693
+cytobridge_full,101,23,Baicalin,CVCL_0399,plate4,0.7692307692307693
+cytobridge_full,101,24,Baicalin,CVCL_0459,plate4,0.6923076923076923
+cytobridge_full,101,25,Baicalin,CVCL_0480,plate4,0.23076923076923078
+cytobridge_full,101,26,Baicalin,CVCL_0546,plate4,0.5384615384615384
+cytobridge_full,101,27,Baicalin,CVCL_1056,plate4,0.38461538461538464
+cytobridge_full,101,28,Baicalin,CVCL_1285,plate4,0.46153846153846156
+cytobridge_full,101,29,Baicalin,CVCL_1517,plate4,0.6153846153846154
+cytobridge_full,101,30,Busulfan,CVCL_0023,plate4,0.46153846153846156
+cytobridge_full,101,31,Busulfan,CVCL_0131,plate4,0.07692307692307693
+cytobridge_full,101,32,Busulfan,CVCL_0293,plate4,0.5384615384615384
+cytobridge_full,101,33,Busulfan,CVCL_0399,plate4,0.38461538461538464
+cytobridge_full,101,34,Busulfan,CVCL_0459,plate4,0.0
+cytobridge_full,101,35,Busulfan,CVCL_0480,plate4,0.15384615384615385
+cytobridge_full,101,36,Busulfan,CVCL_0546,plate4,0.46153846153846156
+cytobridge_full,101,37,Busulfan,CVCL_1056,plate4,0.46153846153846156
+cytobridge_full,101,38,Busulfan,CVCL_1285,plate4,0.5384615384615384
+cytobridge_full,101,39,Busulfan,CVCL_1517,plate4,0.07692307692307693
+cytobridge_full,101,40,Chlorhexidine (diacetate),CVCL_0023,plate4,0.15384615384615385
+cytobridge_full,101,41,Chlorhexidine (diacetate),CVCL_0131,plate4,0.0
+cytobridge_full,101,42,Chlorhexidine (diacetate),CVCL_0293,plate4,0.23076923076923078
+cytobridge_full,101,43,Chlorhexidine (diacetate),CVCL_0399,plate4,0.0
+cytobridge_full,101,44,Chlorhexidine (diacetate),CVCL_0459,plate4,0.46153846153846156
+cytobridge_full,101,45,Chlorhexidine (diacetate),CVCL_0480,plate4,0.07692307692307693
+cytobridge_full,101,46,Chlorhexidine (diacetate),CVCL_0546,plate4,0.3076923076923077
+cytobridge_full,101,47,Chlorhexidine (diacetate),CVCL_1056,plate4,0.0
+cytobridge_full,101,48,Chlorhexidine (diacetate),CVCL_1285,plate4,0.15384615384615385
+cytobridge_full,101,49,Chlorhexidine (diacetate),CVCL_1517,plate4,0.07692307692307693
+cytobridge_full,101,50,Fusidic acid,CVCL_0023,plate4,0.6153846153846154
+cytobridge_full,101,51,Fusidic acid,CVCL_0131,plate4,0.5384615384615384
+cytobridge_full,101,52,Fusidic acid,CVCL_0293,plate4,0.46153846153846156
+cytobridge_full,101,53,Fusidic acid,CVCL_0399,plate4,0.6153846153846154
+cytobridge_full,101,54,Fusidic acid,CVCL_0459,plate4,0.6153846153846154
+cytobridge_full,101,55,Fusidic acid,CVCL_0480,plate4,0.6153846153846154
+cytobridge_full,101,56,Fusidic acid,CVCL_0546,plate4,0.0
+cytobridge_full,101,57,Fusidic acid,CVCL_1056,plate4,0.46153846153846156
+cytobridge_full,101,58,Fusidic acid,CVCL_1285,plate4,0.7692307692307693
+cytobridge_full,101,59,Fusidic acid,CVCL_1517,plate4,0.7692307692307693
+cytobridge_full,101,60,Gallic acid,CVCL_0023,plate4,0.8461538461538461
+cytobridge_full,101,61,Gallic acid,CVCL_0131,plate4,0.9230769230769231
+cytobridge_full,101,62,Gallic acid,CVCL_0293,plate4,0.6923076923076923
+cytobridge_full,101,63,Gallic acid,CVCL_0399,plate4,0.23076923076923078
+cytobridge_full,101,64,Gallic acid,CVCL_0459,plate4,0.46153846153846156
+cytobridge_full,101,65,Gallic acid,CVCL_0480,plate4,0.7692307692307693
+cytobridge_full,101,66,Gallic acid,CVCL_0546,plate4,0.7692307692307693
+cytobridge_full,101,67,Gallic acid,CVCL_1056,plate4,0.8461538461538461
+cytobridge_full,101,68,Gallic acid,CVCL_1285,plate4,0.9230769230769231
+cytobridge_full,101,69,Gallic acid,CVCL_1517,plate4,0.8461538461538461
+cytobridge_full,101,70,Idarubicin (hydrochloride),CVCL_0023,plate4,0.38461538461538464
+cytobridge_full,101,71,Idarubicin (hydrochloride),CVCL_0131,plate4,0.6153846153846154
+cytobridge_full,101,72,Idarubicin (hydrochloride),CVCL_0293,plate4,0.9230769230769231
+cytobridge_full,101,73,Idarubicin (hydrochloride),CVCL_0399,plate4,0.07692307692307693
+cytobridge_full,101,74,Idarubicin (hydrochloride),CVCL_0459,plate4,1.0
+cytobridge_full,101,75,Idarubicin (hydrochloride),CVCL_0480,plate4,1.0
+cytobridge_full,101,76,Idarubicin (hydrochloride),CVCL_0546,plate4,0.8461538461538461
+cytobridge_full,101,77,Idarubicin (hydrochloride),CVCL_1056,plate4,0.6923076923076923
+cytobridge_full,101,78,Idarubicin (hydrochloride),CVCL_1285,plate4,0.8461538461538461
+cytobridge_full,101,79,Idarubicin (hydrochloride),CVCL_1517,plate4,0.9230769230769231
+cytobridge_full,101,80,Larotrectinib,CVCL_0023,plate4,0.9230769230769231
+cytobridge_full,101,81,Larotrectinib,CVCL_0131,plate4,1.0
+cytobridge_full,101,82,Larotrectinib,CVCL_0293,plate4,0.3076923076923077
+cytobridge_full,101,83,Larotrectinib,CVCL_0399,plate4,0.6923076923076923
+cytobridge_full,101,84,Larotrectinib,CVCL_0459,plate4,0.3076923076923077
+cytobridge_full,101,85,Larotrectinib,CVCL_0480,plate4,0.9230769230769231
+cytobridge_full,101,86,Larotrectinib,CVCL_0546,plate4,1.0
+cytobridge_full,101,87,Larotrectinib,CVCL_1056,plate4,1.0
+cytobridge_full,101,88,Larotrectinib,CVCL_1285,plate4,1.0
+cytobridge_full,101,89,Larotrectinib,CVCL_1517,plate4,1.0
+cytobridge_full,101,90,Lenalidomide (hemihydrate),CVCL_0023,plate4,0.0
+cytobridge_full,101,91,Lenalidomide (hemihydrate),CVCL_0131,plate4,0.23076923076923078
+cytobridge_full,101,92,Lenalidomide (hemihydrate),CVCL_0293,plate4,0.07692307692307693
+cytobridge_full,101,93,Lenalidomide (hemihydrate),CVCL_0399,plate4,0.38461538461538464
+cytobridge_full,101,94,Lenalidomide (hemihydrate),CVCL_0459,plate4,0.0
+cytobridge_full,101,95,Lenalidomide (hemihydrate),CVCL_0480,plate4,0.0
+cytobridge_full,101,96,Lenalidomide (hemihydrate),CVCL_0546,plate4,0.15384615384615385
+cytobridge_full,101,97,Lenalidomide (hemihydrate),CVCL_1056,plate4,0.07692307692307693
+cytobridge_full,101,98,Lenalidomide (hemihydrate),CVCL_1285,plate4,0.0
+cytobridge_full,101,99,Lenalidomide (hemihydrate),CVCL_1517,plate4,0.0
+cytobridge_full,101,100,Quinestrol,CVCL_0023,plate4,0.23076923076923078
+cytobridge_full,101,101,Quinestrol,CVCL_0131,plate4,0.8461538461538461
+cytobridge_full,101,102,Quinestrol,CVCL_0293,plate4,0.5384615384615384
+cytobridge_full,101,103,Quinestrol,CVCL_0399,plate4,0.9230769230769231
+cytobridge_full,101,104,Quinestrol,CVCL_0459,plate4,0.7692307692307693
+cytobridge_full,101,105,Quinestrol,CVCL_0480,plate4,0.8461538461538461
+cytobridge_full,101,106,Quinestrol,CVCL_0546,plate4,0.23076923076923078
+cytobridge_full,101,107,Quinestrol,CVCL_1056,plate4,0.7692307692307693
+cytobridge_full,101,108,Quinestrol,CVCL_1285,plate4,0.6923076923076923
+cytobridge_full,101,109,Quinestrol,CVCL_1517,plate4,0.38461538461538464
+cytobridge_full,101,110,Triamcinolone,CVCL_0023,plate4,0.7692307692307693
+cytobridge_full,101,111,Triamcinolone,CVCL_0131,plate4,0.15384615384615385
+cytobridge_full,101,112,Triamcinolone,CVCL_0293,plate4,0.38461538461538464
+cytobridge_full,101,113,Triamcinolone,CVCL_0399,plate4,0.6153846153846154
+cytobridge_full,101,114,Triamcinolone,CVCL_0459,plate4,0.9230769230769231
+cytobridge_full,101,115,Triamcinolone,CVCL_0480,plate4,0.46153846153846156
+cytobridge_full,101,116,Triamcinolone,CVCL_0546,plate4,0.5384615384615384
+cytobridge_full,101,117,Triamcinolone,CVCL_1056,plate4,0.3076923076923077
+cytobridge_full,101,118,Triamcinolone,CVCL_1285,plate4,0.6153846153846154
+cytobridge_full,101,119,Triamcinolone,CVCL_1517,plate4,0.15384615384615385
+cytobridge_full,101,120,Vilanterol,CVCL_0023,plate4,0.46153846153846156
+cytobridge_full,101,121,Vilanterol,CVCL_0131,plate4,0.38461538461538464
+cytobridge_full,101,122,Vilanterol,CVCL_0293,plate4,0.15384615384615385
+cytobridge_full,101,123,Vilanterol,CVCL_0399,plate4,0.8461538461538461
+cytobridge_full,101,124,Vilanterol,CVCL_0459,plate4,0.9230769230769231
+cytobridge_full,101,125,Vilanterol,CVCL_0480,plate4,0.38461538461538464
+cytobridge_full,101,126,Vilanterol,CVCL_0546,plate4,0.6923076923076923
+cytobridge_full,101,127,Vilanterol,CVCL_1056,plate4,0.15384615384615385
+cytobridge_full,101,128,Vilanterol,CVCL_1285,plate4,0.23076923076923078
+cytobridge_full,101,129,Vilanterol,CVCL_1517,plate4,0.3076923076923077
+cytobridge_full,101,130,Vinblastine (sulfate),CVCL_0023,plate4,0.07692307692307693
+cytobridge_full,101,131,Vinblastine (sulfate),CVCL_0131,plate4,0.7692307692307693
+cytobridge_full,101,132,Vinblastine (sulfate),CVCL_0293,plate4,0.0
+cytobridge_full,101,133,Vinblastine (sulfate),CVCL_0399,plate4,0.15384615384615385
+cytobridge_full,101,134,Vinblastine (sulfate),CVCL_0459,plate4,0.23076923076923078
+cytobridge_full,101,135,Vinblastine (sulfate),CVCL_0480,plate4,0.6153846153846154
+cytobridge_full,101,136,Vinblastine (sulfate),CVCL_0546,plate4,0.8461538461538461
+cytobridge_full,101,137,Vinblastine (sulfate),CVCL_1056,plate4,0.6153846153846154
+cytobridge_full,101,138,Vinblastine (sulfate),CVCL_1285,plate4,0.38461538461538464
+cytobridge_full,101,139,Vinblastine (sulfate),CVCL_1517,plate4,0.5384615384615384
+random_token,11,0,8-Hydroxyquinoline,CVCL_0023,plate4,0.15384615384615385
+random_token,11,1,8-Hydroxyquinoline,CVCL_0131,plate4,0.38461538461538464
+random_token,11,2,8-Hydroxyquinoline,CVCL_0293,plate4,1.0
+random_token,11,3,8-Hydroxyquinoline,CVCL_0399,plate4,0.23076923076923078
+random_token,11,4,8-Hydroxyquinoline,CVCL_0459,plate4,0.15384615384615385
+random_token,11,5,8-Hydroxyquinoline,CVCL_0480,plate4,0.3076923076923077
+random_token,11,6,8-Hydroxyquinoline,CVCL_0546,plate4,0.0
+random_token,11,7,8-Hydroxyquinoline,CVCL_1056,plate4,0.3076923076923077
+random_token,11,8,8-Hydroxyquinoline,CVCL_1285,plate4,0.15384615384615385
+random_token,11,9,8-Hydroxyquinoline,CVCL_1517,plate4,0.3076923076923077
+random_token,11,10,Aliskiren,CVCL_0023,plate4,1.0
+random_token,11,11,Aliskiren,CVCL_0131,plate4,0.7692307692307693
+random_token,11,12,Aliskiren,CVCL_0293,plate4,0.8461538461538461
+random_token,11,13,Aliskiren,CVCL_0399,plate4,1.0
+random_token,11,14,Aliskiren,CVCL_0459,plate4,0.5384615384615384
+random_token,11,15,Aliskiren,CVCL_0480,plate4,0.5384615384615384
+random_token,11,16,Aliskiren,CVCL_0546,plate4,0.3076923076923077
+random_token,11,17,Aliskiren,CVCL_1056,plate4,0.9230769230769231
+random_token,11,18,Aliskiren,CVCL_1285,plate4,0.38461538461538464
+random_token,11,19,Aliskiren,CVCL_1517,plate4,0.6923076923076923
+random_token,11,20,Baicalin,CVCL_0023,plate4,0.7692307692307693
+random_token,11,21,Baicalin,CVCL_0131,plate4,0.5384615384615384
+random_token,11,22,Baicalin,CVCL_0293,plate4,0.7692307692307693
+random_token,11,23,Baicalin,CVCL_0399,plate4,0.7692307692307693
+random_token,11,24,Baicalin,CVCL_0459,plate4,0.6153846153846154
+random_token,11,25,Baicalin,CVCL_0480,plate4,0.23076923076923078
+random_token,11,26,Baicalin,CVCL_0546,plate4,0.6153846153846154
+random_token,11,27,Baicalin,CVCL_1056,plate4,0.3076923076923077
+random_token,11,28,Baicalin,CVCL_1285,plate4,0.38461538461538464
+random_token,11,29,Baicalin,CVCL_1517,plate4,0.6153846153846154
+random_token,11,30,Busulfan,CVCL_0023,plate4,0.46153846153846156
+random_token,11,31,Busulfan,CVCL_0131,plate4,0.07692307692307693
+random_token,11,32,Busulfan,CVCL_0293,plate4,0.6153846153846154
+random_token,11,33,Busulfan,CVCL_0399,plate4,0.6153846153846154
+random_token,11,34,Busulfan,CVCL_0459,plate4,0.07692307692307693
+random_token,11,35,Busulfan,CVCL_0480,plate4,0.15384615384615385
+random_token,11,36,Busulfan,CVCL_0546,plate4,0.46153846153846156
+random_token,11,37,Busulfan,CVCL_1056,plate4,0.46153846153846156
+random_token,11,38,Busulfan,CVCL_1285,plate4,0.5384615384615384
+random_token,11,39,Busulfan,CVCL_1517,plate4,0.23076923076923078
+random_token,11,40,Chlorhexidine (diacetate),CVCL_0023,plate4,0.23076923076923078
+random_token,11,41,Chlorhexidine (diacetate),CVCL_0131,plate4,0.0
+random_token,11,42,Chlorhexidine (diacetate),CVCL_0293,plate4,0.15384615384615385
+random_token,11,43,Chlorhexidine (diacetate),CVCL_0399,plate4,0.0
+random_token,11,44,Chlorhexidine (diacetate),CVCL_0459,plate4,0.5384615384615384
+random_token,11,45,Chlorhexidine (diacetate),CVCL_0480,plate4,0.07692307692307693
+random_token,11,46,Chlorhexidine (diacetate),CVCL_0546,plate4,0.46153846153846156
+random_token,11,47,Chlorhexidine (diacetate),CVCL_1056,plate4,0.0
+random_token,11,48,Chlorhexidine (diacetate),CVCL_1285,plate4,0.15384615384615385
+random_token,11,49,Chlorhexidine (diacetate),CVCL_1517,plate4,0.07692307692307693
+random_token,11,50,Fusidic acid,CVCL_0023,plate4,0.6923076923076923
+random_token,11,51,Fusidic acid,CVCL_0131,plate4,0.5384615384615384
+random_token,11,52,Fusidic acid,CVCL_0293,plate4,0.5384615384615384
+random_token,11,53,Fusidic acid,CVCL_0399,plate4,0.5384615384615384
+random_token,11,54,Fusidic acid,CVCL_0459,plate4,0.7692307692307693
+random_token,11,55,Fusidic acid,CVCL_0480,plate4,0.6923076923076923
+random_token,11,56,Fusidic acid,CVCL_0546,plate4,0.07692307692307693
+random_token,11,57,Fusidic acid,CVCL_1056,plate4,0.6153846153846154
+random_token,11,58,Fusidic acid,CVCL_1285,plate4,0.7692307692307693
+random_token,11,59,Fusidic acid,CVCL_1517,plate4,0.7692307692307693
+random_token,11,60,Gallic acid,CVCL_0023,plate4,0.8461538461538461
+random_token,11,61,Gallic acid,CVCL_0131,plate4,0.9230769230769231
+random_token,11,62,Gallic acid,CVCL_0293,plate4,0.6923076923076923
+random_token,11,63,Gallic acid,CVCL_0399,plate4,0.3076923076923077
+random_token,11,64,Gallic acid,CVCL_0459,plate4,0.38461538461538464
+random_token,11,65,Gallic acid,CVCL_0480,plate4,0.7692307692307693
+random_token,11,66,Gallic acid,CVCL_0546,plate4,0.7692307692307693
+random_token,11,67,Gallic acid,CVCL_1056,plate4,0.8461538461538461
+random_token,11,68,Gallic acid,CVCL_1285,plate4,0.9230769230769231
+random_token,11,69,Gallic acid,CVCL_1517,plate4,0.8461538461538461
+random_token,11,70,Idarubicin (hydrochloride),CVCL_0023,plate4,0.38461538461538464
+random_token,11,71,Idarubicin (hydrochloride),CVCL_0131,plate4,0.6153846153846154
+random_token,11,72,Idarubicin (hydrochloride),CVCL_0293,plate4,0.9230769230769231
+random_token,11,73,Idarubicin (hydrochloride),CVCL_0399,plate4,0.15384615384615385
+random_token,11,74,Idarubicin (hydrochloride),CVCL_0459,plate4,1.0
+random_token,11,75,Idarubicin (hydrochloride),CVCL_0480,plate4,1.0
+random_token,11,76,Idarubicin (hydrochloride),CVCL_0546,plate4,0.8461538461538461
+random_token,11,77,Idarubicin (hydrochloride),CVCL_1056,plate4,0.6923076923076923
+random_token,11,78,Idarubicin (hydrochloride),CVCL_1285,plate4,0.8461538461538461
+random_token,11,79,Idarubicin (hydrochloride),CVCL_1517,plate4,1.0
+random_token,11,80,Larotrectinib,CVCL_0023,plate4,0.9230769230769231
+random_token,11,81,Larotrectinib,CVCL_0131,plate4,1.0
+random_token,11,82,Larotrectinib,CVCL_0293,plate4,0.38461538461538464
+random_token,11,83,Larotrectinib,CVCL_0399,plate4,0.6923076923076923
+random_token,11,84,Larotrectinib,CVCL_0459,plate4,0.23076923076923078
+random_token,11,85,Larotrectinib,CVCL_0480,plate4,0.9230769230769231
+random_token,11,86,Larotrectinib,CVCL_0546,plate4,1.0
+random_token,11,87,Larotrectinib,CVCL_1056,plate4,0.9230769230769231
+random_token,11,88,Larotrectinib,CVCL_1285,plate4,1.0
+random_token,11,89,Larotrectinib,CVCL_1517,plate4,0.9230769230769231
+random_token,11,90,Lenalidomide (hemihydrate),CVCL_0023,plate4,0.0
+random_token,11,91,Lenalidomide (hemihydrate),CVCL_0131,plate4,0.23076923076923078
+random_token,11,92,Lenalidomide (hemihydrate),CVCL_0293,plate4,0.07692307692307693
+random_token,11,93,Lenalidomide (hemihydrate),CVCL_0399,plate4,0.46153846153846156
+random_token,11,94,Lenalidomide (hemihydrate),CVCL_0459,plate4,0.0
+random_token,11,95,Lenalidomide (hemihydrate),CVCL_0480,plate4,0.0
+random_token,11,96,Lenalidomide (hemihydrate),CVCL_0546,plate4,0.07692307692307693
+random_token,11,97,Lenalidomide (hemihydrate),CVCL_1056,plate4,0.07692307692307693
+random_token,11,98,Lenalidomide (hemihydrate),CVCL_1285,plate4,0.0
+random_token,11,99,Lenalidomide (hemihydrate),CVCL_1517,plate4,0.0
+random_token,11,100,Quinestrol,CVCL_0023,plate4,0.15384615384615385
+random_token,11,101,Quinestrol,CVCL_0131,plate4,0.8461538461538461
+random_token,11,102,Quinestrol,CVCL_0293,plate4,0.38461538461538464
+random_token,11,103,Quinestrol,CVCL_0399,plate4,0.9230769230769231
+random_token,11,104,Quinestrol,CVCL_0459,plate4,0.6923076923076923
+random_token,11,105,Quinestrol,CVCL_0480,plate4,0.8461538461538461
+random_token,11,106,Quinestrol,CVCL_0546,plate4,0.23076923076923078
+random_token,11,107,Quinestrol,CVCL_1056,plate4,0.7692307692307693
+random_token,11,108,Quinestrol,CVCL_1285,plate4,0.6923076923076923
+random_token,11,109,Quinestrol,CVCL_1517,plate4,0.46153846153846156
+random_token,11,110,Triamcinolone,CVCL_0023,plate4,0.6923076923076923
+random_token,11,111,Triamcinolone,CVCL_0131,plate4,0.15384615384615385
+random_token,11,112,Triamcinolone,CVCL_0293,plate4,0.3076923076923077
+random_token,11,113,Triamcinolone,CVCL_0399,plate4,0.38461538461538464
+random_token,11,114,Triamcinolone,CVCL_0459,plate4,0.8461538461538461
+random_token,11,115,Triamcinolone,CVCL_0480,plate4,0.46153846153846156
+random_token,11,116,Triamcinolone,CVCL_0546,plate4,0.5384615384615384
+random_token,11,117,Triamcinolone,CVCL_1056,plate4,0.23076923076923078
+random_token,11,118,Triamcinolone,CVCL_1285,plate4,0.6153846153846154
+random_token,11,119,Triamcinolone,CVCL_1517,plate4,0.15384615384615385
+random_token,11,120,Vilanterol,CVCL_0023,plate4,0.5384615384615384
+random_token,11,121,Vilanterol,CVCL_0131,plate4,0.3076923076923077
+random_token,11,122,Vilanterol,CVCL_0293,plate4,0.23076923076923078
+random_token,11,123,Vilanterol,CVCL_0399,plate4,0.8461538461538461
+random_token,11,124,Vilanterol,CVCL_0459,plate4,0.8461538461538461
+random_token,11,125,Vilanterol,CVCL_0480,plate4,0.38461538461538464
+random_token,11,126,Vilanterol,CVCL_0546,plate4,0.6923076923076923
+random_token,11,127,Vilanterol,CVCL_1056,plate4,0.15384615384615385
+random_token,11,128,Vilanterol,CVCL_1285,plate4,0.07692307692307693
+random_token,11,129,Vilanterol,CVCL_1517,plate4,0.38461538461538464
+random_token,11,130,Vinblastine (sulfate),CVCL_0023,plate4,0.07692307692307693
+random_token,11,131,Vinblastine (sulfate),CVCL_0131,plate4,0.7692307692307693
+random_token,11,132,Vinblastine (sulfate),CVCL_0293,plate4,0.0
+random_token,11,133,Vinblastine (sulfate),CVCL_0399,plate4,0.07692307692307693
+random_token,11,134,Vinblastine (sulfate),CVCL_0459,plate4,0.3076923076923077
+random_token,11,135,Vinblastine (sulfate),CVCL_0480,plate4,0.6153846153846154
+random_token,11,136,Vinblastine (sulfate),CVCL_0546,plate4,0.9230769230769231
+random_token,11,137,Vinblastine (sulfate),CVCL_1056,plate4,0.5384615384615384
+random_token,11,138,Vinblastine (sulfate),CVCL_1285,plate4,0.46153846153846156
+random_token,11,139,Vinblastine (sulfate),CVCL_1517,plate4,0.5384615384615384
+random_token,23,0,8-Hydroxyquinoline,CVCL_0023,plate4,0.3076923076923077
+random_token,23,1,8-Hydroxyquinoline,CVCL_0131,plate4,0.3076923076923077
+random_token,23,2,8-Hydroxyquinoline,CVCL_0293,plate4,1.0
+random_token,23,3,8-Hydroxyquinoline,CVCL_0399,plate4,0.3076923076923077
+random_token,23,4,8-Hydroxyquinoline,CVCL_0459,plate4,0.15384615384615385
+random_token,23,5,8-Hydroxyquinoline,CVCL_0480,plate4,0.3076923076923077
+random_token,23,6,8-Hydroxyquinoline,CVCL_0546,plate4,0.07692307692307693
+random_token,23,7,8-Hydroxyquinoline,CVCL_1056,plate4,0.23076923076923078
+random_token,23,8,8-Hydroxyquinoline,CVCL_1285,plate4,0.07692307692307693
+random_token,23,9,8-Hydroxyquinoline,CVCL_1517,plate4,0.38461538461538464
+random_token,23,10,Aliskiren,CVCL_0023,plate4,1.0
+random_token,23,11,Aliskiren,CVCL_0131,plate4,0.6923076923076923
+random_token,23,12,Aliskiren,CVCL_0293,plate4,0.8461538461538461
+random_token,23,13,Aliskiren,CVCL_0399,plate4,1.0
+random_token,23,14,Aliskiren,CVCL_0459,plate4,0.38461538461538464
+random_token,23,15,Aliskiren,CVCL_0480,plate4,0.5384615384615384
+random_token,23,16,Aliskiren,CVCL_0546,plate4,0.3076923076923077
+random_token,23,17,Aliskiren,CVCL_1056,plate4,0.8461538461538461
+random_token,23,18,Aliskiren,CVCL_1285,plate4,0.38461538461538464
+random_token,23,19,Aliskiren,CVCL_1517,plate4,0.6923076923076923
+random_token,23,20,Baicalin,CVCL_0023,plate4,0.6923076923076923
+random_token,23,21,Baicalin,CVCL_0131,plate4,0.46153846153846156
+random_token,23,22,Baicalin,CVCL_0293,plate4,0.7692307692307693
+random_token,23,23,Baicalin,CVCL_0399,plate4,0.8461538461538461
+random_token,23,24,Baicalin,CVCL_0459,plate4,0.6153846153846154
+random_token,23,25,Baicalin,CVCL_0480,plate4,0.23076923076923078
+random_token,23,26,Baicalin,CVCL_0546,plate4,0.6153846153846154
+random_token,23,27,Baicalin,CVCL_1056,plate4,0.3076923076923077
+random_token,23,28,Baicalin,CVCL_1285,plate4,0.46153846153846156
+random_token,23,29,Baicalin,CVCL_1517,plate4,0.6153846153846154
+random_token,23,30,Busulfan,CVCL_0023,plate4,0.46153846153846156
+random_token,23,31,Busulfan,CVCL_0131,plate4,0.07692307692307693
+random_token,23,32,Busulfan,CVCL_0293,plate4,0.46153846153846156
+random_token,23,33,Busulfan,CVCL_0399,plate4,0.38461538461538464
+random_token,23,34,Busulfan,CVCL_0459,plate4,0.07692307692307693
+random_token,23,35,Busulfan,CVCL_0480,plate4,0.15384615384615385
+random_token,23,36,Busulfan,CVCL_0546,plate4,0.46153846153846156
+random_token,23,37,Busulfan,CVCL_1056,plate4,0.46153846153846156
+random_token,23,38,Busulfan,CVCL_1285,plate4,0.5384615384615384
+random_token,23,39,Busulfan,CVCL_1517,plate4,0.23076923076923078
+random_token,23,40,Chlorhexidine (diacetate),CVCL_0023,plate4,0.23076923076923078
+random_token,23,41,Chlorhexidine (diacetate),CVCL_0131,plate4,0.0
+random_token,23,42,Chlorhexidine (diacetate),CVCL_0293,plate4,0.15384615384615385
+random_token,23,43,Chlorhexidine (diacetate),CVCL_0399,plate4,0.0
+random_token,23,44,Chlorhexidine (diacetate),CVCL_0459,plate4,0.6923076923076923
+random_token,23,45,Chlorhexidine (diacetate),CVCL_0480,plate4,0.07692307692307693
+random_token,23,46,Chlorhexidine (diacetate),CVCL_0546,plate4,0.38461538461538464
+random_token,23,47,Chlorhexidine (diacetate),CVCL_1056,plate4,0.0
+random_token,23,48,Chlorhexidine (diacetate),CVCL_1285,plate4,0.15384615384615385
+random_token,23,49,Chlorhexidine (diacetate),CVCL_1517,plate4,0.07692307692307693
+random_token,23,50,Fusidic acid,CVCL_0023,plate4,0.6153846153846154
+random_token,23,51,Fusidic acid,CVCL_0131,plate4,0.5384615384615384
+random_token,23,52,Fusidic acid,CVCL_0293,plate4,0.6153846153846154
+random_token,23,53,Fusidic acid,CVCL_0399,plate4,0.6153846153846154
+random_token,23,54,Fusidic acid,CVCL_0459,plate4,0.7692307692307693
+random_token,23,55,Fusidic acid,CVCL_0480,plate4,0.6153846153846154
+random_token,23,56,Fusidic acid,CVCL_0546,plate4,0.0
+random_token,23,57,Fusidic acid,CVCL_1056,plate4,0.46153846153846156
+random_token,23,58,Fusidic acid,CVCL_1285,plate4,0.7692307692307693
+random_token,23,59,Fusidic acid,CVCL_1517,plate4,0.6923076923076923
+random_token,23,60,Gallic acid,CVCL_0023,plate4,0.8461538461538461
+random_token,23,61,Gallic acid,CVCL_0131,plate4,0.9230769230769231
+random_token,23,62,Gallic acid,CVCL_0293,plate4,0.6923076923076923
+random_token,23,63,Gallic acid,CVCL_0399,plate4,0.23076923076923078
+random_token,23,64,Gallic acid,CVCL_0459,plate4,0.38461538461538464
+random_token,23,65,Gallic acid,CVCL_0480,plate4,0.7692307692307693
+random_token,23,66,Gallic acid,CVCL_0546,plate4,0.7692307692307693
+random_token,23,67,Gallic acid,CVCL_1056,plate4,0.9230769230769231
+random_token,23,68,Gallic acid,CVCL_1285,plate4,0.8461538461538461
+random_token,23,69,Gallic acid,CVCL_1517,plate4,0.8461538461538461
+random_token,23,70,Idarubicin (hydrochloride),CVCL_0023,plate4,0.38461538461538464
+random_token,23,71,Idarubicin (hydrochloride),CVCL_0131,plate4,0.6153846153846154
+random_token,23,72,Idarubicin (hydrochloride),CVCL_0293,plate4,0.9230769230769231
+random_token,23,73,Idarubicin (hydrochloride),CVCL_0399,plate4,0.15384615384615385
+random_token,23,74,Idarubicin (hydrochloride),CVCL_0459,plate4,1.0
+random_token,23,75,Idarubicin (hydrochloride),CVCL_0480,plate4,1.0
+random_token,23,76,Idarubicin (hydrochloride),CVCL_0546,plate4,0.9230769230769231
+random_token,23,77,Idarubicin (hydrochloride),CVCL_1056,plate4,0.6923076923076923
+random_token,23,78,Idarubicin (hydrochloride),CVCL_1285,plate4,0.9230769230769231
+random_token,23,79,Idarubicin (hydrochloride),CVCL_1517,plate4,0.9230769230769231
+random_token,23,80,Larotrectinib,CVCL_0023,plate4,0.9230769230769231
+random_token,23,81,Larotrectinib,CVCL_0131,plate4,1.0
+random_token,23,82,Larotrectinib,CVCL_0293,plate4,0.38461538461538464
+random_token,23,83,Larotrectinib,CVCL_0399,plate4,0.6923076923076923
+random_token,23,84,Larotrectinib,CVCL_0459,plate4,0.3076923076923077
+random_token,23,85,Larotrectinib,CVCL_0480,plate4,0.9230769230769231
+random_token,23,86,Larotrectinib,CVCL_0546,plate4,1.0
+random_token,23,87,Larotrectinib,CVCL_1056,plate4,1.0
+random_token,23,88,Larotrectinib,CVCL_1285,plate4,1.0
+random_token,23,89,Larotrectinib,CVCL_1517,plate4,1.0
+random_token,23,90,Lenalidomide (hemihydrate),CVCL_0023,plate4,0.0
+random_token,23,91,Lenalidomide (hemihydrate),CVCL_0131,plate4,0.15384615384615385
+random_token,23,92,Lenalidomide (hemihydrate),CVCL_0293,plate4,0.0
+random_token,23,93,Lenalidomide (hemihydrate),CVCL_0399,plate4,0.5384615384615384
+random_token,23,94,Lenalidomide (hemihydrate),CVCL_0459,plate4,0.0
+random_token,23,95,Lenalidomide (hemihydrate),CVCL_0480,plate4,0.0
+random_token,23,96,Lenalidomide (hemihydrate),CVCL_0546,plate4,0.15384615384615385
+random_token,23,97,Lenalidomide (hemihydrate),CVCL_1056,plate4,0.07692307692307693
+random_token,23,98,Lenalidomide (hemihydrate),CVCL_1285,plate4,0.0
+random_token,23,99,Lenalidomide (hemihydrate),CVCL_1517,plate4,0.0
+random_token,23,100,Quinestrol,CVCL_0023,plate4,0.15384615384615385
+random_token,23,101,Quinestrol,CVCL_0131,plate4,0.8461538461538461
+random_token,23,102,Quinestrol,CVCL_0293,plate4,0.46153846153846156
+random_token,23,103,Quinestrol,CVCL_0399,plate4,0.9230769230769231
+random_token,23,104,Quinestrol,CVCL_0459,plate4,0.5384615384615384
+random_token,23,105,Quinestrol,CVCL_0480,plate4,0.8461538461538461
+random_token,23,106,Quinestrol,CVCL_0546,plate4,0.23076923076923078
+random_token,23,107,Quinestrol,CVCL_1056,plate4,0.7692307692307693
+random_token,23,108,Quinestrol,CVCL_1285,plate4,0.6923076923076923
+random_token,23,109,Quinestrol,CVCL_1517,plate4,0.38461538461538464
+random_token,23,110,Triamcinolone,CVCL_0023,plate4,0.7692307692307693
+random_token,23,111,Triamcinolone,CVCL_0131,plate4,0.15384615384615385
+random_token,23,112,Triamcinolone,CVCL_0293,plate4,0.3076923076923077
+random_token,23,113,Triamcinolone,CVCL_0399,plate4,0.38461538461538464
+random_token,23,114,Triamcinolone,CVCL_0459,plate4,0.9230769230769231
+random_token,23,115,Triamcinolone,CVCL_0480,plate4,0.46153846153846156
+random_token,23,116,Triamcinolone,CVCL_0546,plate4,0.5384615384615384
+random_token,23,117,Triamcinolone,CVCL_1056,plate4,0.38461538461538464
+random_token,23,118,Triamcinolone,CVCL_1285,plate4,0.6153846153846154
+random_token,23,119,Triamcinolone,CVCL_1517,plate4,0.15384615384615385
+random_token,23,120,Vilanterol,CVCL_0023,plate4,0.5384615384615384
+random_token,23,121,Vilanterol,CVCL_0131,plate4,0.38461538461538464
+random_token,23,122,Vilanterol,CVCL_0293,plate4,0.23076923076923078
+random_token,23,123,Vilanterol,CVCL_0399,plate4,0.8461538461538461
+random_token,23,124,Vilanterol,CVCL_0459,plate4,0.8461538461538461
+random_token,23,125,Vilanterol,CVCL_0480,plate4,0.38461538461538464
+random_token,23,126,Vilanterol,CVCL_0546,plate4,0.6923076923076923
+random_token,23,127,Vilanterol,CVCL_1056,plate4,0.15384615384615385
+random_token,23,128,Vilanterol,CVCL_1285,plate4,0.15384615384615385
+random_token,23,129,Vilanterol,CVCL_1517,plate4,0.3076923076923077
+random_token,23,130,Vinblastine (sulfate),CVCL_0023,plate4,0.07692307692307693
+random_token,23,131,Vinblastine (sulfate),CVCL_0131,plate4,0.7692307692307693
+random_token,23,132,Vinblastine (sulfate),CVCL_0293,plate4,0.07692307692307693
+random_token,23,133,Vinblastine (sulfate),CVCL_0399,plate4,0.07692307692307693
+random_token,23,134,Vinblastine (sulfate),CVCL_0459,plate4,0.3076923076923077
+random_token,23,135,Vinblastine (sulfate),CVCL_0480,plate4,0.6923076923076923
+random_token,23,136,Vinblastine (sulfate),CVCL_0546,plate4,0.8461538461538461
+random_token,23,137,Vinblastine (sulfate),CVCL_1056,plate4,0.6153846153846154
+random_token,23,138,Vinblastine (sulfate),CVCL_1285,plate4,0.3076923076923077
+random_token,23,139,Vinblastine (sulfate),CVCL_1517,plate4,0.5384615384615384
+random_token,42,0,8-Hydroxyquinoline,CVCL_0023,plate4,0.3076923076923077
+random_token,42,1,8-Hydroxyquinoline,CVCL_0131,plate4,0.3076923076923077
+random_token,42,2,8-Hydroxyquinoline,CVCL_0293,plate4,1.0
+random_token,42,3,8-Hydroxyquinoline,CVCL_0399,plate4,0.23076923076923078
+random_token,42,4,8-Hydroxyquinoline,CVCL_0459,plate4,0.15384615384615385
+random_token,42,5,8-Hydroxyquinoline,CVCL_0480,plate4,0.3076923076923077
+random_token,42,6,8-Hydroxyquinoline,CVCL_0546,plate4,0.0
+random_token,42,7,8-Hydroxyquinoline,CVCL_1056,plate4,0.3076923076923077
+random_token,42,8,8-Hydroxyquinoline,CVCL_1285,plate4,0.07692307692307693
+random_token,42,9,8-Hydroxyquinoline,CVCL_1517,plate4,0.5384615384615384
+random_token,42,10,Aliskiren,CVCL_0023,plate4,1.0
+random_token,42,11,Aliskiren,CVCL_0131,plate4,0.6923076923076923
+random_token,42,12,Aliskiren,CVCL_0293,plate4,0.8461538461538461
+random_token,42,13,Aliskiren,CVCL_0399,plate4,1.0
+random_token,42,14,Aliskiren,CVCL_0459,plate4,0.38461538461538464
+random_token,42,15,Aliskiren,CVCL_0480,plate4,0.5384615384615384
+random_token,42,16,Aliskiren,CVCL_0546,plate4,0.3076923076923077
+random_token,42,17,Aliskiren,CVCL_1056,plate4,1.0
+random_token,42,18,Aliskiren,CVCL_1285,plate4,0.5384615384615384
+random_token,42,19,Aliskiren,CVCL_1517,plate4,0.7692307692307693
+random_token,42,20,Baicalin,CVCL_0023,plate4,0.6923076923076923
+random_token,42,21,Baicalin,CVCL_0131,plate4,0.46153846153846156
+random_token,42,22,Baicalin,CVCL_0293,plate4,0.7692307692307693
+random_token,42,23,Baicalin,CVCL_0399,plate4,0.7692307692307693
+random_token,42,24,Baicalin,CVCL_0459,plate4,0.6923076923076923
+random_token,42,25,Baicalin,CVCL_0480,plate4,0.23076923076923078
+random_token,42,26,Baicalin,CVCL_0546,plate4,0.6153846153846154
+random_token,42,27,Baicalin,CVCL_1056,plate4,0.38461538461538464
+random_token,42,28,Baicalin,CVCL_1285,plate4,0.38461538461538464
+random_token,42,29,Baicalin,CVCL_1517,plate4,0.6153846153846154
+random_token,42,30,Busulfan,CVCL_0023,plate4,0.5384615384615384
+random_token,42,31,Busulfan,CVCL_0131,plate4,0.07692307692307693
+random_token,42,32,Busulfan,CVCL_0293,plate4,0.6923076923076923
+random_token,42,33,Busulfan,CVCL_0399,plate4,0.6923076923076923
+random_token,42,34,Busulfan,CVCL_0459,plate4,0.07692307692307693
+random_token,42,35,Busulfan,CVCL_0480,plate4,0.15384615384615385
+random_token,42,36,Busulfan,CVCL_0546,plate4,0.46153846153846156
+random_token,42,37,Busulfan,CVCL_1056,plate4,0.5384615384615384
+random_token,42,38,Busulfan,CVCL_1285,plate4,0.5384615384615384
+random_token,42,39,Busulfan,CVCL_1517,plate4,0.23076923076923078
+random_token,42,40,Chlorhexidine (diacetate),CVCL_0023,plate4,0.15384615384615385
+random_token,42,41,Chlorhexidine (diacetate),CVCL_0131,plate4,0.0
+random_token,42,42,Chlorhexidine (diacetate),CVCL_0293,plate4,0.15384615384615385
+random_token,42,43,Chlorhexidine (diacetate),CVCL_0399,plate4,0.0
+random_token,42,44,Chlorhexidine (diacetate),CVCL_0459,plate4,0.46153846153846156
+random_token,42,45,Chlorhexidine (diacetate),CVCL_0480,plate4,0.07692307692307693
+random_token,42,46,Chlorhexidine (diacetate),CVCL_0546,plate4,0.38461538461538464
+random_token,42,47,Chlorhexidine (diacetate),CVCL_1056,plate4,0.0
+random_token,42,48,Chlorhexidine (diacetate),CVCL_1285,plate4,0.15384615384615385
+random_token,42,49,Chlorhexidine (diacetate),CVCL_1517,plate4,0.07692307692307693
+random_token,42,50,Fusidic acid,CVCL_0023,plate4,0.6153846153846154
+random_token,42,51,Fusidic acid,CVCL_0131,plate4,0.5384615384615384
+random_token,42,52,Fusidic acid,CVCL_0293,plate4,0.46153846153846156
+random_token,42,53,Fusidic acid,CVCL_0399,plate4,0.5384615384615384
+random_token,42,54,Fusidic acid,CVCL_0459,plate4,0.7692307692307693
+random_token,42,55,Fusidic acid,CVCL_0480,plate4,0.6153846153846154
+random_token,42,56,Fusidic acid,CVCL_0546,plate4,0.07692307692307693
+random_token,42,57,Fusidic acid,CVCL_1056,plate4,0.46153846153846156
+random_token,42,58,Fusidic acid,CVCL_1285,plate4,0.7692307692307693
+random_token,42,59,Fusidic acid,CVCL_1517,plate4,0.6923076923076923
+random_token,42,60,Gallic acid,CVCL_0023,plate4,0.8461538461538461
+random_token,42,61,Gallic acid,CVCL_0131,plate4,0.9230769230769231
+random_token,42,62,Gallic acid,CVCL_0293,plate4,0.6153846153846154
+random_token,42,63,Gallic acid,CVCL_0399,plate4,0.3076923076923077
+random_token,42,64,Gallic acid,CVCL_0459,plate4,0.46153846153846156
+random_token,42,65,Gallic acid,CVCL_0480,plate4,0.7692307692307693
+random_token,42,66,Gallic acid,CVCL_0546,plate4,0.8461538461538461
+random_token,42,67,Gallic acid,CVCL_1056,plate4,1.0
+random_token,42,68,Gallic acid,CVCL_1285,plate4,0.9230769230769231
+random_token,42,69,Gallic acid,CVCL_1517,plate4,0.8461538461538461
+random_token,42,70,Idarubicin (hydrochloride),CVCL_0023,plate4,0.38461538461538464
+random_token,42,71,Idarubicin (hydrochloride),CVCL_0131,plate4,0.6153846153846154
+random_token,42,72,Idarubicin (hydrochloride),CVCL_0293,plate4,0.9230769230769231
+random_token,42,73,Idarubicin (hydrochloride),CVCL_0399,plate4,0.15384615384615385
+random_token,42,74,Idarubicin (hydrochloride),CVCL_0459,plate4,1.0
+random_token,42,75,Idarubicin (hydrochloride),CVCL_0480,plate4,1.0
+random_token,42,76,Idarubicin (hydrochloride),CVCL_0546,plate4,0.9230769230769231
+random_token,42,77,Idarubicin (hydrochloride),CVCL_1056,plate4,0.6923076923076923
+random_token,42,78,Idarubicin (hydrochloride),CVCL_1285,plate4,0.8461538461538461
+random_token,42,79,Idarubicin (hydrochloride),CVCL_1517,plate4,1.0
+random_token,42,80,Larotrectinib,CVCL_0023,plate4,0.9230769230769231
+random_token,42,81,Larotrectinib,CVCL_0131,plate4,1.0
+random_token,42,82,Larotrectinib,CVCL_0293,plate4,0.38461538461538464
+random_token,42,83,Larotrectinib,CVCL_0399,plate4,0.6153846153846154
+random_token,42,84,Larotrectinib,CVCL_0459,plate4,0.3076923076923077
+random_token,42,85,Larotrectinib,CVCL_0480,plate4,0.9230769230769231
+random_token,42,86,Larotrectinib,CVCL_0546,plate4,1.0
+random_token,42,87,Larotrectinib,CVCL_1056,plate4,0.9230769230769231
+random_token,42,88,Larotrectinib,CVCL_1285,plate4,1.0
+random_token,42,89,Larotrectinib,CVCL_1517,plate4,0.9230769230769231
+random_token,42,90,Lenalidomide (hemihydrate),CVCL_0023,plate4,0.0
+random_token,42,91,Lenalidomide (hemihydrate),CVCL_0131,plate4,0.23076923076923078
+random_token,42,92,Lenalidomide (hemihydrate),CVCL_0293,plate4,0.07692307692307693
+random_token,42,93,Lenalidomide (hemihydrate),CVCL_0399,plate4,0.46153846153846156
+random_token,42,94,Lenalidomide (hemihydrate),CVCL_0459,plate4,0.0
+random_token,42,95,Lenalidomide (hemihydrate),CVCL_0480,plate4,0.0
+random_token,42,96,Lenalidomide (hemihydrate),CVCL_0546,plate4,0.15384615384615385
+random_token,42,97,Lenalidomide (hemihydrate),CVCL_1056,plate4,0.07692307692307693
+random_token,42,98,Lenalidomide (hemihydrate),CVCL_1285,plate4,0.0
+random_token,42,99,Lenalidomide (hemihydrate),CVCL_1517,plate4,0.0
+random_token,42,100,Quinestrol,CVCL_0023,plate4,0.23076923076923078
+random_token,42,101,Quinestrol,CVCL_0131,plate4,0.8461538461538461
+random_token,42,102,Quinestrol,CVCL_0293,plate4,0.5384615384615384
+random_token,42,103,Quinestrol,CVCL_0399,plate4,0.9230769230769231
+random_token,42,104,Quinestrol,CVCL_0459,plate4,0.6153846153846154
+random_token,42,105,Quinestrol,CVCL_0480,plate4,0.8461538461538461
+random_token,42,106,Quinestrol,CVCL_0546,plate4,0.23076923076923078
+random_token,42,107,Quinestrol,CVCL_1056,plate4,0.7692307692307693
+random_token,42,108,Quinestrol,CVCL_1285,plate4,0.6923076923076923
+random_token,42,109,Quinestrol,CVCL_1517,plate4,0.38461538461538464
+random_token,42,110,Triamcinolone,CVCL_0023,plate4,0.7692307692307693
+random_token,42,111,Triamcinolone,CVCL_0131,plate4,0.15384615384615385
+random_token,42,112,Triamcinolone,CVCL_0293,plate4,0.3076923076923077
+random_token,42,113,Triamcinolone,CVCL_0399,plate4,0.38461538461538464
+random_token,42,114,Triamcinolone,CVCL_0459,plate4,0.8461538461538461
+random_token,42,115,Triamcinolone,CVCL_0480,plate4,0.46153846153846156
+random_token,42,116,Triamcinolone,CVCL_0546,plate4,0.5384615384615384
+random_token,42,117,Triamcinolone,CVCL_1056,plate4,0.23076923076923078
+random_token,42,118,Triamcinolone,CVCL_1285,plate4,0.6153846153846154
+random_token,42,119,Triamcinolone,CVCL_1517,plate4,0.15384615384615385
+random_token,42,120,Vilanterol,CVCL_0023,plate4,0.46153846153846156
+random_token,42,121,Vilanterol,CVCL_0131,plate4,0.3076923076923077
+random_token,42,122,Vilanterol,CVCL_0293,plate4,0.23076923076923078
+random_token,42,123,Vilanterol,CVCL_0399,plate4,0.8461538461538461
+random_token,42,124,Vilanterol,CVCL_0459,plate4,0.9230769230769231
+random_token,42,125,Vilanterol,CVCL_0480,plate4,0.38461538461538464
+random_token,42,126,Vilanterol,CVCL_0546,plate4,0.6923076923076923
+random_token,42,127,Vilanterol,CVCL_1056,plate4,0.15384615384615385
+random_token,42,128,Vilanterol,CVCL_1285,plate4,0.15384615384615385
+random_token,42,129,Vilanterol,CVCL_1517,plate4,0.3076923076923077
+random_token,42,130,Vinblastine (sulfate),CVCL_0023,plate4,0.07692307692307693
+random_token,42,131,Vinblastine (sulfate),CVCL_0131,plate4,0.7692307692307693
+random_token,42,132,Vinblastine (sulfate),CVCL_0293,plate4,0.07692307692307693
+random_token,42,133,Vinblastine (sulfate),CVCL_0399,plate4,0.07692307692307693
+random_token,42,134,Vinblastine (sulfate),CVCL_0459,plate4,0.23076923076923078
+random_token,42,135,Vinblastine (sulfate),CVCL_0480,plate4,0.6923076923076923
+random_token,42,136,Vinblastine (sulfate),CVCL_0546,plate4,0.7692307692307693
+random_token,42,137,Vinblastine (sulfate),CVCL_1056,plate4,0.6153846153846154
+random_token,42,138,Vinblastine (sulfate),CVCL_1285,plate4,0.3076923076923077
+random_token,42,139,Vinblastine (sulfate),CVCL_1517,plate4,0.46153846153846156
+random_token,67,0,8-Hydroxyquinoline,CVCL_0023,plate4,0.3076923076923077
+random_token,67,1,8-Hydroxyquinoline,CVCL_0131,plate4,0.38461538461538464
+random_token,67,2,8-Hydroxyquinoline,CVCL_0293,plate4,1.0
+random_token,67,3,8-Hydroxyquinoline,CVCL_0399,plate4,0.23076923076923078
+random_token,67,4,8-Hydroxyquinoline,CVCL_0459,plate4,0.15384615384615385
+random_token,67,5,8-Hydroxyquinoline,CVCL_0480,plate4,0.3076923076923077
+random_token,67,6,8-Hydroxyquinoline,CVCL_0546,plate4,0.07692307692307693
+random_token,67,7,8-Hydroxyquinoline,CVCL_1056,plate4,0.3076923076923077
+random_token,67,8,8-Hydroxyquinoline,CVCL_1285,plate4,0.07692307692307693
+random_token,67,9,8-Hydroxyquinoline,CVCL_1517,plate4,0.38461538461538464
+random_token,67,10,Aliskiren,CVCL_0023,plate4,1.0
+random_token,67,11,Aliskiren,CVCL_0131,plate4,0.6923076923076923
+random_token,67,12,Aliskiren,CVCL_0293,plate4,0.8461538461538461
+random_token,67,13,Aliskiren,CVCL_0399,plate4,1.0
+random_token,67,14,Aliskiren,CVCL_0459,plate4,0.38461538461538464
+random_token,67,15,Aliskiren,CVCL_0480,plate4,0.5384615384615384
+random_token,67,16,Aliskiren,CVCL_0546,plate4,0.38461538461538464
+random_token,67,17,Aliskiren,CVCL_1056,plate4,0.9230769230769231
+random_token,67,18,Aliskiren,CVCL_1285,plate4,0.38461538461538464
+random_token,67,19,Aliskiren,CVCL_1517,plate4,0.6923076923076923
+random_token,67,20,Baicalin,CVCL_0023,plate4,0.7692307692307693
+random_token,67,21,Baicalin,CVCL_0131,plate4,0.3076923076923077
+random_token,67,22,Baicalin,CVCL_0293,plate4,0.7692307692307693
+random_token,67,23,Baicalin,CVCL_0399,plate4,0.7692307692307693
+random_token,67,24,Baicalin,CVCL_0459,plate4,0.6153846153846154
+random_token,67,25,Baicalin,CVCL_0480,plate4,0.23076923076923078
+random_token,67,26,Baicalin,CVCL_0546,plate4,0.6153846153846154
+random_token,67,27,Baicalin,CVCL_1056,plate4,0.38461538461538464
+random_token,67,28,Baicalin,CVCL_1285,plate4,0.3076923076923077
+random_token,67,29,Baicalin,CVCL_1517,plate4,0.6153846153846154
+random_token,67,30,Busulfan,CVCL_0023,plate4,0.46153846153846156
+random_token,67,31,Busulfan,CVCL_0131,plate4,0.07692307692307693
+random_token,67,32,Busulfan,CVCL_0293,plate4,0.6923076923076923
+random_token,67,33,Busulfan,CVCL_0399,plate4,0.6153846153846154
+random_token,67,34,Busulfan,CVCL_0459,plate4,0.0
+random_token,67,35,Busulfan,CVCL_0480,plate4,0.15384615384615385
+random_token,67,36,Busulfan,CVCL_0546,plate4,0.46153846153846156
+random_token,67,37,Busulfan,CVCL_1056,plate4,0.5384615384615384
+random_token,67,38,Busulfan,CVCL_1285,plate4,0.5384615384615384
+random_token,67,39,Busulfan,CVCL_1517,plate4,0.23076923076923078
+random_token,67,40,Chlorhexidine (diacetate),CVCL_0023,plate4,0.15384615384615385
+random_token,67,41,Chlorhexidine (diacetate),CVCL_0131,plate4,0.0
+random_token,67,42,Chlorhexidine (diacetate),CVCL_0293,plate4,0.15384615384615385
+random_token,67,43,Chlorhexidine (diacetate),CVCL_0399,plate4,0.0
+random_token,67,44,Chlorhexidine (diacetate),CVCL_0459,plate4,0.6923076923076923
+random_token,67,45,Chlorhexidine (diacetate),CVCL_0480,plate4,0.07692307692307693
+random_token,67,46,Chlorhexidine (diacetate),CVCL_0546,plate4,0.3076923076923077
+random_token,67,47,Chlorhexidine (diacetate),CVCL_1056,plate4,0.0
+random_token,67,48,Chlorhexidine (diacetate),CVCL_1285,plate4,0.23076923076923078
+random_token,67,49,Chlorhexidine (diacetate),CVCL_1517,plate4,0.07692307692307693
+random_token,67,50,Fusidic acid,CVCL_0023,plate4,0.6153846153846154
+random_token,67,51,Fusidic acid,CVCL_0131,plate4,0.5384615384615384
+random_token,67,52,Fusidic acid,CVCL_0293,plate4,0.5384615384615384
+random_token,67,53,Fusidic acid,CVCL_0399,plate4,0.5384615384615384
+random_token,67,54,Fusidic acid,CVCL_0459,plate4,0.6923076923076923
+random_token,67,55,Fusidic acid,CVCL_0480,plate4,0.6153846153846154
+random_token,67,56,Fusidic acid,CVCL_0546,plate4,0.0
+random_token,67,57,Fusidic acid,CVCL_1056,plate4,0.46153846153846156
+random_token,67,58,Fusidic acid,CVCL_1285,plate4,0.7692307692307693
+random_token,67,59,Fusidic acid,CVCL_1517,plate4,0.7692307692307693
+random_token,67,60,Gallic acid,CVCL_0023,plate4,0.8461538461538461
+random_token,67,61,Gallic acid,CVCL_0131,plate4,0.9230769230769231
+random_token,67,62,Gallic acid,CVCL_0293,plate4,0.5384615384615384
+random_token,67,63,Gallic acid,CVCL_0399,plate4,0.3076923076923077
+random_token,67,64,Gallic acid,CVCL_0459,plate4,0.46153846153846156
+random_token,67,65,Gallic acid,CVCL_0480,plate4,0.7692307692307693
+random_token,67,66,Gallic acid,CVCL_0546,plate4,0.7692307692307693
+random_token,67,67,Gallic acid,CVCL_1056,plate4,0.9230769230769231
+random_token,67,68,Gallic acid,CVCL_1285,plate4,0.9230769230769231
+random_token,67,69,Gallic acid,CVCL_1517,plate4,0.8461538461538461
+random_token,67,70,Idarubicin (hydrochloride),CVCL_0023,plate4,0.38461538461538464
+random_token,67,71,Idarubicin (hydrochloride),CVCL_0131,plate4,0.6153846153846154
+random_token,67,72,Idarubicin (hydrochloride),CVCL_0293,plate4,0.9230769230769231
+random_token,67,73,Idarubicin (hydrochloride),CVCL_0399,plate4,0.07692307692307693
+random_token,67,74,Idarubicin (hydrochloride),CVCL_0459,plate4,1.0
+random_token,67,75,Idarubicin (hydrochloride),CVCL_0480,plate4,1.0
+random_token,67,76,Idarubicin (hydrochloride),CVCL_0546,plate4,0.9230769230769231
+random_token,67,77,Idarubicin (hydrochloride),CVCL_1056,plate4,0.6923076923076923
+random_token,67,78,Idarubicin (hydrochloride),CVCL_1285,plate4,0.8461538461538461
+random_token,67,79,Idarubicin (hydrochloride),CVCL_1517,plate4,1.0
+random_token,67,80,Larotrectinib,CVCL_0023,plate4,0.9230769230769231
+random_token,67,81,Larotrectinib,CVCL_0131,plate4,1.0
+random_token,67,82,Larotrectinib,CVCL_0293,plate4,0.38461538461538464
+random_token,67,83,Larotrectinib,CVCL_0399,plate4,0.6153846153846154
+random_token,67,84,Larotrectinib,CVCL_0459,plate4,0.23076923076923078
+random_token,67,85,Larotrectinib,CVCL_0480,plate4,0.9230769230769231
+random_token,67,86,Larotrectinib,CVCL_0546,plate4,1.0
+random_token,67,87,Larotrectinib,CVCL_1056,plate4,1.0
+random_token,67,88,Larotrectinib,CVCL_1285,plate4,1.0
+random_token,67,89,Larotrectinib,CVCL_1517,plate4,1.0
+random_token,67,90,Lenalidomide (hemihydrate),CVCL_0023,plate4,0.0
+random_token,67,91,Lenalidomide (hemihydrate),CVCL_0131,plate4,0.23076923076923078
+random_token,67,92,Lenalidomide (hemihydrate),CVCL_0293,plate4,0.07692307692307693
+random_token,67,93,Lenalidomide (hemihydrate),CVCL_0399,plate4,0.5384615384615384
+random_token,67,94,Lenalidomide (hemihydrate),CVCL_0459,plate4,0.07692307692307693
+random_token,67,95,Lenalidomide (hemihydrate),CVCL_0480,plate4,0.0
+random_token,67,96,Lenalidomide (hemihydrate),CVCL_0546,plate4,0.15384615384615385
+random_token,67,97,Lenalidomide (hemihydrate),CVCL_1056,plate4,0.07692307692307693
+random_token,67,98,Lenalidomide (hemihydrate),CVCL_1285,plate4,0.0
+random_token,67,99,Lenalidomide (hemihydrate),CVCL_1517,plate4,0.0
+random_token,67,100,Quinestrol,CVCL_0023,plate4,0.23076923076923078
+random_token,67,101,Quinestrol,CVCL_0131,plate4,0.8461538461538461
+random_token,67,102,Quinestrol,CVCL_0293,plate4,0.46153846153846156
+random_token,67,103,Quinestrol,CVCL_0399,plate4,0.9230769230769231
+random_token,67,104,Quinestrol,CVCL_0459,plate4,0.7692307692307693
+random_token,67,105,Quinestrol,CVCL_0480,plate4,0.8461538461538461
+random_token,67,106,Quinestrol,CVCL_0546,plate4,0.23076923076923078
+random_token,67,107,Quinestrol,CVCL_1056,plate4,0.7692307692307693
+random_token,67,108,Quinestrol,CVCL_1285,plate4,0.6923076923076923
+random_token,67,109,Quinestrol,CVCL_1517,plate4,0.38461538461538464
+random_token,67,110,Triamcinolone,CVCL_0023,plate4,0.6923076923076923
+random_token,67,111,Triamcinolone,CVCL_0131,plate4,0.15384615384615385
+random_token,67,112,Triamcinolone,CVCL_0293,plate4,0.3076923076923077
+random_token,67,113,Triamcinolone,CVCL_0399,plate4,0.38461538461538464
+random_token,67,114,Triamcinolone,CVCL_0459,plate4,0.9230769230769231
+random_token,67,115,Triamcinolone,CVCL_0480,plate4,0.46153846153846156
+random_token,67,116,Triamcinolone,CVCL_0546,plate4,0.46153846153846156
+random_token,67,117,Triamcinolone,CVCL_1056,plate4,0.15384615384615385
+random_token,67,118,Triamcinolone,CVCL_1285,plate4,0.5384615384615384
+random_token,67,119,Triamcinolone,CVCL_1517,plate4,0.15384615384615385
+random_token,67,120,Vilanterol,CVCL_0023,plate4,0.5384615384615384
+random_token,67,121,Vilanterol,CVCL_0131,plate4,0.38461538461538464
+random_token,67,122,Vilanterol,CVCL_0293,plate4,0.23076923076923078
+random_token,67,123,Vilanterol,CVCL_0399,plate4,0.8461538461538461
+random_token,67,124,Vilanterol,CVCL_0459,plate4,0.8461538461538461
+random_token,67,125,Vilanterol,CVCL_0480,plate4,0.38461538461538464
+random_token,67,126,Vilanterol,CVCL_0546,plate4,0.6923076923076923
+random_token,67,127,Vilanterol,CVCL_1056,plate4,0.15384615384615385
+random_token,67,128,Vilanterol,CVCL_1285,plate4,0.15384615384615385
+random_token,67,129,Vilanterol,CVCL_1517,plate4,0.3076923076923077
+random_token,67,130,Vinblastine (sulfate),CVCL_0023,plate4,0.07692307692307693
+random_token,67,131,Vinblastine (sulfate),CVCL_0131,plate4,0.7692307692307693
+random_token,67,132,Vinblastine (sulfate),CVCL_0293,plate4,0.0
+random_token,67,133,Vinblastine (sulfate),CVCL_0399,plate4,0.15384615384615385
+random_token,67,134,Vinblastine (sulfate),CVCL_0459,plate4,0.3076923076923077
+random_token,67,135,Vinblastine (sulfate),CVCL_0480,plate4,0.6923076923076923
+random_token,67,136,Vinblastine (sulfate),CVCL_0546,plate4,0.9230769230769231
+random_token,67,137,Vinblastine (sulfate),CVCL_1056,plate4,0.6153846153846154
+random_token,67,138,Vinblastine (sulfate),CVCL_1285,plate4,0.38461538461538464
+random_token,67,139,Vinblastine (sulfate),CVCL_1517,plate4,0.5384615384615384
+random_token,101,0,8-Hydroxyquinoline,CVCL_0023,plate4,0.3076923076923077
+random_token,101,1,8-Hydroxyquinoline,CVCL_0131,plate4,0.3076923076923077
+random_token,101,2,8-Hydroxyquinoline,CVCL_0293,plate4,1.0
+random_token,101,3,8-Hydroxyquinoline,CVCL_0399,plate4,0.3076923076923077
+random_token,101,4,8-Hydroxyquinoline,CVCL_0459,plate4,0.15384615384615385
+random_token,101,5,8-Hydroxyquinoline,CVCL_0480,plate4,0.3076923076923077
+random_token,101,6,8-Hydroxyquinoline,CVCL_0546,plate4,0.07692307692307693
+random_token,101,7,8-Hydroxyquinoline,CVCL_1056,plate4,0.23076923076923078
+random_token,101,8,8-Hydroxyquinoline,CVCL_1285,plate4,0.07692307692307693
+random_token,101,9,8-Hydroxyquinoline,CVCL_1517,plate4,0.5384615384615384
+random_token,101,10,Aliskiren,CVCL_0023,plate4,1.0
+random_token,101,11,Aliskiren,CVCL_0131,plate4,0.6923076923076923
+random_token,101,12,Aliskiren,CVCL_0293,plate4,0.8461538461538461
+random_token,101,13,Aliskiren,CVCL_0399,plate4,0.9230769230769231
+random_token,101,14,Aliskiren,CVCL_0459,plate4,0.38461538461538464
+random_token,101,15,Aliskiren,CVCL_0480,plate4,0.5384615384615384
+random_token,101,16,Aliskiren,CVCL_0546,plate4,0.38461538461538464
+random_token,101,17,Aliskiren,CVCL_1056,plate4,0.8461538461538461
+random_token,101,18,Aliskiren,CVCL_1285,plate4,0.46153846153846156
+random_token,101,19,Aliskiren,CVCL_1517,plate4,0.6923076923076923
+random_token,101,20,Baicalin,CVCL_0023,plate4,0.6923076923076923
+random_token,101,21,Baicalin,CVCL_0131,plate4,0.38461538461538464
+random_token,101,22,Baicalin,CVCL_0293,plate4,0.7692307692307693
+random_token,101,23,Baicalin,CVCL_0399,plate4,0.8461538461538461
+random_token,101,24,Baicalin,CVCL_0459,plate4,0.5384615384615384
+random_token,101,25,Baicalin,CVCL_0480,plate4,0.23076923076923078
+random_token,101,26,Baicalin,CVCL_0546,plate4,0.6153846153846154
+random_token,101,27,Baicalin,CVCL_1056,plate4,0.38461538461538464
+random_token,101,28,Baicalin,CVCL_1285,plate4,0.38461538461538464
+random_token,101,29,Baicalin,CVCL_1517,plate4,0.6153846153846154
+random_token,101,30,Busulfan,CVCL_0023,plate4,0.46153846153846156
+random_token,101,31,Busulfan,CVCL_0131,plate4,0.07692307692307693
+random_token,101,32,Busulfan,CVCL_0293,plate4,0.6153846153846154
+random_token,101,33,Busulfan,CVCL_0399,plate4,0.6153846153846154
+random_token,101,34,Busulfan,CVCL_0459,plate4,0.07692307692307693
+random_token,101,35,Busulfan,CVCL_0480,plate4,0.15384615384615385
+random_token,101,36,Busulfan,CVCL_0546,plate4,0.46153846153846156
+random_token,101,37,Busulfan,CVCL_1056,plate4,0.5384615384615384
+random_token,101,38,Busulfan,CVCL_1285,plate4,0.5384615384615384
+random_token,101,39,Busulfan,CVCL_1517,plate4,0.23076923076923078
+random_token,101,40,Chlorhexidine (diacetate),CVCL_0023,plate4,0.15384615384615385
+random_token,101,41,Chlorhexidine (diacetate),CVCL_0131,plate4,0.0
+random_token,101,42,Chlorhexidine (diacetate),CVCL_0293,plate4,0.23076923076923078
+random_token,101,43,Chlorhexidine (diacetate),CVCL_0399,plate4,0.0
+random_token,101,44,Chlorhexidine (diacetate),CVCL_0459,plate4,0.46153846153846156
+random_token,101,45,Chlorhexidine (diacetate),CVCL_0480,plate4,0.07692307692307693
+random_token,101,46,Chlorhexidine (diacetate),CVCL_0546,plate4,0.38461538461538464
+random_token,101,47,Chlorhexidine (diacetate),CVCL_1056,plate4,0.0
+random_token,101,48,Chlorhexidine (diacetate),CVCL_1285,plate4,0.07692307692307693
+random_token,101,49,Chlorhexidine (diacetate),CVCL_1517,plate4,0.07692307692307693
+random_token,101,50,Fusidic acid,CVCL_0023,plate4,0.6153846153846154
+random_token,101,51,Fusidic acid,CVCL_0131,plate4,0.5384615384615384
+random_token,101,52,Fusidic acid,CVCL_0293,plate4,0.46153846153846156
+random_token,101,53,Fusidic acid,CVCL_0399,plate4,0.6153846153846154
+random_token,101,54,Fusidic acid,CVCL_0459,plate4,0.6923076923076923
+random_token,101,55,Fusidic acid,CVCL_0480,plate4,0.6153846153846154
+random_token,101,56,Fusidic acid,CVCL_0546,plate4,0.07692307692307693
+random_token,101,57,Fusidic acid,CVCL_1056,plate4,0.5384615384615384
+random_token,101,58,Fusidic acid,CVCL_1285,plate4,0.7692307692307693
+random_token,101,59,Fusidic acid,CVCL_1517,plate4,0.7692307692307693
+random_token,101,60,Gallic acid,CVCL_0023,plate4,0.8461538461538461
+random_token,101,61,Gallic acid,CVCL_0131,plate4,0.9230769230769231
+random_token,101,62,Gallic acid,CVCL_0293,plate4,0.6923076923076923
+random_token,101,63,Gallic acid,CVCL_0399,plate4,0.23076923076923078
+random_token,101,64,Gallic acid,CVCL_0459,plate4,0.46153846153846156
+random_token,101,65,Gallic acid,CVCL_0480,plate4,0.7692307692307693
+random_token,101,66,Gallic acid,CVCL_0546,plate4,0.7692307692307693
+random_token,101,67,Gallic acid,CVCL_1056,plate4,0.9230769230769231
+random_token,101,68,Gallic acid,CVCL_1285,plate4,0.9230769230769231
+random_token,101,69,Gallic acid,CVCL_1517,plate4,0.8461538461538461
+random_token,101,70,Idarubicin (hydrochloride),CVCL_0023,plate4,0.38461538461538464
+random_token,101,71,Idarubicin (hydrochloride),CVCL_0131,plate4,0.6153846153846154
+random_token,101,72,Idarubicin (hydrochloride),CVCL_0293,plate4,0.9230769230769231
+random_token,101,73,Idarubicin (hydrochloride),CVCL_0399,plate4,0.15384615384615385
+random_token,101,74,Idarubicin (hydrochloride),CVCL_0459,plate4,1.0
+random_token,101,75,Idarubicin (hydrochloride),CVCL_0480,plate4,1.0
+random_token,101,76,Idarubicin (hydrochloride),CVCL_0546,plate4,0.8461538461538461
+random_token,101,77,Idarubicin (hydrochloride),CVCL_1056,plate4,0.6923076923076923
+random_token,101,78,Idarubicin (hydrochloride),CVCL_1285,plate4,0.8461538461538461
+random_token,101,79,Idarubicin (hydrochloride),CVCL_1517,plate4,1.0
+random_token,101,80,Larotrectinib,CVCL_0023,plate4,0.9230769230769231
+random_token,101,81,Larotrectinib,CVCL_0131,plate4,1.0
+random_token,101,82,Larotrectinib,CVCL_0293,plate4,0.3076923076923077
+random_token,101,83,Larotrectinib,CVCL_0399,plate4,0.6923076923076923
+random_token,101,84,Larotrectinib,CVCL_0459,plate4,0.3076923076923077
+random_token,101,85,Larotrectinib,CVCL_0480,plate4,0.9230769230769231
+random_token,101,86,Larotrectinib,CVCL_0546,plate4,1.0
+random_token,101,87,Larotrectinib,CVCL_1056,plate4,1.0
+random_token,101,88,Larotrectinib,CVCL_1285,plate4,1.0
+random_token,101,89,Larotrectinib,CVCL_1517,plate4,0.9230769230769231
+random_token,101,90,Lenalidomide (hemihydrate),CVCL_0023,plate4,0.0
+random_token,101,91,Lenalidomide (hemihydrate),CVCL_0131,plate4,0.15384615384615385
+random_token,101,92,Lenalidomide (hemihydrate),CVCL_0293,plate4,0.07692307692307693
+random_token,101,93,Lenalidomide (hemihydrate),CVCL_0399,plate4,0.38461538461538464
+random_token,101,94,Lenalidomide (hemihydrate),CVCL_0459,plate4,0.0
+random_token,101,95,Lenalidomide (hemihydrate),CVCL_0480,plate4,0.0
+random_token,101,96,Lenalidomide (hemihydrate),CVCL_0546,plate4,0.15384615384615385
+random_token,101,97,Lenalidomide (hemihydrate),CVCL_1056,plate4,0.07692307692307693
+random_token,101,98,Lenalidomide (hemihydrate),CVCL_1285,plate4,0.0
+random_token,101,99,Lenalidomide (hemihydrate),CVCL_1517,plate4,0.0
+random_token,101,100,Quinestrol,CVCL_0023,plate4,0.23076923076923078
+random_token,101,101,Quinestrol,CVCL_0131,plate4,0.8461538461538461
+random_token,101,102,Quinestrol,CVCL_0293,plate4,0.5384615384615384
+random_token,101,103,Quinestrol,CVCL_0399,plate4,0.9230769230769231
+random_token,101,104,Quinestrol,CVCL_0459,plate4,0.7692307692307693
+random_token,101,105,Quinestrol,CVCL_0480,plate4,0.8461538461538461
+random_token,101,106,Quinestrol,CVCL_0546,plate4,0.23076923076923078
+random_token,101,107,Quinestrol,CVCL_1056,plate4,0.7692307692307693
+random_token,101,108,Quinestrol,CVCL_1285,plate4,0.6923076923076923
+random_token,101,109,Quinestrol,CVCL_1517,plate4,0.38461538461538464
+random_token,101,110,Triamcinolone,CVCL_0023,plate4,0.7692307692307693
+random_token,101,111,Triamcinolone,CVCL_0131,plate4,0.23076923076923078
+random_token,101,112,Triamcinolone,CVCL_0293,plate4,0.38461538461538464
+random_token,101,113,Triamcinolone,CVCL_0399,plate4,0.6153846153846154
+random_token,101,114,Triamcinolone,CVCL_0459,plate4,0.8461538461538461
+random_token,101,115,Triamcinolone,CVCL_0480,plate4,0.46153846153846156
+random_token,101,116,Triamcinolone,CVCL_0546,plate4,0.5384615384615384
+random_token,101,117,Triamcinolone,CVCL_1056,plate4,0.3076923076923077
+random_token,101,118,Triamcinolone,CVCL_1285,plate4,0.6153846153846154
+random_token,101,119,Triamcinolone,CVCL_1517,plate4,0.15384615384615385
+random_token,101,120,Vilanterol,CVCL_0023,plate4,0.5384615384615384
+random_token,101,121,Vilanterol,CVCL_0131,plate4,0.38461538461538464
+random_token,101,122,Vilanterol,CVCL_0293,plate4,0.23076923076923078
+random_token,101,123,Vilanterol,CVCL_0399,plate4,0.8461538461538461
+random_token,101,124,Vilanterol,CVCL_0459,plate4,0.9230769230769231
+random_token,101,125,Vilanterol,CVCL_0480,plate4,0.38461538461538464
+random_token,101,126,Vilanterol,CVCL_0546,plate4,0.6923076923076923
+random_token,101,127,Vilanterol,CVCL_1056,plate4,0.15384615384615385
+random_token,101,128,Vilanterol,CVCL_1285,plate4,0.23076923076923078
+random_token,101,129,Vilanterol,CVCL_1517,plate4,0.3076923076923077
+random_token,101,130,Vinblastine (sulfate),CVCL_0023,plate4,0.07692307692307693
+random_token,101,131,Vinblastine (sulfate),CVCL_0131,plate4,0.6923076923076923
+random_token,101,132,Vinblastine (sulfate),CVCL_0293,plate4,0.0
+random_token,101,133,Vinblastine (sulfate),CVCL_0399,plate4,0.07692307692307693
+random_token,101,134,Vinblastine (sulfate),CVCL_0459,plate4,0.3076923076923077
+random_token,101,135,Vinblastine (sulfate),CVCL_0480,plate4,0.6923076923076923
+random_token,101,136,Vinblastine (sulfate),CVCL_0546,plate4,0.9230769230769231
+random_token,101,137,Vinblastine (sulfate),CVCL_1056,plate4,0.6153846153846154
+random_token,101,138,Vinblastine (sulfate),CVCL_1285,plate4,0.3076923076923077
+random_token,101,139,Vinblastine (sulfate),CVCL_1517,plate4,0.46153846153846156
+ridge,NA_single,0,8-Hydroxyquinoline,CVCL_0023,plate4,0.46153846153846156
+ridge,NA_single,1,8-Hydroxyquinoline,CVCL_0131,plate4,0.3076923076923077
+ridge,NA_single,2,8-Hydroxyquinoline,CVCL_0293,plate4,0.9230769230769231
+ridge,NA_single,3,8-Hydroxyquinoline,CVCL_0399,plate4,0.23076923076923078
+ridge,NA_single,4,8-Hydroxyquinoline,CVCL_0459,plate4,0.0
+ridge,NA_single,5,8-Hydroxyquinoline,CVCL_0480,plate4,0.46153846153846156
+ridge,NA_single,6,8-Hydroxyquinoline,CVCL_0546,plate4,0.07692307692307693
+ridge,NA_single,7,8-Hydroxyquinoline,CVCL_1056,plate4,0.23076923076923078
+ridge,NA_single,8,8-Hydroxyquinoline,CVCL_1285,plate4,0.6153846153846154
+ridge,NA_single,9,8-Hydroxyquinoline,CVCL_1517,plate4,0.5384615384615384
+ridge,NA_single,10,Aliskiren,CVCL_0023,plate4,0.8461538461538461
+ridge,NA_single,11,Aliskiren,CVCL_0131,plate4,0.5384615384615384
+ridge,NA_single,12,Aliskiren,CVCL_0293,plate4,0.7692307692307693
+ridge,NA_single,13,Aliskiren,CVCL_0399,plate4,0.9230769230769231
+ridge,NA_single,14,Aliskiren,CVCL_0459,plate4,0.46153846153846156
+ridge,NA_single,15,Aliskiren,CVCL_0480,plate4,0.6153846153846154
+ridge,NA_single,16,Aliskiren,CVCL_0546,plate4,0.07692307692307693
+ridge,NA_single,17,Aliskiren,CVCL_1056,plate4,0.7692307692307693
+ridge,NA_single,18,Aliskiren,CVCL_1285,plate4,0.6923076923076923
+ridge,NA_single,19,Aliskiren,CVCL_1517,plate4,0.7692307692307693
+ridge,NA_single,20,Baicalin,CVCL_0023,plate4,0.6923076923076923
+ridge,NA_single,21,Baicalin,CVCL_0131,plate4,0.07692307692307693
+ridge,NA_single,22,Baicalin,CVCL_0293,plate4,0.7692307692307693
+ridge,NA_single,23,Baicalin,CVCL_0399,plate4,0.8461538461538461
+ridge,NA_single,24,Baicalin,CVCL_0459,plate4,1.0
+ridge,NA_single,25,Baicalin,CVCL_0480,plate4,0.07692307692307693
+ridge,NA_single,26,Baicalin,CVCL_0546,plate4,0.5384615384615384
+ridge,NA_single,27,Baicalin,CVCL_1056,plate4,0.46153846153846156
+ridge,NA_single,28,Baicalin,CVCL_1285,plate4,0.23076923076923078
+ridge,NA_single,29,Baicalin,CVCL_1517,plate4,0.46153846153846156
+ridge,NA_single,30,Busulfan,CVCL_0023,plate4,0.7692307692307693
+ridge,NA_single,31,Busulfan,CVCL_0131,plate4,0.46153846153846156
+ridge,NA_single,32,Busulfan,CVCL_0293,plate4,0.6153846153846154
+ridge,NA_single,33,Busulfan,CVCL_0399,plate4,0.46153846153846156
+ridge,NA_single,34,Busulfan,CVCL_0459,plate4,0.15384615384615385
+ridge,NA_single,35,Busulfan,CVCL_0480,plate4,0.38461538461538464
+ridge,NA_single,36,Busulfan,CVCL_0546,plate4,0.46153846153846156
+ridge,NA_single,37,Busulfan,CVCL_1056,plate4,0.6923076923076923
+ridge,NA_single,38,Busulfan,CVCL_1285,plate4,0.7692307692307693
+ridge,NA_single,39,Busulfan,CVCL_1517,plate4,0.23076923076923078
+ridge,NA_single,40,Chlorhexidine (diacetate),CVCL_0023,plate4,0.07692307692307693
+ridge,NA_single,41,Chlorhexidine (diacetate),CVCL_0131,plate4,0.23076923076923078
+ridge,NA_single,42,Chlorhexidine (diacetate),CVCL_0293,plate4,0.23076923076923078
+ridge,NA_single,43,Chlorhexidine (diacetate),CVCL_0399,plate4,0.0
+ridge,NA_single,44,Chlorhexidine (diacetate),CVCL_0459,plate4,0.7692307692307693
+ridge,NA_single,45,Chlorhexidine (diacetate),CVCL_0480,plate4,0.15384615384615385
+ridge,NA_single,46,Chlorhexidine (diacetate),CVCL_0546,plate4,0.38461538461538464
+ridge,NA_single,47,Chlorhexidine (diacetate),CVCL_1056,plate4,0.0
+ridge,NA_single,48,Chlorhexidine (diacetate),CVCL_1285,plate4,0.38461538461538464
+ridge,NA_single,49,Chlorhexidine (diacetate),CVCL_1517,plate4,0.15384615384615385
+ridge,NA_single,50,Fusidic acid,CVCL_0023,plate4,0.46153846153846156
+ridge,NA_single,51,Fusidic acid,CVCL_0131,plate4,0.7692307692307693
+ridge,NA_single,52,Fusidic acid,CVCL_0293,plate4,0.6923076923076923
+ridge,NA_single,53,Fusidic acid,CVCL_0399,plate4,0.6923076923076923
+ridge,NA_single,54,Fusidic acid,CVCL_0459,plate4,0.8461538461538461
+ridge,NA_single,55,Fusidic acid,CVCL_0480,plate4,0.6923076923076923
+ridge,NA_single,56,Fusidic acid,CVCL_0546,plate4,0.0
+ridge,NA_single,57,Fusidic acid,CVCL_1056,plate4,0.9230769230769231
+ridge,NA_single,58,Fusidic acid,CVCL_1285,plate4,0.6153846153846154
+ridge,NA_single,59,Fusidic acid,CVCL_1517,plate4,0.6923076923076923
+ridge,NA_single,60,Gallic acid,CVCL_0023,plate4,1.0
+ridge,NA_single,61,Gallic acid,CVCL_0131,plate4,0.9230769230769231
+ridge,NA_single,62,Gallic acid,CVCL_0293,plate4,0.46153846153846156
+ridge,NA_single,63,Gallic acid,CVCL_0399,plate4,0.3076923076923077
+ridge,NA_single,64,Gallic acid,CVCL_0459,plate4,0.07692307692307693
+ridge,NA_single,65,Gallic acid,CVCL_0480,plate4,0.7692307692307693
+ridge,NA_single,66,Gallic acid,CVCL_0546,plate4,0.6923076923076923
+ridge,NA_single,67,Gallic acid,CVCL_1056,plate4,0.5384615384615384
+ridge,NA_single,68,Gallic acid,CVCL_1285,plate4,0.7692307692307693
+ridge,NA_single,69,Gallic acid,CVCL_1517,plate4,0.9230769230769231
+ridge,NA_single,70,Idarubicin (hydrochloride),CVCL_0023,plate4,0.38461538461538464
+ridge,NA_single,71,Idarubicin (hydrochloride),CVCL_0131,plate4,0.07692307692307693
+ridge,NA_single,72,Idarubicin (hydrochloride),CVCL_0293,plate4,1.0
+ridge,NA_single,73,Idarubicin (hydrochloride),CVCL_0399,plate4,0.07692307692307693
+ridge,NA_single,74,Idarubicin (hydrochloride),CVCL_0459,plate4,0.3076923076923077
+ridge,NA_single,75,Idarubicin (hydrochloride),CVCL_0480,plate4,0.8461538461538461
+ridge,NA_single,76,Idarubicin (hydrochloride),CVCL_0546,plate4,0.8461538461538461
+ridge,NA_single,77,Idarubicin (hydrochloride),CVCL_1056,plate4,0.23076923076923078
+ridge,NA_single,78,Idarubicin (hydrochloride),CVCL_1285,plate4,0.7692307692307693
+ridge,NA_single,79,Idarubicin (hydrochloride),CVCL_1517,plate4,1.0
+ridge,NA_single,80,Larotrectinib,CVCL_0023,plate4,0.9230769230769231
+ridge,NA_single,81,Larotrectinib,CVCL_0131,plate4,0.8461538461538461
+ridge,NA_single,82,Larotrectinib,CVCL_0293,plate4,0.3076923076923077
+ridge,NA_single,83,Larotrectinib,CVCL_0399,plate4,0.7692307692307693
+ridge,NA_single,84,Larotrectinib,CVCL_0459,plate4,0.07692307692307693
+ridge,NA_single,85,Larotrectinib,CVCL_0480,plate4,1.0
+ridge,NA_single,86,Larotrectinib,CVCL_0546,plate4,1.0
+ridge,NA_single,87,Larotrectinib,CVCL_1056,plate4,1.0
+ridge,NA_single,88,Larotrectinib,CVCL_1285,plate4,1.0
+ridge,NA_single,89,Larotrectinib,CVCL_1517,plate4,0.8461538461538461
+ridge,NA_single,90,Lenalidomide (hemihydrate),CVCL_0023,plate4,0.15384615384615385
+ridge,NA_single,91,Lenalidomide (hemihydrate),CVCL_0131,plate4,0.0
+ridge,NA_single,92,Lenalidomide (hemihydrate),CVCL_0293,plate4,0.0
+ridge,NA_single,93,Lenalidomide (hemihydrate),CVCL_0399,plate4,0.46153846153846156
+ridge,NA_single,94,Lenalidomide (hemihydrate),CVCL_0459,plate4,0.38461538461538464
+ridge,NA_single,95,Lenalidomide (hemihydrate),CVCL_0480,plate4,0.0
+ridge,NA_single,96,Lenalidomide (hemihydrate),CVCL_0546,plate4,0.3076923076923077
+ridge,NA_single,97,Lenalidomide (hemihydrate),CVCL_1056,plate4,0.23076923076923078
+ridge,NA_single,98,Lenalidomide (hemihydrate),CVCL_1285,plate4,0.07692307692307693
+ridge,NA_single,99,Lenalidomide (hemihydrate),CVCL_1517,plate4,0.15384615384615385
+ridge,NA_single,100,Quinestrol,CVCL_0023,plate4,0.3076923076923077
+ridge,NA_single,101,Quinestrol,CVCL_0131,plate4,0.6153846153846154
+ridge,NA_single,102,Quinestrol,CVCL_0293,plate4,0.38461538461538464
+ridge,NA_single,103,Quinestrol,CVCL_0399,plate4,1.0
+ridge,NA_single,104,Quinestrol,CVCL_0459,plate4,0.6153846153846154
+ridge,NA_single,105,Quinestrol,CVCL_0480,plate4,0.9230769230769231
+ridge,NA_single,106,Quinestrol,CVCL_0546,plate4,0.23076923076923078
+ridge,NA_single,107,Quinestrol,CVCL_1056,plate4,0.8461538461538461
+ridge,NA_single,108,Quinestrol,CVCL_1285,plate4,0.5384615384615384
+ridge,NA_single,109,Quinestrol,CVCL_1517,plate4,0.5384615384615384
+ridge,NA_single,110,Triamcinolone,CVCL_0023,plate4,0.6153846153846154
+ridge,NA_single,111,Triamcinolone,CVCL_0131,plate4,0.38461538461538464
+ridge,NA_single,112,Triamcinolone,CVCL_0293,plate4,0.46153846153846156
+ridge,NA_single,113,Triamcinolone,CVCL_0399,plate4,0.5384615384615384
+ridge,NA_single,114,Triamcinolone,CVCL_0459,plate4,0.9230769230769231
+ridge,NA_single,115,Triamcinolone,CVCL_0480,plate4,0.46153846153846156
+ridge,NA_single,116,Triamcinolone,CVCL_0546,plate4,0.6923076923076923
+ridge,NA_single,117,Triamcinolone,CVCL_1056,plate4,0.07692307692307693
+ridge,NA_single,118,Triamcinolone,CVCL_1285,plate4,0.0
+ridge,NA_single,119,Triamcinolone,CVCL_1517,plate4,0.0
+ridge,NA_single,120,Vilanterol,CVCL_0023,plate4,0.23076923076923078
+ridge,NA_single,121,Vilanterol,CVCL_0131,plate4,0.5384615384615384
+ridge,NA_single,122,Vilanterol,CVCL_0293,plate4,0.15384615384615385
+ridge,NA_single,123,Vilanterol,CVCL_0399,plate4,0.7692307692307693
+ridge,NA_single,124,Vilanterol,CVCL_0459,plate4,0.38461538461538464
+ridge,NA_single,125,Vilanterol,CVCL_0480,plate4,0.3076923076923077
+ridge,NA_single,126,Vilanterol,CVCL_0546,plate4,0.8461538461538461
+ridge,NA_single,127,Vilanterol,CVCL_1056,plate4,0.3076923076923077
+ridge,NA_single,128,Vilanterol,CVCL_1285,plate4,0.15384615384615385
+ridge,NA_single,129,Vilanterol,CVCL_1517,plate4,0.38461538461538464
+ridge,NA_single,130,Vinblastine (sulfate),CVCL_0023,plate4,0.0
+ridge,NA_single,131,Vinblastine (sulfate),CVCL_0131,plate4,0.8461538461538461
+ridge,NA_single,132,Vinblastine (sulfate),CVCL_0293,plate4,0.15384615384615385
+ridge,NA_single,133,Vinblastine (sulfate),CVCL_0399,plate4,0.15384615384615385
+ridge,NA_single,134,Vinblastine (sulfate),CVCL_0459,plate4,0.8461538461538461
+ridge,NA_single,135,Vinblastine (sulfate),CVCL_0480,plate4,0.46153846153846156
+ridge,NA_single,136,Vinblastine (sulfate),CVCL_0546,plate4,0.9230769230769231
+ridge,NA_single,137,Vinblastine (sulfate),CVCL_1056,plate4,0.6153846153846154
+ridge,NA_single,138,Vinblastine (sulfate),CVCL_1285,plate4,0.38461538461538464
+ridge,NA_single,139,Vinblastine (sulfate),CVCL_1517,plate4,0.3076923076923077
+contextmean,NA_single,0,8-Hydroxyquinoline,CVCL_0023,plate4,0.3076923076923077
+contextmean,NA_single,1,8-Hydroxyquinoline,CVCL_0131,plate4,0.5384615384615384
+contextmean,NA_single,2,8-Hydroxyquinoline,CVCL_0293,plate4,0.0
+contextmean,NA_single,3,8-Hydroxyquinoline,CVCL_0399,plate4,0.8461538461538461
+contextmean,NA_single,4,8-Hydroxyquinoline,CVCL_0459,plate4,0.46153846153846156
+contextmean,NA_single,5,8-Hydroxyquinoline,CVCL_0480,plate4,1.0
+contextmean,NA_single,6,8-Hydroxyquinoline,CVCL_0546,plate4,0.7692307692307693
+contextmean,NA_single,7,8-Hydroxyquinoline,CVCL_1056,plate4,0.5384615384615384
+contextmean,NA_single,8,8-Hydroxyquinoline,CVCL_1285,plate4,0.07692307692307693
+contextmean,NA_single,9,8-Hydroxyquinoline,CVCL_1517,plate4,0.3076923076923077
+contextmean,NA_single,10,Aliskiren,CVCL_0023,plate4,0.8461538461538461
+contextmean,NA_single,11,Aliskiren,CVCL_0131,plate4,0.9230769230769231
+contextmean,NA_single,12,Aliskiren,CVCL_0293,plate4,0.23076923076923078
+contextmean,NA_single,13,Aliskiren,CVCL_0399,plate4,0.38461538461538464
+contextmean,NA_single,14,Aliskiren,CVCL_0459,plate4,0.5384615384615384
+contextmean,NA_single,15,Aliskiren,CVCL_0480,plate4,0.7692307692307693
+contextmean,NA_single,16,Aliskiren,CVCL_0546,plate4,0.0
+contextmean,NA_single,17,Aliskiren,CVCL_1056,plate4,0.8461538461538461
+contextmean,NA_single,18,Aliskiren,CVCL_1285,plate4,0.8461538461538461
+contextmean,NA_single,19,Aliskiren,CVCL_1517,plate4,0.7692307692307693
+contextmean,NA_single,20,Baicalin,CVCL_0023,plate4,0.7692307692307693
+contextmean,NA_single,21,Baicalin,CVCL_0131,plate4,0.46153846153846156
+contextmean,NA_single,22,Baicalin,CVCL_0293,plate4,0.6153846153846154
+contextmean,NA_single,23,Baicalin,CVCL_0399,plate4,1.0
+contextmean,NA_single,24,Baicalin,CVCL_0459,plate4,0.6153846153846154
+contextmean,NA_single,25,Baicalin,CVCL_0480,plate4,0.6153846153846154
+contextmean,NA_single,26,Baicalin,CVCL_0546,plate4,0.6153846153846154
+contextmean,NA_single,27,Baicalin,CVCL_1056,plate4,0.6923076923076923
+contextmean,NA_single,28,Baicalin,CVCL_1285,plate4,0.9230769230769231
+contextmean,NA_single,29,Baicalin,CVCL_1517,plate4,0.6923076923076923
+contextmean,NA_single,30,Busulfan,CVCL_0023,plate4,0.9230769230769231
+contextmean,NA_single,31,Busulfan,CVCL_0131,plate4,0.0
+contextmean,NA_single,32,Busulfan,CVCL_0293,plate4,0.07692307692307693
+contextmean,NA_single,33,Busulfan,CVCL_0399,plate4,0.6923076923076923
+contextmean,NA_single,34,Busulfan,CVCL_0459,plate4,0.7692307692307693
+contextmean,NA_single,35,Busulfan,CVCL_0480,plate4,0.46153846153846156
+contextmean,NA_single,36,Busulfan,CVCL_0546,plate4,0.15384615384615385
+contextmean,NA_single,37,Busulfan,CVCL_1056,plate4,0.6153846153846154
+contextmean,NA_single,38,Busulfan,CVCL_1285,plate4,0.6153846153846154
+contextmean,NA_single,39,Busulfan,CVCL_1517,plate4,0.23076923076923078
+contextmean,NA_single,40,Chlorhexidine (diacetate),CVCL_0023,plate4,0.38461538461538464
+contextmean,NA_single,41,Chlorhexidine (diacetate),CVCL_0131,plate4,0.6923076923076923
+contextmean,NA_single,42,Chlorhexidine (diacetate),CVCL_0293,plate4,1.0
+contextmean,NA_single,43,Chlorhexidine (diacetate),CVCL_0399,plate4,0.0
+contextmean,NA_single,44,Chlorhexidine (diacetate),CVCL_0459,plate4,0.15384615384615385
+contextmean,NA_single,45,Chlorhexidine (diacetate),CVCL_0480,plate4,0.5384615384615384
+contextmean,NA_single,46,Chlorhexidine (diacetate),CVCL_0546,plate4,0.6923076923076923
+contextmean,NA_single,47,Chlorhexidine (diacetate),CVCL_1056,plate4,0.07692307692307693
+contextmean,NA_single,48,Chlorhexidine (diacetate),CVCL_1285,plate4,0.23076923076923078
+contextmean,NA_single,49,Chlorhexidine (diacetate),CVCL_1517,plate4,0.07692307692307693
+contextmean,NA_single,50,Fusidic acid,CVCL_0023,plate4,0.5384615384615384
+contextmean,NA_single,51,Fusidic acid,CVCL_0131,plate4,0.8461538461538461
+contextmean,NA_single,52,Fusidic acid,CVCL_0293,plate4,0.5384615384615384
+contextmean,NA_single,53,Fusidic acid,CVCL_0399,plate4,0.23076923076923078
+contextmean,NA_single,54,Fusidic acid,CVCL_0459,plate4,0.9230769230769231
+contextmean,NA_single,55,Fusidic acid,CVCL_0480,plate4,0.8461538461538461
+contextmean,NA_single,56,Fusidic acid,CVCL_0546,plate4,0.38461538461538464
+contextmean,NA_single,57,Fusidic acid,CVCL_1056,plate4,1.0
+contextmean,NA_single,58,Fusidic acid,CVCL_1285,plate4,1.0
+contextmean,NA_single,59,Fusidic acid,CVCL_1517,plate4,0.5384615384615384
+contextmean,NA_single,60,Gallic acid,CVCL_0023,plate4,1.0
+contextmean,NA_single,61,Gallic acid,CVCL_0131,plate4,0.3076923076923077
+contextmean,NA_single,62,Gallic acid,CVCL_0293,plate4,0.9230769230769231
+contextmean,NA_single,63,Gallic acid,CVCL_0399,plate4,0.6153846153846154
+contextmean,NA_single,64,Gallic acid,CVCL_0459,plate4,0.8461538461538461
+contextmean,NA_single,65,Gallic acid,CVCL_0480,plate4,0.6923076923076923
+contextmean,NA_single,66,Gallic acid,CVCL_0546,plate4,0.46153846153846156
+contextmean,NA_single,67,Gallic acid,CVCL_1056,plate4,0.3076923076923077
+contextmean,NA_single,68,Gallic acid,CVCL_1285,plate4,0.7692307692307693
+contextmean,NA_single,69,Gallic acid,CVCL_1517,plate4,0.8461538461538461
+contextmean,NA_single,70,Idarubicin (hydrochloride),CVCL_0023,plate4,0.07692307692307693
+contextmean,NA_single,71,Idarubicin (hydrochloride),CVCL_0131,plate4,0.38461538461538464
+contextmean,NA_single,72,Idarubicin (hydrochloride),CVCL_0293,plate4,0.15384615384615385
+contextmean,NA_single,73,Idarubicin (hydrochloride),CVCL_0399,plate4,0.3076923076923077
+contextmean,NA_single,74,Idarubicin (hydrochloride),CVCL_0459,plate4,0.0
+contextmean,NA_single,75,Idarubicin (hydrochloride),CVCL_0480,plate4,0.3076923076923077
+contextmean,NA_single,76,Idarubicin (hydrochloride),CVCL_0546,plate4,0.23076923076923078
+contextmean,NA_single,77,Idarubicin (hydrochloride),CVCL_1056,plate4,0.23076923076923078
+contextmean,NA_single,78,Idarubicin (hydrochloride),CVCL_1285,plate4,0.15384615384615385
+contextmean,NA_single,79,Idarubicin (hydrochloride),CVCL_1517,plate4,0.6153846153846154
+contextmean,NA_single,80,Larotrectinib,CVCL_0023,plate4,0.6923076923076923
+contextmean,NA_single,81,Larotrectinib,CVCL_0131,plate4,0.15384615384615385
+contextmean,NA_single,82,Larotrectinib,CVCL_0293,plate4,0.3076923076923077
+contextmean,NA_single,83,Larotrectinib,CVCL_0399,plate4,0.9230769230769231
+contextmean,NA_single,84,Larotrectinib,CVCL_0459,plate4,0.3076923076923077
+contextmean,NA_single,85,Larotrectinib,CVCL_0480,plate4,0.38461538461538464
+contextmean,NA_single,86,Larotrectinib,CVCL_0546,plate4,0.07692307692307693
+contextmean,NA_single,87,Larotrectinib,CVCL_1056,plate4,0.9230769230769231
+contextmean,NA_single,88,Larotrectinib,CVCL_1285,plate4,0.38461538461538464
+contextmean,NA_single,89,Larotrectinib,CVCL_1517,plate4,0.9230769230769231
+contextmean,NA_single,90,Lenalidomide (hemihydrate),CVCL_0023,plate4,0.46153846153846156
+contextmean,NA_single,91,Lenalidomide (hemihydrate),CVCL_0131,plate4,0.23076923076923078
+contextmean,NA_single,92,Lenalidomide (hemihydrate),CVCL_0293,plate4,0.38461538461538464
+contextmean,NA_single,93,Lenalidomide (hemihydrate),CVCL_0399,plate4,0.46153846153846156
+contextmean,NA_single,94,Lenalidomide (hemihydrate),CVCL_0459,plate4,0.38461538461538464
+contextmean,NA_single,95,Lenalidomide (hemihydrate),CVCL_0480,plate4,0.07692307692307693
+contextmean,NA_single,96,Lenalidomide (hemihydrate),CVCL_0546,plate4,0.8461538461538461
+contextmean,NA_single,97,Lenalidomide (hemihydrate),CVCL_1056,plate4,0.15384615384615385
+contextmean,NA_single,98,Lenalidomide (hemihydrate),CVCL_1285,plate4,0.3076923076923077
+contextmean,NA_single,99,Lenalidomide (hemihydrate),CVCL_1517,plate4,0.46153846153846156
+contextmean,NA_single,100,Quinestrol,CVCL_0023,plate4,0.6153846153846154
+contextmean,NA_single,101,Quinestrol,CVCL_0131,plate4,0.7692307692307693
+contextmean,NA_single,102,Quinestrol,CVCL_0293,plate4,0.6923076923076923
+contextmean,NA_single,103,Quinestrol,CVCL_0399,plate4,0.7692307692307693
+contextmean,NA_single,104,Quinestrol,CVCL_0459,plate4,1.0
+contextmean,NA_single,105,Quinestrol,CVCL_0480,plate4,0.9230769230769231
+contextmean,NA_single,106,Quinestrol,CVCL_0546,plate4,1.0
+contextmean,NA_single,107,Quinestrol,CVCL_1056,plate4,0.7692307692307693
+contextmean,NA_single,108,Quinestrol,CVCL_1285,plate4,0.46153846153846156
+contextmean,NA_single,109,Quinestrol,CVCL_1517,plate4,0.38461538461538464
+contextmean,NA_single,110,Triamcinolone,CVCL_0023,plate4,0.15384615384615385
+contextmean,NA_single,111,Triamcinolone,CVCL_0131,plate4,0.07692307692307693
+contextmean,NA_single,112,Triamcinolone,CVCL_0293,plate4,0.8461538461538461
+contextmean,NA_single,113,Triamcinolone,CVCL_0399,plate4,0.5384615384615384
+contextmean,NA_single,114,Triamcinolone,CVCL_0459,plate4,0.07692307692307693
+contextmean,NA_single,115,Triamcinolone,CVCL_0480,plate4,0.15384615384615385
+contextmean,NA_single,116,Triamcinolone,CVCL_0546,plate4,0.9230769230769231
+contextmean,NA_single,117,Triamcinolone,CVCL_1056,plate4,0.0
+contextmean,NA_single,118,Triamcinolone,CVCL_1285,plate4,0.0
+contextmean,NA_single,119,Triamcinolone,CVCL_1517,plate4,0.0
+contextmean,NA_single,120,Vilanterol,CVCL_0023,plate4,0.23076923076923078
+contextmean,NA_single,121,Vilanterol,CVCL_0131,plate4,1.0
+contextmean,NA_single,122,Vilanterol,CVCL_0293,plate4,0.7692307692307693
+contextmean,NA_single,123,Vilanterol,CVCL_0399,plate4,0.15384615384615385
+contextmean,NA_single,124,Vilanterol,CVCL_0459,plate4,0.6923076923076923
+contextmean,NA_single,125,Vilanterol,CVCL_0480,plate4,0.23076923076923078
+contextmean,NA_single,126,Vilanterol,CVCL_0546,plate4,0.5384615384615384
+contextmean,NA_single,127,Vilanterol,CVCL_1056,plate4,0.46153846153846156
+contextmean,NA_single,128,Vilanterol,CVCL_1285,plate4,0.6923076923076923
+contextmean,NA_single,129,Vilanterol,CVCL_1517,plate4,1.0
+contextmean,NA_single,130,Vinblastine (sulfate),CVCL_0023,plate4,0.0
+contextmean,NA_single,131,Vinblastine (sulfate),CVCL_0131,plate4,0.6153846153846154
+contextmean,NA_single,132,Vinblastine (sulfate),CVCL_0293,plate4,0.46153846153846156
+contextmean,NA_single,133,Vinblastine (sulfate),CVCL_0399,plate4,0.07692307692307693
+contextmean,NA_single,134,Vinblastine (sulfate),CVCL_0459,plate4,0.23076923076923078
+contextmean,NA_single,135,Vinblastine (sulfate),CVCL_0480,plate4,0.0
+contextmean,NA_single,136,Vinblastine (sulfate),CVCL_0546,plate4,0.3076923076923077
+contextmean,NA_single,137,Vinblastine (sulfate),CVCL_1056,plate4,0.38461538461538464
+contextmean,NA_single,138,Vinblastine (sulfate),CVCL_1285,plate4,0.5384615384615384
+contextmean,NA_single,139,Vinblastine (sulfate),CVCL_1517,plate4,0.15384615384615385

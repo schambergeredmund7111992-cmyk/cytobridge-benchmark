@@ -1,0 +1,55 @@
+cytobridge_full 11 drug_macro 0.539699 p_drug 0.007399260073992601
+cytobridge_full 23 drug_macro 0.537731 p_drug 0.0020997900209979003
+cytobridge_full 42 drug_macro 0.534028 p_drug 0.0024997500249975004
+cytobridge_full 67 drug_macro 0.554398 p_drug 9.999000099990002e-05
+cytobridge_full 101 drug_macro 0.546181 p_drug 9.999000099990002e-05
+trained_random 11 drug_macro 0.513252 p_drug 0.1685831416858314
+trained_random 23 drug_macro 0.496123 p_drug 0.6683331666833316
+trained_random 42 drug_macro 0.517072 p_drug 0.07599240075992401
+trained_random 67 drug_macro 0.502199 p_drug 0.37176282371762825
+trained_random 101 drug_macro 0.487963 p_drug 0.869013098690131
+ridge None drug_macro 0.491956 p_drug 0.7006299370062994
+contextmean None drug_macro 0.5 p_drug 0.9873012698730127
+chemcpa 11 drug_macro 0.50081 p_drug 0.45625437456254375
+chemcpa 23 drug_macro 0.507523 p_drug 0.2004799520047995
+chemcpa 42 drug_macro 0.50816 p_drug 0.1972802719728027
+chemcpa 67 drug_macro 0.499363 p_drug 0.5262473752624738
+chemcpa 101 drug_macro 0.500463 p_drug 0.48655134486551344
+biolord 11 drug_macro 0.496701 p_drug 0.6135386461353864
+biolord 23 drug_macro 0.487211 p_drug 0.8106189381061893
+biolord 42 drug_macro 0.489468 p_drug 0.754024597540246
+biolord 67 drug_macro 0.472801 p_drug 0.9809019098090191
+biolord 101 drug_macro 0.488484 p_drug 0.8197180281971803
+
+=== summary ===
+          model  mean_drug_macro  drug_ci_low  drug_ci_high  seed_sd  null_mean_joint  null_sd_joint  p_drug_joint  n_seeds  deterministic_single_fit  n_drugs  n_genes  n_panel_min  n_panel_max
+cytobridge_full         0.542407     0.463853      0.616899 0.008022         0.500253   1.054051e-02      0.000100        5                     False       24     2148          500          500
+ trained_random         0.503322     0.422615      0.585985 0.012007         0.500050   5.551864e-03      0.275872        5                     False       24     2148          500          500
+          ridge         0.491956     0.405205      0.582292      NaN         0.500038   1.540952e-02      0.700630        1                      True       24     2148          500          500
+    contextmean         0.500000     0.406539      0.596127      NaN         0.500000   1.092087e-17      0.987301        1                      True       24     2148          500          500
+        chemcpa         0.503264     0.419455      0.589272 0.004219         0.499923   6.798692e-03      0.315968        5                     False       24     2148          500          500
+        biolord         0.486933     0.411596      0.563763 0.008718         0.500135   1.183984e-02      0.867013        5                     False       24     2148          500          500
+
+=== paired ===
+                      comparison      mean    ci_low  ci_high  seed_sd  fraction_drugs_positive  n_drugs                                              pairing
+cytobridge_full - trained_random  0.039086 -0.028369 0.120109 0.017276                 0.583333       24 seed-number paired, five seeds each; mean over seeds
+         cytobridge_full - ridge  0.050451 -0.065856 0.164683      NaN                 0.583333       24                         five-seed mean vs single fit
+   cytobridge_full - contextmean  0.042407 -0.089344 0.169040      NaN                 0.541667       24                         five-seed mean vs single fit
+       cytobridge_full - chemcpa  0.039144 -0.096643 0.170461 0.011746                 0.583333       24 seed-number paired, five seeds each; mean over seeds
+       cytobridge_full - biolord  0.055475 -0.064207 0.178832 0.015706                 0.541667       24 seed-number paired, five seeds each; mean over seeds
+          trained_random - ridge  0.011366 -0.135163 0.156383      NaN                 0.625000       24                         five-seed mean vs single fit
+    trained_random - contextmean  0.003322 -0.152338 0.156212      NaN                 0.541667       24                         five-seed mean vs single fit
+        trained_random - chemcpa  0.000058 -0.158648 0.159575 0.011494                 0.500000       24 seed-number paired, five seeds each; mean over seeds
+        trained_random - biolord  0.016389 -0.131460 0.166452 0.012618                 0.458333       24 seed-number paired, five seeds each; mean over seeds
+             ridge - contextmean -0.008044 -0.053647 0.037038      NaN                 0.458333       24                                          single fits
+                 ridge - chemcpa -0.011308 -0.067593 0.046670      NaN                 0.416667       24                         five-seed mean vs single fit
+                 ridge - biolord  0.005023 -0.059448 0.070788      NaN                 0.500000       24                         five-seed mean vs single fit
+           contextmean - chemcpa -0.003264 -0.053137 0.049491      NaN                 0.416667       24                         five-seed mean vs single fit
+           contextmean - biolord  0.013067 -0.057269 0.083835      NaN                 0.416667       24                         five-seed mean vs single fit
+               chemcpa - biolord  0.016331 -0.023369 0.062721 0.008580                 0.375000       24 seed-number paired, five seeds each; mean over seeds
+
+=== table3 ===
+                      comparison  positive_drugs  ties  losses  n_drugs  mean_delta  min_abs_tie
+cytobridge_full - trained_random              14     1       9       24    0.039086 0.000000e+00
+         cytobridge_full - ridge              14     0      10       24    0.050451          NaN
+   cytobridge_full - contextmean              13     1      10       24    0.042407 5.551115e-17

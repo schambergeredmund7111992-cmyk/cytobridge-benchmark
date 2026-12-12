@@ -1,0 +1,258 @@
+{
+  "bootstrap": "fixed candidate pool and fixed trained instances; resample the 24/14 drug means with common indices (conditional interval)",
+  "caveats": [
+    "multi-item pairs in sci-Plex have plate-level item truth; independent targets are pair-level and are not equated silently",
+    "single-fit baselines keep one fit; they are not replicated across training seeds",
+    "pairwise model comparisons are an exploratory family without multiplicity correction"
+  ],
+  "constant_vector_rows": [
+    {
+      "const_pred_rows": 0,
+      "const_truth_rows": 0,
+      "model": "cytobridge_full",
+      "seed": 11
+    },
+    {
+      "const_pred_rows": 0,
+      "const_truth_rows": 0,
+      "model": "cytobridge_full",
+      "seed": 23
+    },
+    {
+      "const_pred_rows": 0,
+      "const_truth_rows": 0,
+      "model": "cytobridge_full",
+      "seed": 42
+    },
+    {
+      "const_pred_rows": 0,
+      "const_truth_rows": 0,
+      "model": "cytobridge_full",
+      "seed": 67
+    },
+    {
+      "const_pred_rows": 0,
+      "const_truth_rows": 0,
+      "model": "cytobridge_full",
+      "seed": 101
+    },
+    {
+      "const_pred_rows": 0,
+      "const_truth_rows": 0,
+      "model": "random_token",
+      "seed": 11
+    },
+    {
+      "const_pred_rows": 0,
+      "const_truth_rows": 0,
+      "model": "random_token",
+      "seed": 23
+    },
+    {
+      "const_pred_rows": 0,
+      "const_truth_rows": 0,
+      "model": "random_token",
+      "seed": 42
+    },
+    {
+      "const_pred_rows": 0,
+      "const_truth_rows": 0,
+      "model": "random_token",
+      "seed": 67
+    },
+    {
+      "const_pred_rows": 0,
+      "const_truth_rows": 0,
+      "model": "random_token",
+      "seed": 101
+    },
+    {
+      "const_pred_rows": 0,
+      "const_truth_rows": 0,
+      "model": "ridge",
+      "seed": "NA_single"
+    },
+    {
+      "const_pred_rows": 0,
+      "const_truth_rows": 0,
+      "model": "contextmean",
+      "seed": "NA_single"
+    }
+  ],
+  "endpoint": "within (batch, context) test-only drug-macro rank accuracy",
+  "fit_candidate": false,
+  "gene_order_content_sha256": "625f52556cd7af1becb436eb649ee75ba0b9ee5d4656a1147a828c45adc814d4",
+  "gene_order_sha256": "c1c0be54dadffd16cfe8ec7570851c4147e9c12cd1213dae52cef75b2f0f0afe",
+  "input_hashes": {
+    "contextmean.npz": "12bc638c8d3026e2e60fbae4d48ce8f4010a8a6b6db39b0d642d3df3ff4be15f",
+    "cytobridge_full_seed101.npz": "f0971aceb045a4b0ccba1dff8ac66c0941230022e893011148d9e18f17617d70",
+    "cytobridge_full_seed11.npz": "934cba4df92cf520c36ca34b8c41be09fec6086c6560fc700d80d602ec0c4486",
+    "cytobridge_full_seed23.npz": "2d48f1f443b12a85b8f31691bd71c91f84254044b8ae9d2129bb1b5810df883e",
+    "cytobridge_full_seed42.npz": "16cf919164209cc4ba67ae1934fd69a22994a5d96caffe16e92b81e55f2a3ff2",
+    "cytobridge_full_seed67.npz": "7c3a55f1b06ab6280c8d35a1bbae5185e5be98e773b4e67d5d77a48531bc11eb",
+    "gene_order": "c1c0be54dadffd16cfe8ec7570851c4147e9c12cd1213dae52cef75b2f0f0afe",
+    "panels": "0594bedd334744bcf1bbcc60388dc17be212f2a857c4ac1fe316624b99235fde",
+    "random_token_seed101.npz": "ad1f9edcd5e5662164979681459505f8bfe9cd58909af64d0272bd3be30532ac",
+    "random_token_seed11.npz": "4c75c4ff075fd206e79f477377634b52aa8a7ddf421cd7f6d82e3617960f26cb",
+    "random_token_seed23.npz": "148a9690c738a9e2c81829f83e5da91b38273732363d020adf7054479d2382c2",
+    "random_token_seed42.npz": "7faf0d5af698103518d042ef1572cf7449051a820ca5029ff0c4e86950bc471b",
+    "random_token_seed67.npz": "d2f2cc7329962d850cf5b361185cab978829fc66312a44e9c38bdfc9d69ab64e",
+    "ridge.npz": "bab1048e38709f01f8ecf3c5c21bc2274dbefa4c1323a3112594ee95e48d0a35",
+    "test_targets": "dbd2d534848a80e10d80adc9c7d69a7f82f3ca2547052499781ee10b68d0e2d8",
+    "test_targets_metadata": "fbaf8039b9bdd5a48ca402e4fc2aeeddc12055a3235c84b746ba363cda980bb3"
+  },
+  "n_drugs": 14,
+  "n_genes": 2101,
+  "n_items": 140,
+  "p_rule": "p=(1+#null>=obs)/(B+1); no extra comparison tolerance",
+  "panel_sizes": {
+    "CVCL_0023": 500,
+    "CVCL_0131": 500,
+    "CVCL_0293": 500,
+    "CVCL_0399": 500,
+    "CVCL_0459": 500,
+    "CVCL_0480": 500,
+    "CVCL_0546": 500,
+    "CVCL_1056": 500,
+    "CVCL_1285": 500,
+    "CVCL_1517": 500
+  },
+  "panels": "benchmark\\tahoe\\training_gene_panels.json",
+  "scorer": "trained_stats_v2.py",
+  "seeds": [
+    11,
+    23,
+    42,
+    67,
+    101
+  ],
+  "shared_permutations": {
+    "hash": "fcfa2db58dd5018a747fdfc156d11ddffbeb5076e4fdb0e5aeb5423e9e842a92",
+    "n_perm": 10000,
+    "rule": "one permutation per round per group shared by all models and seeds; seed statistics averaged within round",
+    "seed": 20260710
+  },
+  "target_checks": [
+    {
+      "items_per_pair": [
+        1
+      ],
+      "model_file": "cytobridge_full_seed11.npz",
+      "n_item_pairs": 140,
+      "strict_item_truth_check": true,
+      "target_keys_missing": 0,
+      "truth_max_abs_diff": 2.086162567138672e-07
+    },
+    {
+      "items_per_pair": [
+        1
+      ],
+      "model_file": "cytobridge_full_seed23.npz",
+      "n_item_pairs": 140,
+      "strict_item_truth_check": true,
+      "target_keys_missing": 0,
+      "truth_max_abs_diff": 2.086162567138672e-07
+    },
+    {
+      "items_per_pair": [
+        1
+      ],
+      "model_file": "cytobridge_full_seed42.npz",
+      "n_item_pairs": 140,
+      "strict_item_truth_check": true,
+      "target_keys_missing": 0,
+      "truth_max_abs_diff": 2.086162567138672e-07
+    },
+    {
+      "items_per_pair": [
+        1
+      ],
+      "model_file": "cytobridge_full_seed67.npz",
+      "n_item_pairs": 140,
+      "strict_item_truth_check": true,
+      "target_keys_missing": 0,
+      "truth_max_abs_diff": 2.086162567138672e-07
+    },
+    {
+      "items_per_pair": [
+        1
+      ],
+      "model_file": "cytobridge_full_seed101.npz",
+      "n_item_pairs": 140,
+      "strict_item_truth_check": true,
+      "target_keys_missing": 0,
+      "truth_max_abs_diff": 2.086162567138672e-07
+    },
+    {
+      "items_per_pair": [
+        1
+      ],
+      "model_file": "random_token_seed11.npz",
+      "n_item_pairs": 140,
+      "strict_item_truth_check": true,
+      "target_keys_missing": 0,
+      "truth_max_abs_diff": 2.086162567138672e-07
+    },
+    {
+      "items_per_pair": [
+        1
+      ],
+      "model_file": "random_token_seed23.npz",
+      "n_item_pairs": 140,
+      "strict_item_truth_check": true,
+      "target_keys_missing": 0,
+      "truth_max_abs_diff": 2.086162567138672e-07
+    },
+    {
+      "items_per_pair": [
+        1
+      ],
+      "model_file": "random_token_seed42.npz",
+      "n_item_pairs": 140,
+      "strict_item_truth_check": true,
+      "target_keys_missing": 0,
+      "truth_max_abs_diff": 2.086162567138672e-07
+    },
+    {
+      "items_per_pair": [
+        1
+      ],
+      "model_file": "random_token_seed67.npz",
+      "n_item_pairs": 140,
+      "strict_item_truth_check": true,
+      "target_keys_missing": 0,
+      "truth_max_abs_diff": 2.086162567138672e-07
+    },
+    {
+      "items_per_pair": [
+        1
+      ],
+      "model_file": "random_token_seed101.npz",
+      "n_item_pairs": 140,
+      "strict_item_truth_check": true,
+      "target_keys_missing": 0,
+      "truth_max_abs_diff": 2.086162567138672e-07
+    },
+    {
+      "items_per_pair": [
+        1
+      ],
+      "model_file": "ridge.npz",
+      "n_item_pairs": 140,
+      "strict_item_truth_check": true,
+      "target_keys_missing": 0,
+      "truth_max_abs_diff": 0.0
+    },
+    {
+      "items_per_pair": [
+        1
+      ],
+      "model_file": "contextmean.npz",
+      "n_item_pairs": 140,
+      "strict_item_truth_check": true,
+      "target_keys_missing": 0,
+      "truth_max_abs_diff": 0.0
+    }
+  ],
+  "tol": 1e-12
+}

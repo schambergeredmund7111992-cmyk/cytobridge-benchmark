@@ -1,0 +1,11 @@
+manual snapshot 2026-11-07T01:20:13+08:00
+chemcpa 11 OK
+chemcpa 23 OK
+chemcpa 42 OK
+chemcpa 67 OK
+chemcpa 101 OK
+biolord 11 OK
+biolord 23 OK
+biolord 42 OK
+biolord 67 OK
+biolord 101 OK

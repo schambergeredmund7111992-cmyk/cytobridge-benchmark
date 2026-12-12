@@ -4,13 +4,19 @@
 
 This codebase is a validation of the CytoBridge study. It tests whether
 single-cell perturbation predictors preserve held-out compound identity after conditioning on
-cellular context. No historical result is accepted automatically: every paper number comes
+cellular context. No historical result is accepted automatically: every analysis result comes
 from a frozen split and a validated prediction artifact.
 
 Large binary artifacts (datasets, pretrained checkpoints, experiment results) are not stored
 in this repository; download links and setup steps are in [DATA_DOWNLOADS.md](DATA_DOWNLOADS.md).
 
-## What is frozen
+## Current evaluation replay
+
+The current code, benchmark targets, frozen results and plotting sources are in [evaluation_replay/](evaluation_replay/). Three prediction downloads are available under [evaluation-replay-20261212](https://github.com/schambergeredmund7111992-cmyk/cytobridge-benchmark/releases/tag/evaluation-replay-20261212). Run `python run_all.py --out replayed` there after extracting the prediction assets. This covers the human-only six-model sci-Plex evaluation and the bounded four-model Tahoe check; it requires no GPU or retraining.
+
+The older workflows and release_asoc/ below retain their historical protocols and results. They do not replace this version's protocol or numeric references.
+
+## Legacy training-workflow defaults
 
 - sci-Plex at 10 uM, 24 h, A549/K562/MCF7, with at least 50 cells per drug/context.
 - Canonical-SMILES drug split and Bemis-Murcko scaffold stress split, both 70/15/15 with seed
@@ -145,7 +151,7 @@ preflight and exactly one exposed GPU. On RTX 5090, use [`scripts/launch_autodl_
 to run a phase through [`scripts/campaign_scheduler.py`](scripts/campaign_scheduler.py) in a
 detached monitored experiment. The scheduler uses all confirmed idle GPUs, never retries failed
 jobs, and leaves immutable failure evidence. [`scripts/freeze_p1_gate.py`](scripts/freeze_p1_gate.py) unlocks P2/P3 only after
-all 25 P1 screens complete, and [`scripts/finalize_campaign.py`](scripts/finalize_campaign.py) is the sole P4 paper-input path.
+all 25 P1 screens complete, and [`scripts/finalize_campaign.py`](scripts/finalize_campaign.py) is the sole P4 analysis-input path.
 
 Reference controls come from [`eval/reference_controls.py`](eval/reference_controls.py); Ridge selects alpha on validation and
 refits on train+validation. Official chemCPA/biolord outputs must pass the adapter contract in
@@ -153,7 +159,7 @@ refits on train+validation. Official chemCPA/biolord outputs must pass the adapt
 
 ## Regenerate every table and figure
 
-Every number reported in the manuscript is reproduced by the author-supplied supplement:
+Every result in the legacy analysis is reproduced by the author-supplied supplement:
 
 ```bash
 cd release_asoc
@@ -161,8 +167,8 @@ python reproduce.py
 ```
 
 `reproduce.py` reads the frozen split and the stored predictions (no training, no GPU,
-no network), recomputes each reported quantity with the paper's own metric implementation,
-and prints a PAPER vs RECOMPUTED verdict per row. See
+no network), recomputes each reported quantity with the original metric implementation,
+and prints a reference-comparison verdict per row. See
 [`release_asoc/`](release_asoc/) and its own LICENSE below.
 
 ## Author-supplied release supplement
@@ -171,8 +177,8 @@ The author-supplied supplement in [`release_asoc/`](release_asoc/) contains the 
 split (65/8/9 drug lists, gene order, pair order), the stored predictions of every
 audited model, and the analysis scripts, together with
 [`release_asoc/reproduce.py`](release_asoc/reproduce.py): one command that recomputes
-every number reported in the manuscript from these artifacts and prints a
-PAPER vs RECOMPUTED verdict per row (no training, no GPU, no network). The
+every result in the legacy analysis from these artifacts and prints a
+reference-comparison verdict per row (no training, no GPU, no network). The
 supplement is kept as the author's original release, which was executed on the
 author's macOS machine (a few scripts under `release_asoc/code/` carry
 hard-coded `/Users/cgxmac/...` paths from that environment; see
@@ -190,8 +196,8 @@ the AutoDL host is versioned here under [`protocols/selections/`](protocols/sele
 [`supplementary/campaign_manifest.json`](supplementary/campaign_manifest.json); [`handoff/STATUS.json`](handoff/STATUS.json) records the SHA-256 provenance
 table of the executed profiles and frozen inputs.
 
-## Paper and release gate
+## Legacy analysis gate
 
-[`release/result_gate.py`](release/result_gate.py) unlocks manuscript inputs only after both sci-Plex splits, Tahoe,
+[`release/result_gate.py`](release/result_gate.py) unlocks analysis inputs only after both sci-Plex splits, Tahoe,
 five-seed ablations, calibrated controls, paired comparisons, and gradient audits are complete.
-The historical manuscript and predictions are not valid inputs to this gate.
+The historical analysis and predictions are not valid inputs to this gate.

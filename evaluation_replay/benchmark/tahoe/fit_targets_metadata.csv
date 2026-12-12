@@ -1,0 +1,797 @@
+pair_id,drug_id,context_id,n_cells,pair_index,split,dataset
+(R)-Verapamil (hydrochloride)::CVCL_0023,(R)-Verapamil (hydrochloride),CVCL_0023,32,0,fit,tahoe-100m
+(R)-Verapamil (hydrochloride)::CVCL_0131,(R)-Verapamil (hydrochloride),CVCL_0131,32,1,fit,tahoe-100m
+(R)-Verapamil (hydrochloride)::CVCL_0293,(R)-Verapamil (hydrochloride),CVCL_0293,32,2,fit,tahoe-100m
+(R)-Verapamil (hydrochloride)::CVCL_0399,(R)-Verapamil (hydrochloride),CVCL_0399,32,3,fit,tahoe-100m
+(R)-Verapamil (hydrochloride)::CVCL_0459,(R)-Verapamil (hydrochloride),CVCL_0459,32,4,fit,tahoe-100m
+(R)-Verapamil (hydrochloride)::CVCL_0480,(R)-Verapamil (hydrochloride),CVCL_0480,32,5,fit,tahoe-100m
+(R)-Verapamil (hydrochloride)::CVCL_0546,(R)-Verapamil (hydrochloride),CVCL_0546,32,6,fit,tahoe-100m
+(R)-Verapamil (hydrochloride)::CVCL_1056,(R)-Verapamil (hydrochloride),CVCL_1056,32,7,fit,tahoe-100m
+(R)-Verapamil (hydrochloride)::CVCL_1285,(R)-Verapamil (hydrochloride),CVCL_1285,32,8,fit,tahoe-100m
+(R)-Verapamil (hydrochloride)::CVCL_1517,(R)-Verapamil (hydrochloride),CVCL_1517,32,9,fit,tahoe-100m
+18β-Glycyrrhetinic acid::CVCL_0023,18β-Glycyrrhetinic acid,CVCL_0023,32,10,fit,tahoe-100m
+18β-Glycyrrhetinic acid::CVCL_0131,18β-Glycyrrhetinic acid,CVCL_0131,32,11,fit,tahoe-100m
+18β-Glycyrrhetinic acid::CVCL_0293,18β-Glycyrrhetinic acid,CVCL_0293,32,12,fit,tahoe-100m
+18β-Glycyrrhetinic acid::CVCL_0399,18β-Glycyrrhetinic acid,CVCL_0399,32,13,fit,tahoe-100m
+18β-Glycyrrhetinic acid::CVCL_0459,18β-Glycyrrhetinic acid,CVCL_0459,32,14,fit,tahoe-100m
+18β-Glycyrrhetinic acid::CVCL_0480,18β-Glycyrrhetinic acid,CVCL_0480,32,15,fit,tahoe-100m
+18β-Glycyrrhetinic acid::CVCL_0546,18β-Glycyrrhetinic acid,CVCL_0546,32,16,fit,tahoe-100m
+18β-Glycyrrhetinic acid::CVCL_1056,18β-Glycyrrhetinic acid,CVCL_1056,32,17,fit,tahoe-100m
+18β-Glycyrrhetinic acid::CVCL_1285,18β-Glycyrrhetinic acid,CVCL_1285,32,18,fit,tahoe-100m
+18β-Glycyrrhetinic acid::CVCL_1517,18β-Glycyrrhetinic acid,CVCL_1517,32,19,fit,tahoe-100m
+Acetohexamide::CVCL_0023,Acetohexamide,CVCL_0023,32,20,fit,tahoe-100m
+Acetohexamide::CVCL_0131,Acetohexamide,CVCL_0131,32,21,fit,tahoe-100m
+Acetohexamide::CVCL_0293,Acetohexamide,CVCL_0293,32,22,fit,tahoe-100m
+Acetohexamide::CVCL_0399,Acetohexamide,CVCL_0399,32,23,fit,tahoe-100m
+Acetohexamide::CVCL_0459,Acetohexamide,CVCL_0459,32,24,fit,tahoe-100m
+Acetohexamide::CVCL_0480,Acetohexamide,CVCL_0480,32,25,fit,tahoe-100m
+Acetohexamide::CVCL_0546,Acetohexamide,CVCL_0546,32,26,fit,tahoe-100m
+Acetohexamide::CVCL_1056,Acetohexamide,CVCL_1056,32,27,fit,tahoe-100m
+Acetohexamide::CVCL_1285,Acetohexamide,CVCL_1285,32,28,fit,tahoe-100m
+Acetohexamide::CVCL_1517,Acetohexamide,CVCL_1517,32,29,fit,tahoe-100m
+Adagrasib::CVCL_0023,Adagrasib,CVCL_0023,32,30,fit,tahoe-100m
+Adagrasib::CVCL_0131,Adagrasib,CVCL_0131,32,31,fit,tahoe-100m
+Adagrasib::CVCL_0293,Adagrasib,CVCL_0293,32,32,fit,tahoe-100m
+Adagrasib::CVCL_0399,Adagrasib,CVCL_0399,32,33,fit,tahoe-100m
+Adagrasib::CVCL_0459,Adagrasib,CVCL_0459,32,34,fit,tahoe-100m
+Adagrasib::CVCL_0480,Adagrasib,CVCL_0480,32,35,fit,tahoe-100m
+Adagrasib::CVCL_0546,Adagrasib,CVCL_0546,32,36,fit,tahoe-100m
+Adagrasib::CVCL_1056,Adagrasib,CVCL_1056,32,37,fit,tahoe-100m
+Adagrasib::CVCL_1285,Adagrasib,CVCL_1285,32,38,fit,tahoe-100m
+Adagrasib::CVCL_1517,Adagrasib,CVCL_1517,32,39,fit,tahoe-100m
+Adenine::CVCL_0023,Adenine,CVCL_0023,32,40,fit,tahoe-100m
+Adenine::CVCL_0131,Adenine,CVCL_0131,32,41,fit,tahoe-100m
+Adenine::CVCL_0293,Adenine,CVCL_0293,32,42,fit,tahoe-100m
+Adenine::CVCL_0399,Adenine,CVCL_0399,32,43,fit,tahoe-100m
+Adenine::CVCL_0459,Adenine,CVCL_0459,32,44,fit,tahoe-100m
+Adenine::CVCL_0480,Adenine,CVCL_0480,32,45,fit,tahoe-100m
+Adenine::CVCL_0546,Adenine,CVCL_0546,32,46,fit,tahoe-100m
+Adenine::CVCL_1056,Adenine,CVCL_1056,32,47,fit,tahoe-100m
+Adenine::CVCL_1285,Adenine,CVCL_1285,32,48,fit,tahoe-100m
+Adenine::CVCL_1517,Adenine,CVCL_1517,32,49,fit,tahoe-100m
+Adenosine::CVCL_0023,Adenosine,CVCL_0023,32,50,fit,tahoe-100m
+Adenosine::CVCL_0131,Adenosine,CVCL_0131,32,51,fit,tahoe-100m
+Adenosine::CVCL_0293,Adenosine,CVCL_0293,32,52,fit,tahoe-100m
+Adenosine::CVCL_0399,Adenosine,CVCL_0399,32,53,fit,tahoe-100m
+Adenosine::CVCL_0459,Adenosine,CVCL_0459,32,54,fit,tahoe-100m
+Adenosine::CVCL_0480,Adenosine,CVCL_0480,32,55,fit,tahoe-100m
+Adenosine::CVCL_0546,Adenosine,CVCL_0546,32,56,fit,tahoe-100m
+Adenosine::CVCL_1056,Adenosine,CVCL_1056,32,57,fit,tahoe-100m
+Adenosine::CVCL_1285,Adenosine,CVCL_1285,32,58,fit,tahoe-100m
+Adenosine::CVCL_1517,Adenosine,CVCL_1517,32,59,fit,tahoe-100m
+Allantoin::CVCL_0023,Allantoin,CVCL_0023,32,60,fit,tahoe-100m
+Allantoin::CVCL_0131,Allantoin,CVCL_0131,32,61,fit,tahoe-100m
+Allantoin::CVCL_0293,Allantoin,CVCL_0293,30,62,fit,tahoe-100m
+Allantoin::CVCL_0399,Allantoin,CVCL_0399,32,63,fit,tahoe-100m
+Allantoin::CVCL_0459,Allantoin,CVCL_0459,23,64,fit,tahoe-100m
+Allantoin::CVCL_0480,Allantoin,CVCL_0480,32,65,fit,tahoe-100m
+Allantoin::CVCL_0546,Allantoin,CVCL_0546,32,66,fit,tahoe-100m
+Allantoin::CVCL_1056,Allantoin,CVCL_1056,32,67,fit,tahoe-100m
+Allantoin::CVCL_1285,Allantoin,CVCL_1285,32,68,fit,tahoe-100m
+Allantoin::CVCL_1517,Allantoin,CVCL_1517,32,69,fit,tahoe-100m
+Almonertinib (hydrochloride)::CVCL_0023,Almonertinib (hydrochloride),CVCL_0023,32,70,fit,tahoe-100m
+Almonertinib (hydrochloride)::CVCL_0131,Almonertinib (hydrochloride),CVCL_0131,32,71,fit,tahoe-100m
+Almonertinib (hydrochloride)::CVCL_0293,Almonertinib (hydrochloride),CVCL_0293,32,72,fit,tahoe-100m
+Almonertinib (hydrochloride)::CVCL_0399,Almonertinib (hydrochloride),CVCL_0399,32,73,fit,tahoe-100m
+Almonertinib (hydrochloride)::CVCL_0459,Almonertinib (hydrochloride),CVCL_0459,32,74,fit,tahoe-100m
+Almonertinib (hydrochloride)::CVCL_0480,Almonertinib (hydrochloride),CVCL_0480,32,75,fit,tahoe-100m
+Almonertinib (hydrochloride)::CVCL_0546,Almonertinib (hydrochloride),CVCL_0546,32,76,fit,tahoe-100m
+Almonertinib (hydrochloride)::CVCL_1056,Almonertinib (hydrochloride),CVCL_1056,32,77,fit,tahoe-100m
+Almonertinib (hydrochloride)::CVCL_1285,Almonertinib (hydrochloride),CVCL_1285,32,78,fit,tahoe-100m
+Almonertinib (hydrochloride)::CVCL_1517,Almonertinib (hydrochloride),CVCL_1517,32,79,fit,tahoe-100m
+Amsacrine::CVCL_0023,Amsacrine,CVCL_0023,32,80,fit,tahoe-100m
+Amsacrine::CVCL_0131,Amsacrine,CVCL_0131,32,81,fit,tahoe-100m
+Amsacrine::CVCL_0293,Amsacrine,CVCL_0293,32,82,fit,tahoe-100m
+Amsacrine::CVCL_0399,Amsacrine,CVCL_0399,32,83,fit,tahoe-100m
+Amsacrine::CVCL_0459,Amsacrine,CVCL_0459,32,84,fit,tahoe-100m
+Amsacrine::CVCL_0480,Amsacrine,CVCL_0480,32,85,fit,tahoe-100m
+Amsacrine::CVCL_0546,Amsacrine,CVCL_0546,32,86,fit,tahoe-100m
+Amsacrine::CVCL_1056,Amsacrine,CVCL_1056,32,87,fit,tahoe-100m
+Amsacrine::CVCL_1285,Amsacrine,CVCL_1285,32,88,fit,tahoe-100m
+Amsacrine::CVCL_1517,Amsacrine,CVCL_1517,32,89,fit,tahoe-100m
+Anethole trithione::CVCL_0023,Anethole trithione,CVCL_0023,32,90,fit,tahoe-100m
+Anethole trithione::CVCL_0131,Anethole trithione,CVCL_0131,32,91,fit,tahoe-100m
+Anethole trithione::CVCL_0293,Anethole trithione,CVCL_0293,32,92,fit,tahoe-100m
+Anethole trithione::CVCL_0399,Anethole trithione,CVCL_0399,32,93,fit,tahoe-100m
+Anethole trithione::CVCL_0459,Anethole trithione,CVCL_0459,32,94,fit,tahoe-100m
+Anethole trithione::CVCL_0480,Anethole trithione,CVCL_0480,32,95,fit,tahoe-100m
+Anethole trithione::CVCL_0546,Anethole trithione,CVCL_0546,32,96,fit,tahoe-100m
+Anethole trithione::CVCL_1056,Anethole trithione,CVCL_1056,32,97,fit,tahoe-100m
+Anethole trithione::CVCL_1285,Anethole trithione,CVCL_1285,32,98,fit,tahoe-100m
+Anethole trithione::CVCL_1517,Anethole trithione,CVCL_1517,32,99,fit,tahoe-100m
+Artesunate::CVCL_0023,Artesunate,CVCL_0023,32,100,fit,tahoe-100m
+Artesunate::CVCL_0131,Artesunate,CVCL_0131,32,101,fit,tahoe-100m
+Artesunate::CVCL_0293,Artesunate,CVCL_0293,32,102,fit,tahoe-100m
+Artesunate::CVCL_0399,Artesunate,CVCL_0399,32,103,fit,tahoe-100m
+Artesunate::CVCL_0459,Artesunate,CVCL_0459,32,104,fit,tahoe-100m
+Artesunate::CVCL_0480,Artesunate,CVCL_0480,32,105,fit,tahoe-100m
+Artesunate::CVCL_0546,Artesunate,CVCL_0546,32,106,fit,tahoe-100m
+Artesunate::CVCL_1056,Artesunate,CVCL_1056,32,107,fit,tahoe-100m
+Artesunate::CVCL_1285,Artesunate,CVCL_1285,32,108,fit,tahoe-100m
+Artesunate::CVCL_1517,Artesunate,CVCL_1517,32,109,fit,tahoe-100m
+Azithromycin (hydrate)::CVCL_0023,Azithromycin (hydrate),CVCL_0023,32,110,fit,tahoe-100m
+Azithromycin (hydrate)::CVCL_0131,Azithromycin (hydrate),CVCL_0131,32,111,fit,tahoe-100m
+Azithromycin (hydrate)::CVCL_0293,Azithromycin (hydrate),CVCL_0293,32,112,fit,tahoe-100m
+Azithromycin (hydrate)::CVCL_0399,Azithromycin (hydrate),CVCL_0399,32,113,fit,tahoe-100m
+Azithromycin (hydrate)::CVCL_0459,Azithromycin (hydrate),CVCL_0459,32,114,fit,tahoe-100m
+Azithromycin (hydrate)::CVCL_0480,Azithromycin (hydrate),CVCL_0480,32,115,fit,tahoe-100m
+Azithromycin (hydrate)::CVCL_0546,Azithromycin (hydrate),CVCL_0546,32,116,fit,tahoe-100m
+Azithromycin (hydrate)::CVCL_1056,Azithromycin (hydrate),CVCL_1056,32,117,fit,tahoe-100m
+Azithromycin (hydrate)::CVCL_1285,Azithromycin (hydrate),CVCL_1285,32,118,fit,tahoe-100m
+Azithromycin (hydrate)::CVCL_1517,Azithromycin (hydrate),CVCL_1517,32,119,fit,tahoe-100m
+Balsalazide (sodium hydrate)::CVCL_0023,Balsalazide (sodium hydrate),CVCL_0023,32,120,fit,tahoe-100m
+Balsalazide (sodium hydrate)::CVCL_0131,Balsalazide (sodium hydrate),CVCL_0131,32,121,fit,tahoe-100m
+Balsalazide (sodium hydrate)::CVCL_0293,Balsalazide (sodium hydrate),CVCL_0293,32,122,fit,tahoe-100m
+Balsalazide (sodium hydrate)::CVCL_0399,Balsalazide (sodium hydrate),CVCL_0399,32,123,fit,tahoe-100m
+Balsalazide (sodium hydrate)::CVCL_0459,Balsalazide (sodium hydrate),CVCL_0459,32,124,fit,tahoe-100m
+Balsalazide (sodium hydrate)::CVCL_0480,Balsalazide (sodium hydrate),CVCL_0480,32,125,fit,tahoe-100m
+Balsalazide (sodium hydrate)::CVCL_0546,Balsalazide (sodium hydrate),CVCL_0546,32,126,fit,tahoe-100m
+Balsalazide (sodium hydrate)::CVCL_1056,Balsalazide (sodium hydrate),CVCL_1056,32,127,fit,tahoe-100m
+Balsalazide (sodium hydrate)::CVCL_1285,Balsalazide (sodium hydrate),CVCL_1285,32,128,fit,tahoe-100m
+Balsalazide (sodium hydrate)::CVCL_1517,Balsalazide (sodium hydrate),CVCL_1517,32,129,fit,tahoe-100m
+Berbamine::CVCL_0023,Berbamine,CVCL_0023,32,130,fit,tahoe-100m
+Berbamine::CVCL_0131,Berbamine,CVCL_0131,32,131,fit,tahoe-100m
+Berbamine::CVCL_0293,Berbamine,CVCL_0293,32,132,fit,tahoe-100m
+Berbamine::CVCL_0399,Berbamine,CVCL_0399,32,133,fit,tahoe-100m
+Berbamine::CVCL_0459,Berbamine,CVCL_0459,32,134,fit,tahoe-100m
+Berbamine::CVCL_0480,Berbamine,CVCL_0480,32,135,fit,tahoe-100m
+Berbamine::CVCL_0546,Berbamine,CVCL_0546,32,136,fit,tahoe-100m
+Berbamine::CVCL_1056,Berbamine,CVCL_1056,32,137,fit,tahoe-100m
+Berbamine::CVCL_1285,Berbamine,CVCL_1285,32,138,fit,tahoe-100m
+Berbamine::CVCL_1517,Berbamine,CVCL_1517,32,139,fit,tahoe-100m
+Berberine (chloride hydrate)::CVCL_0023,Berberine (chloride hydrate),CVCL_0023,32,140,fit,tahoe-100m
+Berberine (chloride hydrate)::CVCL_0131,Berberine (chloride hydrate),CVCL_0131,32,141,fit,tahoe-100m
+Berberine (chloride hydrate)::CVCL_0293,Berberine (chloride hydrate),CVCL_0293,32,142,fit,tahoe-100m
+Berberine (chloride hydrate)::CVCL_0399,Berberine (chloride hydrate),CVCL_0399,32,143,fit,tahoe-100m
+Berberine (chloride hydrate)::CVCL_0459,Berberine (chloride hydrate),CVCL_0459,32,144,fit,tahoe-100m
+Berberine (chloride hydrate)::CVCL_0480,Berberine (chloride hydrate),CVCL_0480,32,145,fit,tahoe-100m
+Berberine (chloride hydrate)::CVCL_0546,Berberine (chloride hydrate),CVCL_0546,32,146,fit,tahoe-100m
+Berberine (chloride hydrate)::CVCL_1056,Berberine (chloride hydrate),CVCL_1056,32,147,fit,tahoe-100m
+Berberine (chloride hydrate)::CVCL_1285,Berberine (chloride hydrate),CVCL_1285,32,148,fit,tahoe-100m
+Berberine (chloride hydrate)::CVCL_1517,Berberine (chloride hydrate),CVCL_1517,32,149,fit,tahoe-100m
+Bergenin::CVCL_0023,Bergenin,CVCL_0023,32,150,fit,tahoe-100m
+Bergenin::CVCL_0131,Bergenin,CVCL_0131,32,151,fit,tahoe-100m
+Bergenin::CVCL_0293,Bergenin,CVCL_0293,32,152,fit,tahoe-100m
+Bergenin::CVCL_0399,Bergenin,CVCL_0399,32,153,fit,tahoe-100m
+Bergenin::CVCL_0459,Bergenin,CVCL_0459,32,154,fit,tahoe-100m
+Bergenin::CVCL_0480,Bergenin,CVCL_0480,32,155,fit,tahoe-100m
+Bergenin::CVCL_0546,Bergenin,CVCL_0546,32,156,fit,tahoe-100m
+Bergenin::CVCL_1056,Bergenin,CVCL_1056,32,157,fit,tahoe-100m
+Bergenin::CVCL_1285,Bergenin,CVCL_1285,32,158,fit,tahoe-100m
+Bergenin::CVCL_1517,Bergenin,CVCL_1517,32,159,fit,tahoe-100m
+Bimatoprost::CVCL_0023,Bimatoprost,CVCL_0023,32,160,fit,tahoe-100m
+Bimatoprost::CVCL_0131,Bimatoprost,CVCL_0131,32,161,fit,tahoe-100m
+Bimatoprost::CVCL_0293,Bimatoprost,CVCL_0293,32,162,fit,tahoe-100m
+Bimatoprost::CVCL_0399,Bimatoprost,CVCL_0399,32,163,fit,tahoe-100m
+Bimatoprost::CVCL_0459,Bimatoprost,CVCL_0459,32,164,fit,tahoe-100m
+Bimatoprost::CVCL_0480,Bimatoprost,CVCL_0480,32,165,fit,tahoe-100m
+Bimatoprost::CVCL_0546,Bimatoprost,CVCL_0546,32,166,fit,tahoe-100m
+Bimatoprost::CVCL_1056,Bimatoprost,CVCL_1056,32,167,fit,tahoe-100m
+Bimatoprost::CVCL_1285,Bimatoprost,CVCL_1285,32,168,fit,tahoe-100m
+Bimatoprost::CVCL_1517,Bimatoprost,CVCL_1517,32,169,fit,tahoe-100m
+Cepharanthine::CVCL_0023,Cepharanthine,CVCL_0023,32,170,fit,tahoe-100m
+Cepharanthine::CVCL_0131,Cepharanthine,CVCL_0131,32,171,fit,tahoe-100m
+Cepharanthine::CVCL_0293,Cepharanthine,CVCL_0293,32,172,fit,tahoe-100m
+Cepharanthine::CVCL_0399,Cepharanthine,CVCL_0399,32,173,fit,tahoe-100m
+Cepharanthine::CVCL_0459,Cepharanthine,CVCL_0459,32,174,fit,tahoe-100m
+Cepharanthine::CVCL_0480,Cepharanthine,CVCL_0480,32,175,fit,tahoe-100m
+Cepharanthine::CVCL_0546,Cepharanthine,CVCL_0546,32,176,fit,tahoe-100m
+Cepharanthine::CVCL_1056,Cepharanthine,CVCL_1056,32,177,fit,tahoe-100m
+Cepharanthine::CVCL_1285,Cepharanthine,CVCL_1285,32,178,fit,tahoe-100m
+Cepharanthine::CVCL_1517,Cepharanthine,CVCL_1517,32,179,fit,tahoe-100m
+Ciclopirox::CVCL_0023,Ciclopirox,CVCL_0023,32,180,fit,tahoe-100m
+Ciclopirox::CVCL_0131,Ciclopirox,CVCL_0131,32,181,fit,tahoe-100m
+Ciclopirox::CVCL_0293,Ciclopirox,CVCL_0293,32,182,fit,tahoe-100m
+Ciclopirox::CVCL_0399,Ciclopirox,CVCL_0399,32,183,fit,tahoe-100m
+Ciclopirox::CVCL_0459,Ciclopirox,CVCL_0459,32,184,fit,tahoe-100m
+Ciclopirox::CVCL_0480,Ciclopirox,CVCL_0480,32,185,fit,tahoe-100m
+Ciclopirox::CVCL_0546,Ciclopirox,CVCL_0546,32,186,fit,tahoe-100m
+Ciclopirox::CVCL_1056,Ciclopirox,CVCL_1056,32,187,fit,tahoe-100m
+Ciclopirox::CVCL_1285,Ciclopirox,CVCL_1285,32,188,fit,tahoe-100m
+Ciclopirox::CVCL_1517,Ciclopirox,CVCL_1517,32,189,fit,tahoe-100m
+Clonidine (hydrochloride)::CVCL_0023,Clonidine (hydrochloride),CVCL_0023,32,190,fit,tahoe-100m
+Clonidine (hydrochloride)::CVCL_0131,Clonidine (hydrochloride),CVCL_0131,32,191,fit,tahoe-100m
+Clonidine (hydrochloride)::CVCL_0293,Clonidine (hydrochloride),CVCL_0293,32,192,fit,tahoe-100m
+Clonidine (hydrochloride)::CVCL_0399,Clonidine (hydrochloride),CVCL_0399,32,193,fit,tahoe-100m
+Clonidine (hydrochloride)::CVCL_0459,Clonidine (hydrochloride),CVCL_0459,32,194,fit,tahoe-100m
+Clonidine (hydrochloride)::CVCL_0480,Clonidine (hydrochloride),CVCL_0480,32,195,fit,tahoe-100m
+Clonidine (hydrochloride)::CVCL_0546,Clonidine (hydrochloride),CVCL_0546,32,196,fit,tahoe-100m
+Clonidine (hydrochloride)::CVCL_1056,Clonidine (hydrochloride),CVCL_1056,32,197,fit,tahoe-100m
+Clonidine (hydrochloride)::CVCL_1285,Clonidine (hydrochloride),CVCL_1285,32,198,fit,tahoe-100m
+Clonidine (hydrochloride)::CVCL_1517,Clonidine (hydrochloride),CVCL_1517,32,199,fit,tahoe-100m
+Clotrimazole::CVCL_0023,Clotrimazole,CVCL_0023,32,200,fit,tahoe-100m
+Clotrimazole::CVCL_0131,Clotrimazole,CVCL_0131,32,201,fit,tahoe-100m
+Clotrimazole::CVCL_0293,Clotrimazole,CVCL_0293,32,202,fit,tahoe-100m
+Clotrimazole::CVCL_0399,Clotrimazole,CVCL_0399,32,203,fit,tahoe-100m
+Clotrimazole::CVCL_0459,Clotrimazole,CVCL_0459,32,204,fit,tahoe-100m
+Clotrimazole::CVCL_0480,Clotrimazole,CVCL_0480,32,205,fit,tahoe-100m
+Clotrimazole::CVCL_0546,Clotrimazole,CVCL_0546,32,206,fit,tahoe-100m
+Clotrimazole::CVCL_1056,Clotrimazole,CVCL_1056,32,207,fit,tahoe-100m
+Clotrimazole::CVCL_1285,Clotrimazole,CVCL_1285,32,208,fit,tahoe-100m
+Clotrimazole::CVCL_1517,Clotrimazole,CVCL_1517,32,209,fit,tahoe-100m
+Cloxacillin (sodium)::CVCL_0023,Cloxacillin (sodium),CVCL_0023,32,210,fit,tahoe-100m
+Cloxacillin (sodium)::CVCL_0131,Cloxacillin (sodium),CVCL_0131,32,211,fit,tahoe-100m
+Cloxacillin (sodium)::CVCL_0293,Cloxacillin (sodium),CVCL_0293,32,212,fit,tahoe-100m
+Cloxacillin (sodium)::CVCL_0399,Cloxacillin (sodium),CVCL_0399,32,213,fit,tahoe-100m
+Cloxacillin (sodium)::CVCL_0459,Cloxacillin (sodium),CVCL_0459,32,214,fit,tahoe-100m
+Cloxacillin (sodium)::CVCL_0480,Cloxacillin (sodium),CVCL_0480,32,215,fit,tahoe-100m
+Cloxacillin (sodium)::CVCL_0546,Cloxacillin (sodium),CVCL_0546,32,216,fit,tahoe-100m
+Cloxacillin (sodium)::CVCL_1056,Cloxacillin (sodium),CVCL_1056,32,217,fit,tahoe-100m
+Cloxacillin (sodium)::CVCL_1285,Cloxacillin (sodium),CVCL_1285,32,218,fit,tahoe-100m
+Cloxacillin (sodium)::CVCL_1517,Cloxacillin (sodium),CVCL_1517,32,219,fit,tahoe-100m
+Cysteamine (hydrochloride)::CVCL_0023,Cysteamine (hydrochloride),CVCL_0023,32,220,fit,tahoe-100m
+Cysteamine (hydrochloride)::CVCL_0131,Cysteamine (hydrochloride),CVCL_0131,32,221,fit,tahoe-100m
+Cysteamine (hydrochloride)::CVCL_0293,Cysteamine (hydrochloride),CVCL_0293,32,222,fit,tahoe-100m
+Cysteamine (hydrochloride)::CVCL_0399,Cysteamine (hydrochloride),CVCL_0399,32,223,fit,tahoe-100m
+Cysteamine (hydrochloride)::CVCL_0459,Cysteamine (hydrochloride),CVCL_0459,32,224,fit,tahoe-100m
+Cysteamine (hydrochloride)::CVCL_0480,Cysteamine (hydrochloride),CVCL_0480,32,225,fit,tahoe-100m
+Cysteamine (hydrochloride)::CVCL_0546,Cysteamine (hydrochloride),CVCL_0546,32,226,fit,tahoe-100m
+Cysteamine (hydrochloride)::CVCL_1056,Cysteamine (hydrochloride),CVCL_1056,32,227,fit,tahoe-100m
+Cysteamine (hydrochloride)::CVCL_1285,Cysteamine (hydrochloride),CVCL_1285,32,228,fit,tahoe-100m
+Cysteamine (hydrochloride)::CVCL_1517,Cysteamine (hydrochloride),CVCL_1517,32,229,fit,tahoe-100m
+Darinaparsin::CVCL_0023,Darinaparsin,CVCL_0023,32,230,fit,tahoe-100m
+Darinaparsin::CVCL_0131,Darinaparsin,CVCL_0131,32,231,fit,tahoe-100m
+Darinaparsin::CVCL_0293,Darinaparsin,CVCL_0293,32,232,fit,tahoe-100m
+Darinaparsin::CVCL_0399,Darinaparsin,CVCL_0399,32,233,fit,tahoe-100m
+Darinaparsin::CVCL_0459,Darinaparsin,CVCL_0459,32,234,fit,tahoe-100m
+Darinaparsin::CVCL_0480,Darinaparsin,CVCL_0480,32,235,fit,tahoe-100m
+Darinaparsin::CVCL_0546,Darinaparsin,CVCL_0546,32,236,fit,tahoe-100m
+Darinaparsin::CVCL_1056,Darinaparsin,CVCL_1056,32,237,fit,tahoe-100m
+Darinaparsin::CVCL_1285,Darinaparsin,CVCL_1285,32,238,fit,tahoe-100m
+Darinaparsin::CVCL_1517,Darinaparsin,CVCL_1517,32,239,fit,tahoe-100m
+Demeclocycline::CVCL_0023,Demeclocycline,CVCL_0023,32,240,fit,tahoe-100m
+Demeclocycline::CVCL_0131,Demeclocycline,CVCL_0131,32,241,fit,tahoe-100m
+Demeclocycline::CVCL_0293,Demeclocycline,CVCL_0293,32,242,fit,tahoe-100m
+Demeclocycline::CVCL_0399,Demeclocycline,CVCL_0399,32,243,fit,tahoe-100m
+Demeclocycline::CVCL_0459,Demeclocycline,CVCL_0459,32,244,fit,tahoe-100m
+Demeclocycline::CVCL_0480,Demeclocycline,CVCL_0480,32,245,fit,tahoe-100m
+Demeclocycline::CVCL_0546,Demeclocycline,CVCL_0546,32,246,fit,tahoe-100m
+Demeclocycline::CVCL_1056,Demeclocycline,CVCL_1056,32,247,fit,tahoe-100m
+Demeclocycline::CVCL_1285,Demeclocycline,CVCL_1285,32,248,fit,tahoe-100m
+Demeclocycline::CVCL_1517,Demeclocycline,CVCL_1517,32,249,fit,tahoe-100m
+Diammonium Glycyrrhizinate::CVCL_0023,Diammonium Glycyrrhizinate,CVCL_0023,32,250,fit,tahoe-100m
+Diammonium Glycyrrhizinate::CVCL_0131,Diammonium Glycyrrhizinate,CVCL_0131,32,251,fit,tahoe-100m
+Diammonium Glycyrrhizinate::CVCL_0293,Diammonium Glycyrrhizinate,CVCL_0293,32,252,fit,tahoe-100m
+Diammonium Glycyrrhizinate::CVCL_0399,Diammonium Glycyrrhizinate,CVCL_0399,32,253,fit,tahoe-100m
+Diammonium Glycyrrhizinate::CVCL_0459,Diammonium Glycyrrhizinate,CVCL_0459,32,254,fit,tahoe-100m
+Diammonium Glycyrrhizinate::CVCL_0480,Diammonium Glycyrrhizinate,CVCL_0480,32,255,fit,tahoe-100m
+Diammonium Glycyrrhizinate::CVCL_0546,Diammonium Glycyrrhizinate,CVCL_0546,32,256,fit,tahoe-100m
+Diammonium Glycyrrhizinate::CVCL_1056,Diammonium Glycyrrhizinate,CVCL_1056,32,257,fit,tahoe-100m
+Diammonium Glycyrrhizinate::CVCL_1285,Diammonium Glycyrrhizinate,CVCL_1285,32,258,fit,tahoe-100m
+Diammonium Glycyrrhizinate::CVCL_1517,Diammonium Glycyrrhizinate,CVCL_1517,32,259,fit,tahoe-100m
+Docetaxel::CVCL_0023,Docetaxel,CVCL_0023,18,260,fit,tahoe-100m
+Docetaxel::CVCL_0131,Docetaxel,CVCL_0131,16,261,fit,tahoe-100m
+Docetaxel::CVCL_0399,Docetaxel,CVCL_0399,32,262,fit,tahoe-100m
+Docetaxel::CVCL_0480,Docetaxel,CVCL_0480,29,263,fit,tahoe-100m
+Docetaxel::CVCL_0546,Docetaxel,CVCL_0546,32,264,fit,tahoe-100m
+Docetaxel::CVCL_1056,Docetaxel,CVCL_1056,23,265,fit,tahoe-100m
+Elagolix sodium::CVCL_0023,Elagolix sodium,CVCL_0023,32,266,fit,tahoe-100m
+Elagolix sodium::CVCL_0131,Elagolix sodium,CVCL_0131,32,267,fit,tahoe-100m
+Elagolix sodium::CVCL_0293,Elagolix sodium,CVCL_0293,32,268,fit,tahoe-100m
+Elagolix sodium::CVCL_0399,Elagolix sodium,CVCL_0399,32,269,fit,tahoe-100m
+Elagolix sodium::CVCL_0459,Elagolix sodium,CVCL_0459,32,270,fit,tahoe-100m
+Elagolix sodium::CVCL_0480,Elagolix sodium,CVCL_0480,32,271,fit,tahoe-100m
+Elagolix sodium::CVCL_0546,Elagolix sodium,CVCL_0546,32,272,fit,tahoe-100m
+Elagolix sodium::CVCL_1056,Elagolix sodium,CVCL_1056,32,273,fit,tahoe-100m
+Elagolix sodium::CVCL_1285,Elagolix sodium,CVCL_1285,32,274,fit,tahoe-100m
+Elagolix sodium::CVCL_1517,Elagolix sodium,CVCL_1517,32,275,fit,tahoe-100m
+Fluvoxamine (maleate)::CVCL_0023,Fluvoxamine (maleate),CVCL_0023,32,276,fit,tahoe-100m
+Fluvoxamine (maleate)::CVCL_0131,Fluvoxamine (maleate),CVCL_0131,32,277,fit,tahoe-100m
+Fluvoxamine (maleate)::CVCL_0293,Fluvoxamine (maleate),CVCL_0293,32,278,fit,tahoe-100m
+Fluvoxamine (maleate)::CVCL_0399,Fluvoxamine (maleate),CVCL_0399,32,279,fit,tahoe-100m
+Fluvoxamine (maleate)::CVCL_0459,Fluvoxamine (maleate),CVCL_0459,32,280,fit,tahoe-100m
+Fluvoxamine (maleate)::CVCL_0480,Fluvoxamine (maleate),CVCL_0480,32,281,fit,tahoe-100m
+Fluvoxamine (maleate)::CVCL_0546,Fluvoxamine (maleate),CVCL_0546,32,282,fit,tahoe-100m
+Fluvoxamine (maleate)::CVCL_1056,Fluvoxamine (maleate),CVCL_1056,32,283,fit,tahoe-100m
+Fluvoxamine (maleate)::CVCL_1285,Fluvoxamine (maleate),CVCL_1285,32,284,fit,tahoe-100m
+Fluvoxamine (maleate)::CVCL_1517,Fluvoxamine (maleate),CVCL_1517,32,285,fit,tahoe-100m
+Folic acid::CVCL_0023,Folic acid,CVCL_0023,32,286,fit,tahoe-100m
+Folic acid::CVCL_0131,Folic acid,CVCL_0131,32,287,fit,tahoe-100m
+Folic acid::CVCL_0293,Folic acid,CVCL_0293,32,288,fit,tahoe-100m
+Folic acid::CVCL_0399,Folic acid,CVCL_0399,32,289,fit,tahoe-100m
+Folic acid::CVCL_0459,Folic acid,CVCL_0459,32,290,fit,tahoe-100m
+Folic acid::CVCL_0480,Folic acid,CVCL_0480,32,291,fit,tahoe-100m
+Folic acid::CVCL_0546,Folic acid,CVCL_0546,32,292,fit,tahoe-100m
+Folic acid::CVCL_1056,Folic acid,CVCL_1056,32,293,fit,tahoe-100m
+Folic acid::CVCL_1285,Folic acid,CVCL_1285,32,294,fit,tahoe-100m
+Folic acid::CVCL_1517,Folic acid,CVCL_1517,32,295,fit,tahoe-100m
+Furosemide::CVCL_0023,Furosemide,CVCL_0023,32,296,fit,tahoe-100m
+Furosemide::CVCL_0131,Furosemide,CVCL_0131,32,297,fit,tahoe-100m
+Furosemide::CVCL_0293,Furosemide,CVCL_0293,32,298,fit,tahoe-100m
+Furosemide::CVCL_0399,Furosemide,CVCL_0399,32,299,fit,tahoe-100m
+Furosemide::CVCL_0459,Furosemide,CVCL_0459,32,300,fit,tahoe-100m
+Furosemide::CVCL_0480,Furosemide,CVCL_0480,32,301,fit,tahoe-100m
+Furosemide::CVCL_0546,Furosemide,CVCL_0546,32,302,fit,tahoe-100m
+Furosemide::CVCL_1056,Furosemide,CVCL_1056,32,303,fit,tahoe-100m
+Furosemide::CVCL_1285,Furosemide,CVCL_1285,32,304,fit,tahoe-100m
+Furosemide::CVCL_1517,Furosemide,CVCL_1517,32,305,fit,tahoe-100m
+Gallic acid (hydrate)::CVCL_0023,Gallic acid (hydrate),CVCL_0023,32,306,fit,tahoe-100m
+Gallic acid (hydrate)::CVCL_0131,Gallic acid (hydrate),CVCL_0131,32,307,fit,tahoe-100m
+Gallic acid (hydrate)::CVCL_0293,Gallic acid (hydrate),CVCL_0293,32,308,fit,tahoe-100m
+Gallic acid (hydrate)::CVCL_0399,Gallic acid (hydrate),CVCL_0399,32,309,fit,tahoe-100m
+Gallic acid (hydrate)::CVCL_0459,Gallic acid (hydrate),CVCL_0459,32,310,fit,tahoe-100m
+Gallic acid (hydrate)::CVCL_0480,Gallic acid (hydrate),CVCL_0480,32,311,fit,tahoe-100m
+Gallic acid (hydrate)::CVCL_0546,Gallic acid (hydrate),CVCL_0546,32,312,fit,tahoe-100m
+Gallic acid (hydrate)::CVCL_1056,Gallic acid (hydrate),CVCL_1056,32,313,fit,tahoe-100m
+Gallic acid (hydrate)::CVCL_1285,Gallic acid (hydrate),CVCL_1285,32,314,fit,tahoe-100m
+Gallic acid (hydrate)::CVCL_1517,Gallic acid (hydrate),CVCL_1517,32,315,fit,tahoe-100m
+Gemfibrozil::CVCL_0023,Gemfibrozil,CVCL_0023,32,316,fit,tahoe-100m
+Gemfibrozil::CVCL_0131,Gemfibrozil,CVCL_0131,32,317,fit,tahoe-100m
+Gemfibrozil::CVCL_0293,Gemfibrozil,CVCL_0293,32,318,fit,tahoe-100m
+Gemfibrozil::CVCL_0399,Gemfibrozil,CVCL_0399,32,319,fit,tahoe-100m
+Gemfibrozil::CVCL_0459,Gemfibrozil,CVCL_0459,32,320,fit,tahoe-100m
+Gemfibrozil::CVCL_0480,Gemfibrozil,CVCL_0480,32,321,fit,tahoe-100m
+Gemfibrozil::CVCL_0546,Gemfibrozil,CVCL_0546,32,322,fit,tahoe-100m
+Gemfibrozil::CVCL_1056,Gemfibrozil,CVCL_1056,32,323,fit,tahoe-100m
+Gemfibrozil::CVCL_1285,Gemfibrozil,CVCL_1285,32,324,fit,tahoe-100m
+Gemfibrozil::CVCL_1517,Gemfibrozil,CVCL_1517,32,325,fit,tahoe-100m
+Goserelin (acetate)::CVCL_0023,Goserelin (acetate),CVCL_0023,32,326,fit,tahoe-100m
+Goserelin (acetate)::CVCL_0131,Goserelin (acetate),CVCL_0131,32,327,fit,tahoe-100m
+Goserelin (acetate)::CVCL_0293,Goserelin (acetate),CVCL_0293,32,328,fit,tahoe-100m
+Goserelin (acetate)::CVCL_0399,Goserelin (acetate),CVCL_0399,32,329,fit,tahoe-100m
+Goserelin (acetate)::CVCL_0459,Goserelin (acetate),CVCL_0459,32,330,fit,tahoe-100m
+Goserelin (acetate)::CVCL_0480,Goserelin (acetate),CVCL_0480,32,331,fit,tahoe-100m
+Goserelin (acetate)::CVCL_0546,Goserelin (acetate),CVCL_0546,32,332,fit,tahoe-100m
+Goserelin (acetate)::CVCL_1056,Goserelin (acetate),CVCL_1056,32,333,fit,tahoe-100m
+Goserelin (acetate)::CVCL_1285,Goserelin (acetate),CVCL_1285,32,334,fit,tahoe-100m
+Goserelin (acetate)::CVCL_1517,Goserelin (acetate),CVCL_1517,32,335,fit,tahoe-100m
+Hexylresorcinol::CVCL_0023,Hexylresorcinol,CVCL_0023,32,336,fit,tahoe-100m
+Hexylresorcinol::CVCL_0131,Hexylresorcinol,CVCL_0131,32,337,fit,tahoe-100m
+Hexylresorcinol::CVCL_0293,Hexylresorcinol,CVCL_0293,32,338,fit,tahoe-100m
+Hexylresorcinol::CVCL_0399,Hexylresorcinol,CVCL_0399,32,339,fit,tahoe-100m
+Hexylresorcinol::CVCL_0459,Hexylresorcinol,CVCL_0459,32,340,fit,tahoe-100m
+Hexylresorcinol::CVCL_0480,Hexylresorcinol,CVCL_0480,32,341,fit,tahoe-100m
+Hexylresorcinol::CVCL_0546,Hexylresorcinol,CVCL_0546,32,342,fit,tahoe-100m
+Hexylresorcinol::CVCL_1056,Hexylresorcinol,CVCL_1056,32,343,fit,tahoe-100m
+Hexylresorcinol::CVCL_1285,Hexylresorcinol,CVCL_1285,32,344,fit,tahoe-100m
+Hexylresorcinol::CVCL_1517,Hexylresorcinol,CVCL_1517,32,345,fit,tahoe-100m
+Homoharringtonine::CVCL_0023,Homoharringtonine,CVCL_0023,32,346,fit,tahoe-100m
+Homoharringtonine::CVCL_0131,Homoharringtonine,CVCL_0131,32,347,fit,tahoe-100m
+Homoharringtonine::CVCL_0293,Homoharringtonine,CVCL_0293,32,348,fit,tahoe-100m
+Homoharringtonine::CVCL_0399,Homoharringtonine,CVCL_0399,32,349,fit,tahoe-100m
+Homoharringtonine::CVCL_0459,Homoharringtonine,CVCL_0459,32,350,fit,tahoe-100m
+Homoharringtonine::CVCL_0480,Homoharringtonine,CVCL_0480,32,351,fit,tahoe-100m
+Homoharringtonine::CVCL_0546,Homoharringtonine,CVCL_0546,32,352,fit,tahoe-100m
+Homoharringtonine::CVCL_1056,Homoharringtonine,CVCL_1056,32,353,fit,tahoe-100m
+Homoharringtonine::CVCL_1285,Homoharringtonine,CVCL_1285,32,354,fit,tahoe-100m
+Homoharringtonine::CVCL_1517,Homoharringtonine,CVCL_1517,32,355,fit,tahoe-100m
+Isocorydine::CVCL_0023,Isocorydine,CVCL_0023,32,356,fit,tahoe-100m
+Isocorydine::CVCL_0131,Isocorydine,CVCL_0131,32,357,fit,tahoe-100m
+Isocorydine::CVCL_0293,Isocorydine,CVCL_0293,32,358,fit,tahoe-100m
+Isocorydine::CVCL_0399,Isocorydine,CVCL_0399,32,359,fit,tahoe-100m
+Isocorydine::CVCL_0459,Isocorydine,CVCL_0459,32,360,fit,tahoe-100m
+Isocorydine::CVCL_0480,Isocorydine,CVCL_0480,32,361,fit,tahoe-100m
+Isocorydine::CVCL_0546,Isocorydine,CVCL_0546,32,362,fit,tahoe-100m
+Isocorydine::CVCL_1056,Isocorydine,CVCL_1056,32,363,fit,tahoe-100m
+Isocorydine::CVCL_1285,Isocorydine,CVCL_1285,32,364,fit,tahoe-100m
+Isocorydine::CVCL_1517,Isocorydine,CVCL_1517,32,365,fit,tahoe-100m
+L-Thyroxine (sodium salt pentahydrate)::CVCL_0023,L-Thyroxine (sodium salt pentahydrate),CVCL_0023,32,366,fit,tahoe-100m
+L-Thyroxine (sodium salt pentahydrate)::CVCL_0131,L-Thyroxine (sodium salt pentahydrate),CVCL_0131,32,367,fit,tahoe-100m
+L-Thyroxine (sodium salt pentahydrate)::CVCL_0293,L-Thyroxine (sodium salt pentahydrate),CVCL_0293,32,368,fit,tahoe-100m
+L-Thyroxine (sodium salt pentahydrate)::CVCL_0399,L-Thyroxine (sodium salt pentahydrate),CVCL_0399,32,369,fit,tahoe-100m
+L-Thyroxine (sodium salt pentahydrate)::CVCL_0459,L-Thyroxine (sodium salt pentahydrate),CVCL_0459,32,370,fit,tahoe-100m
+L-Thyroxine (sodium salt pentahydrate)::CVCL_0480,L-Thyroxine (sodium salt pentahydrate),CVCL_0480,32,371,fit,tahoe-100m
+L-Thyroxine (sodium salt pentahydrate)::CVCL_0546,L-Thyroxine (sodium salt pentahydrate),CVCL_0546,32,372,fit,tahoe-100m
+L-Thyroxine (sodium salt pentahydrate)::CVCL_1056,L-Thyroxine (sodium salt pentahydrate),CVCL_1056,32,373,fit,tahoe-100m
+L-Thyroxine (sodium salt pentahydrate)::CVCL_1285,L-Thyroxine (sodium salt pentahydrate),CVCL_1285,32,374,fit,tahoe-100m
+L-Thyroxine (sodium salt pentahydrate)::CVCL_1517,L-Thyroxine (sodium salt pentahydrate),CVCL_1517,32,375,fit,tahoe-100m
+Lidocaine (hydrochloride)::CVCL_0023,Lidocaine (hydrochloride),CVCL_0023,27,376,fit,tahoe-100m
+Lidocaine (hydrochloride)::CVCL_0131,Lidocaine (hydrochloride),CVCL_0131,19,377,fit,tahoe-100m
+Lidocaine (hydrochloride)::CVCL_0293,Lidocaine (hydrochloride),CVCL_0293,32,378,fit,tahoe-100m
+Lidocaine (hydrochloride)::CVCL_0399,Lidocaine (hydrochloride),CVCL_0399,19,379,fit,tahoe-100m
+Lidocaine (hydrochloride)::CVCL_0459,Lidocaine (hydrochloride),CVCL_0459,32,380,fit,tahoe-100m
+Lidocaine (hydrochloride)::CVCL_0480,Lidocaine (hydrochloride),CVCL_0480,25,381,fit,tahoe-100m
+Lidocaine (hydrochloride)::CVCL_0546,Lidocaine (hydrochloride),CVCL_0546,32,382,fit,tahoe-100m
+Lidocaine (hydrochloride)::CVCL_1056,Lidocaine (hydrochloride),CVCL_1056,20,383,fit,tahoe-100m
+Lidocaine (hydrochloride)::CVCL_1285,Lidocaine (hydrochloride),CVCL_1285,19,384,fit,tahoe-100m
+Lidocaine (hydrochloride)::CVCL_1517,Lidocaine (hydrochloride),CVCL_1517,16,385,fit,tahoe-100m
+Lipoic acid::CVCL_0023,Lipoic acid,CVCL_0023,32,386,fit,tahoe-100m
+Lipoic acid::CVCL_0131,Lipoic acid,CVCL_0131,32,387,fit,tahoe-100m
+Lipoic acid::CVCL_0293,Lipoic acid,CVCL_0293,32,388,fit,tahoe-100m
+Lipoic acid::CVCL_0399,Lipoic acid,CVCL_0399,32,389,fit,tahoe-100m
+Lipoic acid::CVCL_0459,Lipoic acid,CVCL_0459,32,390,fit,tahoe-100m
+Lipoic acid::CVCL_0480,Lipoic acid,CVCL_0480,32,391,fit,tahoe-100m
+Lipoic acid::CVCL_0546,Lipoic acid,CVCL_0546,32,392,fit,tahoe-100m
+Lipoic acid::CVCL_1056,Lipoic acid,CVCL_1056,32,393,fit,tahoe-100m
+Lipoic acid::CVCL_1285,Lipoic acid,CVCL_1285,32,394,fit,tahoe-100m
+Lipoic acid::CVCL_1517,Lipoic acid,CVCL_1517,32,395,fit,tahoe-100m
+Lumateperone (tosylate)::CVCL_0023,Lumateperone (tosylate),CVCL_0023,32,396,fit,tahoe-100m
+Lumateperone (tosylate)::CVCL_0131,Lumateperone (tosylate),CVCL_0131,32,397,fit,tahoe-100m
+Lumateperone (tosylate)::CVCL_0293,Lumateperone (tosylate),CVCL_0293,32,398,fit,tahoe-100m
+Lumateperone (tosylate)::CVCL_0399,Lumateperone (tosylate),CVCL_0399,32,399,fit,tahoe-100m
+Lumateperone (tosylate)::CVCL_0459,Lumateperone (tosylate),CVCL_0459,32,400,fit,tahoe-100m
+Lumateperone (tosylate)::CVCL_0480,Lumateperone (tosylate),CVCL_0480,32,401,fit,tahoe-100m
+Lumateperone (tosylate)::CVCL_0546,Lumateperone (tosylate),CVCL_0546,32,402,fit,tahoe-100m
+Lumateperone (tosylate)::CVCL_1056,Lumateperone (tosylate),CVCL_1056,32,403,fit,tahoe-100m
+Lumateperone (tosylate)::CVCL_1285,Lumateperone (tosylate),CVCL_1285,32,404,fit,tahoe-100m
+Lumateperone (tosylate)::CVCL_1517,Lumateperone (tosylate),CVCL_1517,32,405,fit,tahoe-100m
+Medroxyprogesterone acetate::CVCL_0023,Medroxyprogesterone acetate,CVCL_0023,32,406,fit,tahoe-100m
+Medroxyprogesterone acetate::CVCL_0131,Medroxyprogesterone acetate,CVCL_0131,32,407,fit,tahoe-100m
+Medroxyprogesterone acetate::CVCL_0293,Medroxyprogesterone acetate,CVCL_0293,32,408,fit,tahoe-100m
+Medroxyprogesterone acetate::CVCL_0399,Medroxyprogesterone acetate,CVCL_0399,32,409,fit,tahoe-100m
+Medroxyprogesterone acetate::CVCL_0459,Medroxyprogesterone acetate,CVCL_0459,32,410,fit,tahoe-100m
+Medroxyprogesterone acetate::CVCL_0480,Medroxyprogesterone acetate,CVCL_0480,32,411,fit,tahoe-100m
+Medroxyprogesterone acetate::CVCL_0546,Medroxyprogesterone acetate,CVCL_0546,32,412,fit,tahoe-100m
+Medroxyprogesterone acetate::CVCL_1056,Medroxyprogesterone acetate,CVCL_1056,32,413,fit,tahoe-100m
+Medroxyprogesterone acetate::CVCL_1285,Medroxyprogesterone acetate,CVCL_1285,32,414,fit,tahoe-100m
+Medroxyprogesterone acetate::CVCL_1517,Medroxyprogesterone acetate,CVCL_1517,32,415,fit,tahoe-100m
+Megestrol::CVCL_0023,Megestrol,CVCL_0023,32,416,fit,tahoe-100m
+Megestrol::CVCL_0131,Megestrol,CVCL_0131,32,417,fit,tahoe-100m
+Megestrol::CVCL_0293,Megestrol,CVCL_0293,32,418,fit,tahoe-100m
+Megestrol::CVCL_0399,Megestrol,CVCL_0399,32,419,fit,tahoe-100m
+Megestrol::CVCL_0459,Megestrol,CVCL_0459,32,420,fit,tahoe-100m
+Megestrol::CVCL_0480,Megestrol,CVCL_0480,32,421,fit,tahoe-100m
+Megestrol::CVCL_0546,Megestrol,CVCL_0546,32,422,fit,tahoe-100m
+Megestrol::CVCL_1056,Megestrol,CVCL_1056,32,423,fit,tahoe-100m
+Megestrol::CVCL_1285,Megestrol,CVCL_1285,32,424,fit,tahoe-100m
+Megestrol::CVCL_1517,Megestrol,CVCL_1517,32,425,fit,tahoe-100m
+Mitoxantrone (dihydrochloride)::CVCL_0023,Mitoxantrone (dihydrochloride),CVCL_0023,32,426,fit,tahoe-100m
+Mitoxantrone (dihydrochloride)::CVCL_0131,Mitoxantrone (dihydrochloride),CVCL_0131,32,427,fit,tahoe-100m
+Mitoxantrone (dihydrochloride)::CVCL_0293,Mitoxantrone (dihydrochloride),CVCL_0293,32,428,fit,tahoe-100m
+Mitoxantrone (dihydrochloride)::CVCL_0399,Mitoxantrone (dihydrochloride),CVCL_0399,32,429,fit,tahoe-100m
+Mitoxantrone (dihydrochloride)::CVCL_0459,Mitoxantrone (dihydrochloride),CVCL_0459,32,430,fit,tahoe-100m
+Mitoxantrone (dihydrochloride)::CVCL_0480,Mitoxantrone (dihydrochloride),CVCL_0480,32,431,fit,tahoe-100m
+Mitoxantrone (dihydrochloride)::CVCL_0546,Mitoxantrone (dihydrochloride),CVCL_0546,32,432,fit,tahoe-100m
+Mitoxantrone (dihydrochloride)::CVCL_1056,Mitoxantrone (dihydrochloride),CVCL_1056,32,433,fit,tahoe-100m
+Mitoxantrone (dihydrochloride)::CVCL_1285,Mitoxantrone (dihydrochloride),CVCL_1285,32,434,fit,tahoe-100m
+Mitoxantrone (dihydrochloride)::CVCL_1517,Mitoxantrone (dihydrochloride),CVCL_1517,32,435,fit,tahoe-100m
+Neratinib (maleate)::CVCL_0023,Neratinib (maleate),CVCL_0023,32,436,fit,tahoe-100m
+Neratinib (maleate)::CVCL_0131,Neratinib (maleate),CVCL_0131,32,437,fit,tahoe-100m
+Neratinib (maleate)::CVCL_0293,Neratinib (maleate),CVCL_0293,32,438,fit,tahoe-100m
+Neratinib (maleate)::CVCL_0399,Neratinib (maleate),CVCL_0399,32,439,fit,tahoe-100m
+Neratinib (maleate)::CVCL_0459,Neratinib (maleate),CVCL_0459,32,440,fit,tahoe-100m
+Neratinib (maleate)::CVCL_0480,Neratinib (maleate),CVCL_0480,32,441,fit,tahoe-100m
+Neratinib (maleate)::CVCL_0546,Neratinib (maleate),CVCL_0546,32,442,fit,tahoe-100m
+Neratinib (maleate)::CVCL_1056,Neratinib (maleate),CVCL_1056,32,443,fit,tahoe-100m
+Neratinib (maleate)::CVCL_1285,Neratinib (maleate),CVCL_1285,32,444,fit,tahoe-100m
+Neratinib (maleate)::CVCL_1517,Neratinib (maleate),CVCL_1517,32,445,fit,tahoe-100m
+Norepinephrine (hydrochloride)::CVCL_0023,Norepinephrine (hydrochloride),CVCL_0023,32,446,fit,tahoe-100m
+Norepinephrine (hydrochloride)::CVCL_0131,Norepinephrine (hydrochloride),CVCL_0131,32,447,fit,tahoe-100m
+Norepinephrine (hydrochloride)::CVCL_0293,Norepinephrine (hydrochloride),CVCL_0293,32,448,fit,tahoe-100m
+Norepinephrine (hydrochloride)::CVCL_0399,Norepinephrine (hydrochloride),CVCL_0399,32,449,fit,tahoe-100m
+Norepinephrine (hydrochloride)::CVCL_0459,Norepinephrine (hydrochloride),CVCL_0459,32,450,fit,tahoe-100m
+Norepinephrine (hydrochloride)::CVCL_0480,Norepinephrine (hydrochloride),CVCL_0480,32,451,fit,tahoe-100m
+Norepinephrine (hydrochloride)::CVCL_0546,Norepinephrine (hydrochloride),CVCL_0546,32,452,fit,tahoe-100m
+Norepinephrine (hydrochloride)::CVCL_1056,Norepinephrine (hydrochloride),CVCL_1056,32,453,fit,tahoe-100m
+Norepinephrine (hydrochloride)::CVCL_1285,Norepinephrine (hydrochloride),CVCL_1285,32,454,fit,tahoe-100m
+Norepinephrine (hydrochloride)::CVCL_1517,Norepinephrine (hydrochloride),CVCL_1517,32,455,fit,tahoe-100m
+Olanzapine::CVCL_0023,Olanzapine,CVCL_0023,32,456,fit,tahoe-100m
+Olanzapine::CVCL_0131,Olanzapine,CVCL_0131,32,457,fit,tahoe-100m
+Olanzapine::CVCL_0293,Olanzapine,CVCL_0293,32,458,fit,tahoe-100m
+Olanzapine::CVCL_0399,Olanzapine,CVCL_0399,32,459,fit,tahoe-100m
+Olanzapine::CVCL_0459,Olanzapine,CVCL_0459,32,460,fit,tahoe-100m
+Olanzapine::CVCL_0480,Olanzapine,CVCL_0480,32,461,fit,tahoe-100m
+Olanzapine::CVCL_0546,Olanzapine,CVCL_0546,32,462,fit,tahoe-100m
+Olanzapine::CVCL_1056,Olanzapine,CVCL_1056,32,463,fit,tahoe-100m
+Olanzapine::CVCL_1285,Olanzapine,CVCL_1285,32,464,fit,tahoe-100m
+Olanzapine::CVCL_1517,Olanzapine,CVCL_1517,32,465,fit,tahoe-100m
+Palmatine (chloride)::CVCL_0023,Palmatine (chloride),CVCL_0023,32,466,fit,tahoe-100m
+Palmatine (chloride)::CVCL_0131,Palmatine (chloride),CVCL_0131,32,467,fit,tahoe-100m
+Palmatine (chloride)::CVCL_0293,Palmatine (chloride),CVCL_0293,32,468,fit,tahoe-100m
+Palmatine (chloride)::CVCL_0399,Palmatine (chloride),CVCL_0399,32,469,fit,tahoe-100m
+Palmatine (chloride)::CVCL_0459,Palmatine (chloride),CVCL_0459,32,470,fit,tahoe-100m
+Palmatine (chloride)::CVCL_0480,Palmatine (chloride),CVCL_0480,32,471,fit,tahoe-100m
+Palmatine (chloride)::CVCL_0546,Palmatine (chloride),CVCL_0546,32,472,fit,tahoe-100m
+Palmatine (chloride)::CVCL_1056,Palmatine (chloride),CVCL_1056,32,473,fit,tahoe-100m
+Palmatine (chloride)::CVCL_1285,Palmatine (chloride),CVCL_1285,32,474,fit,tahoe-100m
+Palmatine (chloride)::CVCL_1517,Palmatine (chloride),CVCL_1517,32,475,fit,tahoe-100m
+Pasireotide (acetate)::CVCL_0023,Pasireotide (acetate),CVCL_0023,32,476,fit,tahoe-100m
+Pasireotide (acetate)::CVCL_0131,Pasireotide (acetate),CVCL_0131,32,477,fit,tahoe-100m
+Pasireotide (acetate)::CVCL_0293,Pasireotide (acetate),CVCL_0293,32,478,fit,tahoe-100m
+Pasireotide (acetate)::CVCL_0399,Pasireotide (acetate),CVCL_0399,32,479,fit,tahoe-100m
+Pasireotide (acetate)::CVCL_0459,Pasireotide (acetate),CVCL_0459,32,480,fit,tahoe-100m
+Pasireotide (acetate)::CVCL_0480,Pasireotide (acetate),CVCL_0480,32,481,fit,tahoe-100m
+Pasireotide (acetate)::CVCL_0546,Pasireotide (acetate),CVCL_0546,32,482,fit,tahoe-100m
+Pasireotide (acetate)::CVCL_1056,Pasireotide (acetate),CVCL_1056,32,483,fit,tahoe-100m
+Pasireotide (acetate)::CVCL_1285,Pasireotide (acetate),CVCL_1285,32,484,fit,tahoe-100m
+Pasireotide (acetate)::CVCL_1517,Pasireotide (acetate),CVCL_1517,32,485,fit,tahoe-100m
+Pentagastrin::CVCL_0023,Pentagastrin,CVCL_0023,32,486,fit,tahoe-100m
+Pentagastrin::CVCL_0131,Pentagastrin,CVCL_0131,32,487,fit,tahoe-100m
+Pentagastrin::CVCL_0293,Pentagastrin,CVCL_0293,32,488,fit,tahoe-100m
+Pentagastrin::CVCL_0399,Pentagastrin,CVCL_0399,32,489,fit,tahoe-100m
+Pentagastrin::CVCL_0459,Pentagastrin,CVCL_0459,32,490,fit,tahoe-100m
+Pentagastrin::CVCL_0480,Pentagastrin,CVCL_0480,32,491,fit,tahoe-100m
+Pentagastrin::CVCL_0546,Pentagastrin,CVCL_0546,32,492,fit,tahoe-100m
+Pentagastrin::CVCL_1056,Pentagastrin,CVCL_1056,32,493,fit,tahoe-100m
+Pentagastrin::CVCL_1285,Pentagastrin,CVCL_1285,32,494,fit,tahoe-100m
+Pentagastrin::CVCL_1517,Pentagastrin,CVCL_1517,32,495,fit,tahoe-100m
+Pentamidine (isethionate)::CVCL_0023,Pentamidine (isethionate),CVCL_0023,32,496,fit,tahoe-100m
+Pentamidine (isethionate)::CVCL_0131,Pentamidine (isethionate),CVCL_0131,32,497,fit,tahoe-100m
+Pentamidine (isethionate)::CVCL_0293,Pentamidine (isethionate),CVCL_0293,32,498,fit,tahoe-100m
+Pentamidine (isethionate)::CVCL_0399,Pentamidine (isethionate),CVCL_0399,32,499,fit,tahoe-100m
+Pentamidine (isethionate)::CVCL_0459,Pentamidine (isethionate),CVCL_0459,32,500,fit,tahoe-100m
+Pentamidine (isethionate)::CVCL_0480,Pentamidine (isethionate),CVCL_0480,32,501,fit,tahoe-100m
+Pentamidine (isethionate)::CVCL_0546,Pentamidine (isethionate),CVCL_0546,32,502,fit,tahoe-100m
+Pentamidine (isethionate)::CVCL_1056,Pentamidine (isethionate),CVCL_1056,32,503,fit,tahoe-100m
+Pentamidine (isethionate)::CVCL_1285,Pentamidine (isethionate),CVCL_1285,32,504,fit,tahoe-100m
+Pentamidine (isethionate)::CVCL_1517,Pentamidine (isethionate),CVCL_1517,32,505,fit,tahoe-100m
+Pyridoxine::CVCL_0023,Pyridoxine,CVCL_0023,32,506,fit,tahoe-100m
+Pyridoxine::CVCL_0131,Pyridoxine,CVCL_0131,32,507,fit,tahoe-100m
+Pyridoxine::CVCL_0293,Pyridoxine,CVCL_0293,32,508,fit,tahoe-100m
+Pyridoxine::CVCL_0399,Pyridoxine,CVCL_0399,32,509,fit,tahoe-100m
+Pyridoxine::CVCL_0459,Pyridoxine,CVCL_0459,32,510,fit,tahoe-100m
+Pyridoxine::CVCL_0480,Pyridoxine,CVCL_0480,32,511,fit,tahoe-100m
+Pyridoxine::CVCL_0546,Pyridoxine,CVCL_0546,32,512,fit,tahoe-100m
+Pyridoxine::CVCL_1056,Pyridoxine,CVCL_1056,32,513,fit,tahoe-100m
+Pyridoxine::CVCL_1285,Pyridoxine,CVCL_1285,32,514,fit,tahoe-100m
+Pyridoxine::CVCL_1517,Pyridoxine,CVCL_1517,32,515,fit,tahoe-100m
+Pyridoxine (hydrochloride)::CVCL_0023,Pyridoxine (hydrochloride),CVCL_0023,32,516,fit,tahoe-100m
+Pyridoxine (hydrochloride)::CVCL_0131,Pyridoxine (hydrochloride),CVCL_0131,32,517,fit,tahoe-100m
+Pyridoxine (hydrochloride)::CVCL_0293,Pyridoxine (hydrochloride),CVCL_0293,32,518,fit,tahoe-100m
+Pyridoxine (hydrochloride)::CVCL_0399,Pyridoxine (hydrochloride),CVCL_0399,32,519,fit,tahoe-100m
+Pyridoxine (hydrochloride)::CVCL_0459,Pyridoxine (hydrochloride),CVCL_0459,32,520,fit,tahoe-100m
+Pyridoxine (hydrochloride)::CVCL_0480,Pyridoxine (hydrochloride),CVCL_0480,32,521,fit,tahoe-100m
+Pyridoxine (hydrochloride)::CVCL_0546,Pyridoxine (hydrochloride),CVCL_0546,32,522,fit,tahoe-100m
+Pyridoxine (hydrochloride)::CVCL_1056,Pyridoxine (hydrochloride),CVCL_1056,32,523,fit,tahoe-100m
+Pyridoxine (hydrochloride)::CVCL_1285,Pyridoxine (hydrochloride),CVCL_1285,32,524,fit,tahoe-100m
+Pyridoxine (hydrochloride)::CVCL_1517,Pyridoxine (hydrochloride),CVCL_1517,32,525,fit,tahoe-100m
+Radotinib::CVCL_0023,Radotinib,CVCL_0023,32,526,fit,tahoe-100m
+Radotinib::CVCL_0131,Radotinib,CVCL_0131,32,527,fit,tahoe-100m
+Radotinib::CVCL_0293,Radotinib,CVCL_0293,32,528,fit,tahoe-100m
+Radotinib::CVCL_0399,Radotinib,CVCL_0399,32,529,fit,tahoe-100m
+Radotinib::CVCL_0459,Radotinib,CVCL_0459,32,530,fit,tahoe-100m
+Radotinib::CVCL_0480,Radotinib,CVCL_0480,32,531,fit,tahoe-100m
+Radotinib::CVCL_0546,Radotinib,CVCL_0546,32,532,fit,tahoe-100m
+Radotinib::CVCL_1056,Radotinib,CVCL_1056,32,533,fit,tahoe-100m
+Radotinib::CVCL_1285,Radotinib,CVCL_1285,32,534,fit,tahoe-100m
+Radotinib::CVCL_1517,Radotinib,CVCL_1517,32,535,fit,tahoe-100m
+Raltitrexed::CVCL_0023,Raltitrexed,CVCL_0023,32,536,fit,tahoe-100m
+Raltitrexed::CVCL_0131,Raltitrexed,CVCL_0131,32,537,fit,tahoe-100m
+Raltitrexed::CVCL_0293,Raltitrexed,CVCL_0293,32,538,fit,tahoe-100m
+Raltitrexed::CVCL_0399,Raltitrexed,CVCL_0399,32,539,fit,tahoe-100m
+Raltitrexed::CVCL_0459,Raltitrexed,CVCL_0459,32,540,fit,tahoe-100m
+Raltitrexed::CVCL_0480,Raltitrexed,CVCL_0480,32,541,fit,tahoe-100m
+Raltitrexed::CVCL_0546,Raltitrexed,CVCL_0546,32,542,fit,tahoe-100m
+Raltitrexed::CVCL_1056,Raltitrexed,CVCL_1056,32,543,fit,tahoe-100m
+Raltitrexed::CVCL_1285,Raltitrexed,CVCL_1285,32,544,fit,tahoe-100m
+Raltitrexed::CVCL_1517,Raltitrexed,CVCL_1517,32,545,fit,tahoe-100m
+Rapamycin::CVCL_0023,Rapamycin,CVCL_0023,32,546,fit,tahoe-100m
+Rapamycin::CVCL_0131,Rapamycin,CVCL_0131,32,547,fit,tahoe-100m
+Rapamycin::CVCL_0293,Rapamycin,CVCL_0293,32,548,fit,tahoe-100m
+Rapamycin::CVCL_0399,Rapamycin,CVCL_0399,32,549,fit,tahoe-100m
+Rapamycin::CVCL_0459,Rapamycin,CVCL_0459,32,550,fit,tahoe-100m
+Rapamycin::CVCL_0480,Rapamycin,CVCL_0480,32,551,fit,tahoe-100m
+Rapamycin::CVCL_0546,Rapamycin,CVCL_0546,32,552,fit,tahoe-100m
+Rapamycin::CVCL_1056,Rapamycin,CVCL_1056,32,553,fit,tahoe-100m
+Rapamycin::CVCL_1285,Rapamycin,CVCL_1285,32,554,fit,tahoe-100m
+Rapamycin::CVCL_1517,Rapamycin,CVCL_1517,32,555,fit,tahoe-100m
+Relugolix::CVCL_0023,Relugolix,CVCL_0023,32,556,fit,tahoe-100m
+Relugolix::CVCL_0131,Relugolix,CVCL_0131,32,557,fit,tahoe-100m
+Relugolix::CVCL_0293,Relugolix,CVCL_0293,32,558,fit,tahoe-100m
+Relugolix::CVCL_0399,Relugolix,CVCL_0399,32,559,fit,tahoe-100m
+Relugolix::CVCL_0459,Relugolix,CVCL_0459,32,560,fit,tahoe-100m
+Relugolix::CVCL_0480,Relugolix,CVCL_0480,32,561,fit,tahoe-100m
+Relugolix::CVCL_0546,Relugolix,CVCL_0546,32,562,fit,tahoe-100m
+Relugolix::CVCL_1056,Relugolix,CVCL_1056,32,563,fit,tahoe-100m
+Relugolix::CVCL_1285,Relugolix,CVCL_1285,32,564,fit,tahoe-100m
+Relugolix::CVCL_1517,Relugolix,CVCL_1517,32,565,fit,tahoe-100m
+Resveratrol::CVCL_0023,Resveratrol,CVCL_0023,32,566,fit,tahoe-100m
+Resveratrol::CVCL_0131,Resveratrol,CVCL_0131,32,567,fit,tahoe-100m
+Resveratrol::CVCL_0293,Resveratrol,CVCL_0293,32,568,fit,tahoe-100m
+Resveratrol::CVCL_0399,Resveratrol,CVCL_0399,32,569,fit,tahoe-100m
+Resveratrol::CVCL_0459,Resveratrol,CVCL_0459,32,570,fit,tahoe-100m
+Resveratrol::CVCL_0480,Resveratrol,CVCL_0480,32,571,fit,tahoe-100m
+Resveratrol::CVCL_0546,Resveratrol,CVCL_0546,32,572,fit,tahoe-100m
+Resveratrol::CVCL_1056,Resveratrol,CVCL_1056,32,573,fit,tahoe-100m
+Resveratrol::CVCL_1285,Resveratrol,CVCL_1285,32,574,fit,tahoe-100m
+Resveratrol::CVCL_1517,Resveratrol,CVCL_1517,32,575,fit,tahoe-100m
+Retinoic acid::CVCL_0023,Retinoic acid,CVCL_0023,32,576,fit,tahoe-100m
+Retinoic acid::CVCL_0131,Retinoic acid,CVCL_0131,32,577,fit,tahoe-100m
+Retinoic acid::CVCL_0293,Retinoic acid,CVCL_0293,32,578,fit,tahoe-100m
+Retinoic acid::CVCL_0399,Retinoic acid,CVCL_0399,32,579,fit,tahoe-100m
+Retinoic acid::CVCL_0459,Retinoic acid,CVCL_0459,32,580,fit,tahoe-100m
+Retinoic acid::CVCL_0480,Retinoic acid,CVCL_0480,32,581,fit,tahoe-100m
+Retinoic acid::CVCL_0546,Retinoic acid,CVCL_0546,32,582,fit,tahoe-100m
+Retinoic acid::CVCL_1056,Retinoic acid,CVCL_1056,32,583,fit,tahoe-100m
+Retinoic acid::CVCL_1285,Retinoic acid,CVCL_1285,32,584,fit,tahoe-100m
+Retinoic acid::CVCL_1517,Retinoic acid,CVCL_1517,32,585,fit,tahoe-100m
+Riluzole hydrochloride::CVCL_0023,Riluzole hydrochloride,CVCL_0023,32,586,fit,tahoe-100m
+Riluzole hydrochloride::CVCL_0131,Riluzole hydrochloride,CVCL_0131,32,587,fit,tahoe-100m
+Riluzole hydrochloride::CVCL_0293,Riluzole hydrochloride,CVCL_0293,32,588,fit,tahoe-100m
+Riluzole hydrochloride::CVCL_0399,Riluzole hydrochloride,CVCL_0399,32,589,fit,tahoe-100m
+Riluzole hydrochloride::CVCL_0459,Riluzole hydrochloride,CVCL_0459,32,590,fit,tahoe-100m
+Riluzole hydrochloride::CVCL_0480,Riluzole hydrochloride,CVCL_0480,32,591,fit,tahoe-100m
+Riluzole hydrochloride::CVCL_0546,Riluzole hydrochloride,CVCL_0546,32,592,fit,tahoe-100m
+Riluzole hydrochloride::CVCL_1056,Riluzole hydrochloride,CVCL_1056,32,593,fit,tahoe-100m
+Riluzole hydrochloride::CVCL_1285,Riluzole hydrochloride,CVCL_1285,32,594,fit,tahoe-100m
+Riluzole hydrochloride::CVCL_1517,Riluzole hydrochloride,CVCL_1517,32,595,fit,tahoe-100m
+Rimonabant::CVCL_0023,Rimonabant,CVCL_0023,32,596,fit,tahoe-100m
+Rimonabant::CVCL_0131,Rimonabant,CVCL_0131,32,597,fit,tahoe-100m
+Rimonabant::CVCL_0293,Rimonabant,CVCL_0293,32,598,fit,tahoe-100m
+Rimonabant::CVCL_0399,Rimonabant,CVCL_0399,32,599,fit,tahoe-100m
+Rimonabant::CVCL_0459,Rimonabant,CVCL_0459,32,600,fit,tahoe-100m
+Rimonabant::CVCL_0480,Rimonabant,CVCL_0480,32,601,fit,tahoe-100m
+Rimonabant::CVCL_0546,Rimonabant,CVCL_0546,32,602,fit,tahoe-100m
+Rimonabant::CVCL_1056,Rimonabant,CVCL_1056,32,603,fit,tahoe-100m
+Rimonabant::CVCL_1285,Rimonabant,CVCL_1285,32,604,fit,tahoe-100m
+Rimonabant::CVCL_1517,Rimonabant,CVCL_1517,32,605,fit,tahoe-100m
+Ritonavir::CVCL_0023,Ritonavir,CVCL_0023,32,606,fit,tahoe-100m
+Ritonavir::CVCL_0131,Ritonavir,CVCL_0131,32,607,fit,tahoe-100m
+Ritonavir::CVCL_0293,Ritonavir,CVCL_0293,32,608,fit,tahoe-100m
+Ritonavir::CVCL_0399,Ritonavir,CVCL_0399,32,609,fit,tahoe-100m
+Ritonavir::CVCL_0459,Ritonavir,CVCL_0459,32,610,fit,tahoe-100m
+Ritonavir::CVCL_0480,Ritonavir,CVCL_0480,32,611,fit,tahoe-100m
+Ritonavir::CVCL_0546,Ritonavir,CVCL_0546,32,612,fit,tahoe-100m
+Ritonavir::CVCL_1056,Ritonavir,CVCL_1056,32,613,fit,tahoe-100m
+Ritonavir::CVCL_1285,Ritonavir,CVCL_1285,32,614,fit,tahoe-100m
+Ritonavir::CVCL_1517,Ritonavir,CVCL_1517,32,615,fit,tahoe-100m
+Ropivacaine (hydrochloride monohydrate)::CVCL_0023,Ropivacaine (hydrochloride monohydrate),CVCL_0023,32,616,fit,tahoe-100m
+Ropivacaine (hydrochloride monohydrate)::CVCL_0131,Ropivacaine (hydrochloride monohydrate),CVCL_0131,32,617,fit,tahoe-100m
+Ropivacaine (hydrochloride monohydrate)::CVCL_0293,Ropivacaine (hydrochloride monohydrate),CVCL_0293,32,618,fit,tahoe-100m
+Ropivacaine (hydrochloride monohydrate)::CVCL_0399,Ropivacaine (hydrochloride monohydrate),CVCL_0399,32,619,fit,tahoe-100m
+Ropivacaine (hydrochloride monohydrate)::CVCL_0459,Ropivacaine (hydrochloride monohydrate),CVCL_0459,32,620,fit,tahoe-100m
+Ropivacaine (hydrochloride monohydrate)::CVCL_0480,Ropivacaine (hydrochloride monohydrate),CVCL_0480,32,621,fit,tahoe-100m
+Ropivacaine (hydrochloride monohydrate)::CVCL_0546,Ropivacaine (hydrochloride monohydrate),CVCL_0546,32,622,fit,tahoe-100m
+Ropivacaine (hydrochloride monohydrate)::CVCL_1056,Ropivacaine (hydrochloride monohydrate),CVCL_1056,32,623,fit,tahoe-100m
+Ropivacaine (hydrochloride monohydrate)::CVCL_1285,Ropivacaine (hydrochloride monohydrate),CVCL_1285,32,624,fit,tahoe-100m
+Ropivacaine (hydrochloride monohydrate)::CVCL_1517,Ropivacaine (hydrochloride monohydrate),CVCL_1517,32,625,fit,tahoe-100m
+S-Adenosyl-L-methionine (disulfate tosylate)::CVCL_0023,S-Adenosyl-L-methionine (disulfate tosylate),CVCL_0023,32,626,fit,tahoe-100m
+S-Adenosyl-L-methionine (disulfate tosylate)::CVCL_0131,S-Adenosyl-L-methionine (disulfate tosylate),CVCL_0131,32,627,fit,tahoe-100m
+S-Adenosyl-L-methionine (disulfate tosylate)::CVCL_0293,S-Adenosyl-L-methionine (disulfate tosylate),CVCL_0293,32,628,fit,tahoe-100m
+S-Adenosyl-L-methionine (disulfate tosylate)::CVCL_0399,S-Adenosyl-L-methionine (disulfate tosylate),CVCL_0399,32,629,fit,tahoe-100m
+S-Adenosyl-L-methionine (disulfate tosylate)::CVCL_0459,S-Adenosyl-L-methionine (disulfate tosylate),CVCL_0459,32,630,fit,tahoe-100m
+S-Adenosyl-L-methionine (disulfate tosylate)::CVCL_0480,S-Adenosyl-L-methionine (disulfate tosylate),CVCL_0480,32,631,fit,tahoe-100m
+S-Adenosyl-L-methionine (disulfate tosylate)::CVCL_0546,S-Adenosyl-L-methionine (disulfate tosylate),CVCL_0546,32,632,fit,tahoe-100m
+S-Adenosyl-L-methionine (disulfate tosylate)::CVCL_1056,S-Adenosyl-L-methionine (disulfate tosylate),CVCL_1056,32,633,fit,tahoe-100m
+S-Adenosyl-L-methionine (disulfate tosylate)::CVCL_1285,S-Adenosyl-L-methionine (disulfate tosylate),CVCL_1285,32,634,fit,tahoe-100m
+S-Adenosyl-L-methionine (disulfate tosylate)::CVCL_1517,S-Adenosyl-L-methionine (disulfate tosylate),CVCL_1517,32,635,fit,tahoe-100m
+Salicylic acid::CVCL_0023,Salicylic acid,CVCL_0023,32,636,fit,tahoe-100m
+Salicylic acid::CVCL_0131,Salicylic acid,CVCL_0131,32,637,fit,tahoe-100m
+Salicylic acid::CVCL_0293,Salicylic acid,CVCL_0293,32,638,fit,tahoe-100m
+Salicylic acid::CVCL_0399,Salicylic acid,CVCL_0399,32,639,fit,tahoe-100m
+Salicylic acid::CVCL_0459,Salicylic acid,CVCL_0459,32,640,fit,tahoe-100m
+Salicylic acid::CVCL_0480,Salicylic acid,CVCL_0480,32,641,fit,tahoe-100m
+Salicylic acid::CVCL_0546,Salicylic acid,CVCL_0546,32,642,fit,tahoe-100m
+Salicylic acid::CVCL_1056,Salicylic acid,CVCL_1056,32,643,fit,tahoe-100m
+Salicylic acid::CVCL_1285,Salicylic acid,CVCL_1285,32,644,fit,tahoe-100m
+Salicylic acid::CVCL_1517,Salicylic acid,CVCL_1517,32,645,fit,tahoe-100m
+Saquinavir::CVCL_0023,Saquinavir,CVCL_0023,32,646,fit,tahoe-100m
+Saquinavir::CVCL_0131,Saquinavir,CVCL_0131,32,647,fit,tahoe-100m
+Saquinavir::CVCL_0293,Saquinavir,CVCL_0293,32,648,fit,tahoe-100m
+Saquinavir::CVCL_0399,Saquinavir,CVCL_0399,32,649,fit,tahoe-100m
+Saquinavir::CVCL_0459,Saquinavir,CVCL_0459,32,650,fit,tahoe-100m
+Saquinavir::CVCL_0480,Saquinavir,CVCL_0480,32,651,fit,tahoe-100m
+Saquinavir::CVCL_0546,Saquinavir,CVCL_0546,32,652,fit,tahoe-100m
+Saquinavir::CVCL_1056,Saquinavir,CVCL_1056,32,653,fit,tahoe-100m
+Saquinavir::CVCL_1285,Saquinavir,CVCL_1285,32,654,fit,tahoe-100m
+Saquinavir::CVCL_1517,Saquinavir,CVCL_1517,32,655,fit,tahoe-100m
+Selinexor::CVCL_0023,Selinexor,CVCL_0023,32,656,fit,tahoe-100m
+Selinexor::CVCL_0131,Selinexor,CVCL_0131,32,657,fit,tahoe-100m
+Selinexor::CVCL_0293,Selinexor,CVCL_0293,32,658,fit,tahoe-100m
+Selinexor::CVCL_0399,Selinexor,CVCL_0399,32,659,fit,tahoe-100m
+Selinexor::CVCL_0459,Selinexor,CVCL_0459,32,660,fit,tahoe-100m
+Selinexor::CVCL_0480,Selinexor,CVCL_0480,32,661,fit,tahoe-100m
+Selinexor::CVCL_0546,Selinexor,CVCL_0546,32,662,fit,tahoe-100m
+Selinexor::CVCL_1056,Selinexor,CVCL_1056,32,663,fit,tahoe-100m
+Selinexor::CVCL_1285,Selinexor,CVCL_1285,32,664,fit,tahoe-100m
+Selinexor::CVCL_1517,Selinexor,CVCL_1517,32,665,fit,tahoe-100m
+Sinomenine::CVCL_0023,Sinomenine,CVCL_0023,32,666,fit,tahoe-100m
+Sinomenine::CVCL_0131,Sinomenine,CVCL_0131,32,667,fit,tahoe-100m
+Sinomenine::CVCL_0293,Sinomenine,CVCL_0293,32,668,fit,tahoe-100m
+Sinomenine::CVCL_0399,Sinomenine,CVCL_0399,32,669,fit,tahoe-100m
+Sinomenine::CVCL_0459,Sinomenine,CVCL_0459,32,670,fit,tahoe-100m
+Sinomenine::CVCL_0480,Sinomenine,CVCL_0480,32,671,fit,tahoe-100m
+Sinomenine::CVCL_0546,Sinomenine,CVCL_0546,32,672,fit,tahoe-100m
+Sinomenine::CVCL_1056,Sinomenine,CVCL_1056,32,673,fit,tahoe-100m
+Sinomenine::CVCL_1285,Sinomenine,CVCL_1285,32,674,fit,tahoe-100m
+Sinomenine::CVCL_1517,Sinomenine,CVCL_1517,32,675,fit,tahoe-100m
+Sodium Salicylate::CVCL_0023,Sodium Salicylate,CVCL_0023,32,676,fit,tahoe-100m
+Sodium Salicylate::CVCL_0131,Sodium Salicylate,CVCL_0131,32,677,fit,tahoe-100m
+Sodium Salicylate::CVCL_0293,Sodium Salicylate,CVCL_0293,32,678,fit,tahoe-100m
+Sodium Salicylate::CVCL_0399,Sodium Salicylate,CVCL_0399,32,679,fit,tahoe-100m
+Sodium Salicylate::CVCL_0459,Sodium Salicylate,CVCL_0459,32,680,fit,tahoe-100m
+Sodium Salicylate::CVCL_0480,Sodium Salicylate,CVCL_0480,32,681,fit,tahoe-100m
+Sodium Salicylate::CVCL_0546,Sodium Salicylate,CVCL_0546,32,682,fit,tahoe-100m
+Sodium Salicylate::CVCL_1056,Sodium Salicylate,CVCL_1056,32,683,fit,tahoe-100m
+Sodium Salicylate::CVCL_1285,Sodium Salicylate,CVCL_1285,32,684,fit,tahoe-100m
+Sodium Salicylate::CVCL_1517,Sodium Salicylate,CVCL_1517,32,685,fit,tahoe-100m
+Sulfisoxazole::CVCL_0023,Sulfisoxazole,CVCL_0023,32,686,fit,tahoe-100m
+Sulfisoxazole::CVCL_0131,Sulfisoxazole,CVCL_0131,32,687,fit,tahoe-100m
+Sulfisoxazole::CVCL_0293,Sulfisoxazole,CVCL_0293,32,688,fit,tahoe-100m
+Sulfisoxazole::CVCL_0399,Sulfisoxazole,CVCL_0399,32,689,fit,tahoe-100m
+Sulfisoxazole::CVCL_0459,Sulfisoxazole,CVCL_0459,32,690,fit,tahoe-100m
+Sulfisoxazole::CVCL_0480,Sulfisoxazole,CVCL_0480,32,691,fit,tahoe-100m
+Sulfisoxazole::CVCL_0546,Sulfisoxazole,CVCL_0546,32,692,fit,tahoe-100m
+Sulfisoxazole::CVCL_1056,Sulfisoxazole,CVCL_1056,32,693,fit,tahoe-100m
+Sulfisoxazole::CVCL_1285,Sulfisoxazole,CVCL_1285,32,694,fit,tahoe-100m
+Sulfisoxazole::CVCL_1517,Sulfisoxazole,CVCL_1517,32,695,fit,tahoe-100m
+Temsirolimus::CVCL_0023,Temsirolimus,CVCL_0023,32,696,fit,tahoe-100m
+Temsirolimus::CVCL_0131,Temsirolimus,CVCL_0131,32,697,fit,tahoe-100m
+Temsirolimus::CVCL_0293,Temsirolimus,CVCL_0293,32,698,fit,tahoe-100m
+Temsirolimus::CVCL_0399,Temsirolimus,CVCL_0399,32,699,fit,tahoe-100m
+Temsirolimus::CVCL_0459,Temsirolimus,CVCL_0459,32,700,fit,tahoe-100m
+Temsirolimus::CVCL_0480,Temsirolimus,CVCL_0480,32,701,fit,tahoe-100m
+Temsirolimus::CVCL_0546,Temsirolimus,CVCL_0546,32,702,fit,tahoe-100m
+Temsirolimus::CVCL_1056,Temsirolimus,CVCL_1056,32,703,fit,tahoe-100m
+Temsirolimus::CVCL_1285,Temsirolimus,CVCL_1285,32,704,fit,tahoe-100m
+Temsirolimus::CVCL_1517,Temsirolimus,CVCL_1517,32,705,fit,tahoe-100m
+Terfenadine::CVCL_0023,Terfenadine,CVCL_0023,32,706,fit,tahoe-100m
+Terfenadine::CVCL_0131,Terfenadine,CVCL_0131,32,707,fit,tahoe-100m
+Terfenadine::CVCL_0293,Terfenadine,CVCL_0293,32,708,fit,tahoe-100m
+Terfenadine::CVCL_0399,Terfenadine,CVCL_0399,32,709,fit,tahoe-100m
+Terfenadine::CVCL_0459,Terfenadine,CVCL_0459,32,710,fit,tahoe-100m
+Terfenadine::CVCL_0480,Terfenadine,CVCL_0480,32,711,fit,tahoe-100m
+Terfenadine::CVCL_0546,Terfenadine,CVCL_0546,32,712,fit,tahoe-100m
+Terfenadine::CVCL_1056,Terfenadine,CVCL_1056,32,713,fit,tahoe-100m
+Terfenadine::CVCL_1285,Terfenadine,CVCL_1285,32,714,fit,tahoe-100m
+Terfenadine::CVCL_1517,Terfenadine,CVCL_1517,32,715,fit,tahoe-100m
+Thymol::CVCL_0023,Thymol,CVCL_0023,32,716,fit,tahoe-100m
+Thymol::CVCL_0131,Thymol,CVCL_0131,32,717,fit,tahoe-100m
+Thymol::CVCL_0293,Thymol,CVCL_0293,32,718,fit,tahoe-100m
+Thymol::CVCL_0399,Thymol,CVCL_0399,32,719,fit,tahoe-100m
+Thymol::CVCL_0459,Thymol,CVCL_0459,32,720,fit,tahoe-100m
+Thymol::CVCL_0480,Thymol,CVCL_0480,32,721,fit,tahoe-100m
+Thymol::CVCL_0546,Thymol,CVCL_0546,32,722,fit,tahoe-100m
+Thymol::CVCL_1056,Thymol,CVCL_1056,32,723,fit,tahoe-100m
+Thymol::CVCL_1285,Thymol,CVCL_1285,32,724,fit,tahoe-100m
+Thymol::CVCL_1517,Thymol,CVCL_1517,32,725,fit,tahoe-100m
+Tofacitinib::CVCL_0023,Tofacitinib,CVCL_0023,32,726,fit,tahoe-100m
+Tofacitinib::CVCL_0131,Tofacitinib,CVCL_0131,32,727,fit,tahoe-100m
+Tofacitinib::CVCL_0293,Tofacitinib,CVCL_0293,32,728,fit,tahoe-100m
+Tofacitinib::CVCL_0399,Tofacitinib,CVCL_0399,32,729,fit,tahoe-100m
+Tofacitinib::CVCL_0459,Tofacitinib,CVCL_0459,32,730,fit,tahoe-100m
+Tofacitinib::CVCL_0480,Tofacitinib,CVCL_0480,32,731,fit,tahoe-100m
+Tofacitinib::CVCL_0546,Tofacitinib,CVCL_0546,32,732,fit,tahoe-100m
+Tofacitinib::CVCL_1056,Tofacitinib,CVCL_1056,32,733,fit,tahoe-100m
+Tofacitinib::CVCL_1285,Tofacitinib,CVCL_1285,32,734,fit,tahoe-100m
+Tofacitinib::CVCL_1517,Tofacitinib,CVCL_1517,32,735,fit,tahoe-100m
+Tofacitinib (citrate)::CVCL_0023,Tofacitinib (citrate),CVCL_0023,32,736,fit,tahoe-100m
+Tofacitinib (citrate)::CVCL_0131,Tofacitinib (citrate),CVCL_0131,32,737,fit,tahoe-100m
+Tofacitinib (citrate)::CVCL_0293,Tofacitinib (citrate),CVCL_0293,32,738,fit,tahoe-100m
+Tofacitinib (citrate)::CVCL_0399,Tofacitinib (citrate),CVCL_0399,32,739,fit,tahoe-100m
+Tofacitinib (citrate)::CVCL_0459,Tofacitinib (citrate),CVCL_0459,32,740,fit,tahoe-100m
+Tofacitinib (citrate)::CVCL_0480,Tofacitinib (citrate),CVCL_0480,32,741,fit,tahoe-100m
+Tofacitinib (citrate)::CVCL_0546,Tofacitinib (citrate),CVCL_0546,32,742,fit,tahoe-100m
+Tofacitinib (citrate)::CVCL_1056,Tofacitinib (citrate),CVCL_1056,32,743,fit,tahoe-100m
+Tofacitinib (citrate)::CVCL_1285,Tofacitinib (citrate),CVCL_1285,32,744,fit,tahoe-100m
+Tofacitinib (citrate)::CVCL_1517,Tofacitinib (citrate),CVCL_1517,32,745,fit,tahoe-100m
+Tolcapone::CVCL_0023,Tolcapone,CVCL_0023,32,746,fit,tahoe-100m
+Tolcapone::CVCL_0131,Tolcapone,CVCL_0131,32,747,fit,tahoe-100m
+Tolcapone::CVCL_0293,Tolcapone,CVCL_0293,32,748,fit,tahoe-100m
+Tolcapone::CVCL_0399,Tolcapone,CVCL_0399,32,749,fit,tahoe-100m
+Tolcapone::CVCL_0459,Tolcapone,CVCL_0459,32,750,fit,tahoe-100m
+Tolcapone::CVCL_0480,Tolcapone,CVCL_0480,32,751,fit,tahoe-100m
+Tolcapone::CVCL_0546,Tolcapone,CVCL_0546,32,752,fit,tahoe-100m
+Tolcapone::CVCL_1056,Tolcapone,CVCL_1056,32,753,fit,tahoe-100m
+Tolcapone::CVCL_1285,Tolcapone,CVCL_1285,32,754,fit,tahoe-100m
+Tolcapone::CVCL_1517,Tolcapone,CVCL_1517,32,755,fit,tahoe-100m
+Triclosan::CVCL_0023,Triclosan,CVCL_0023,32,756,fit,tahoe-100m
+Triclosan::CVCL_0131,Triclosan,CVCL_0131,32,757,fit,tahoe-100m
+Triclosan::CVCL_0293,Triclosan,CVCL_0293,32,758,fit,tahoe-100m
+Triclosan::CVCL_0399,Triclosan,CVCL_0399,32,759,fit,tahoe-100m
+Triclosan::CVCL_0459,Triclosan,CVCL_0459,32,760,fit,tahoe-100m
+Triclosan::CVCL_0480,Triclosan,CVCL_0480,32,761,fit,tahoe-100m
+Triclosan::CVCL_0546,Triclosan,CVCL_0546,32,762,fit,tahoe-100m
+Triclosan::CVCL_1056,Triclosan,CVCL_1056,32,763,fit,tahoe-100m
+Triclosan::CVCL_1285,Triclosan,CVCL_1285,32,764,fit,tahoe-100m
+Triclosan::CVCL_1517,Triclosan,CVCL_1517,32,765,fit,tahoe-100m
+Trifluridine::CVCL_0023,Trifluridine,CVCL_0023,32,766,fit,tahoe-100m
+Trifluridine::CVCL_0131,Trifluridine,CVCL_0131,32,767,fit,tahoe-100m
+Trifluridine::CVCL_0293,Trifluridine,CVCL_0293,32,768,fit,tahoe-100m
+Trifluridine::CVCL_0399,Trifluridine,CVCL_0399,32,769,fit,tahoe-100m
+Trifluridine::CVCL_0459,Trifluridine,CVCL_0459,32,770,fit,tahoe-100m
+Trifluridine::CVCL_0480,Trifluridine,CVCL_0480,32,771,fit,tahoe-100m
+Trifluridine::CVCL_0546,Trifluridine,CVCL_0546,32,772,fit,tahoe-100m
+Trifluridine::CVCL_1056,Trifluridine,CVCL_1056,32,773,fit,tahoe-100m
+Trifluridine::CVCL_1285,Trifluridine,CVCL_1285,32,774,fit,tahoe-100m
+Trifluridine::CVCL_1517,Trifluridine,CVCL_1517,32,775,fit,tahoe-100m
+Trimetrexate::CVCL_0023,Trimetrexate,CVCL_0023,32,776,fit,tahoe-100m
+Trimetrexate::CVCL_0131,Trimetrexate,CVCL_0131,32,777,fit,tahoe-100m
+Trimetrexate::CVCL_0293,Trimetrexate,CVCL_0293,32,778,fit,tahoe-100m
+Trimetrexate::CVCL_0399,Trimetrexate,CVCL_0399,32,779,fit,tahoe-100m
+Trimetrexate::CVCL_0459,Trimetrexate,CVCL_0459,32,780,fit,tahoe-100m
+Trimetrexate::CVCL_0480,Trimetrexate,CVCL_0480,32,781,fit,tahoe-100m
+Trimetrexate::CVCL_0546,Trimetrexate,CVCL_0546,32,782,fit,tahoe-100m
+Trimetrexate::CVCL_1056,Trimetrexate,CVCL_1056,32,783,fit,tahoe-100m
+Trimetrexate::CVCL_1285,Trimetrexate,CVCL_1285,32,784,fit,tahoe-100m
+Trimetrexate::CVCL_1517,Trimetrexate,CVCL_1517,32,785,fit,tahoe-100m
+Tucidinostat::CVCL_0023,Tucidinostat,CVCL_0023,32,786,fit,tahoe-100m
+Tucidinostat::CVCL_0131,Tucidinostat,CVCL_0131,32,787,fit,tahoe-100m
+Tucidinostat::CVCL_0293,Tucidinostat,CVCL_0293,32,788,fit,tahoe-100m
+Tucidinostat::CVCL_0399,Tucidinostat,CVCL_0399,32,789,fit,tahoe-100m
+Tucidinostat::CVCL_0459,Tucidinostat,CVCL_0459,32,790,fit,tahoe-100m
+Tucidinostat::CVCL_0480,Tucidinostat,CVCL_0480,32,791,fit,tahoe-100m
+Tucidinostat::CVCL_0546,Tucidinostat,CVCL_0546,32,792,fit,tahoe-100m
+Tucidinostat::CVCL_1056,Tucidinostat,CVCL_1056,32,793,fit,tahoe-100m
+Tucidinostat::CVCL_1285,Tucidinostat,CVCL_1285,32,794,fit,tahoe-100m
+Tucidinostat::CVCL_1517,Tucidinostat,CVCL_1517,32,795,fit,tahoe-100m

@@ -1,0 +1,37 @@
+{
+  "changed": {
+    "gene_space": "2148 human features",
+    "n_genes": 2148,
+    "normalization": "human-only X for scGPT cache; training counts restricted to 2148 human columns",
+    "targets_scaler_panels_pathway": "rebuilt from human-only counts"
+  },
+  "design": "filtered-original-HVG human-only training control",
+  "frozen_at_utc": "2026-11-03T06:14:05.696896+00:00",
+  "gene_space": "2148 human features from the frozen mixed 3000 list; mouse 852 excluded",
+  "hashes": {
+    "fit_pathway_gsea": "4bc908fcc5da281ec70be047517fa1e357cf5d762218f171f8c1be7017fd2850",
+    "fit_targets": "86f18bc4ec90cfdcbb4db8869d081c31fd5d8c48e0adab98e0acf14a4d48f70b",
+    "human_genes": "6703c56082ed5e097a04ccb4b8a49ad52f62e6382248197595b602f6a5030c15",
+    "scgpt_cache": "f85bc5748d341a156bcdbc28fccff8f1c376610f19326b11365d640de220eaca",
+    "scgpt_provenance": "f7c60e79e8ba6f555ce16ce20a81cbf111ce99af33e3c2a59dbd8e395940cf3c",
+    "test_targets": "340d652d8e911966dd94a617e0d0a63f575a6b4ea9c94ed059f7797444d406a9",
+    "training_gene_panels": "88976feadcba19df1ca295d95856359bcbc5deca5f2ba7a2f11df50b8f4e2b44"
+  },
+  "n_genes": 2148,
+  "old_mixed_results": "retained as the original mixed-space protocol; not merged with human-only rows",
+  "protocol_name": "sciplex_human_only_control_20261103",
+  "source": "/root/autodl-tmp/cytobridge_accept_data/processed/sciplex_accept/drug_disjoint_v2",
+  "unchanged": {
+    "fit_definition": "train+val refit; test held out",
+    "model_config": "cytobridge_09; epoch 1; lam_drugspec=5.0; lam_recon=0.1; bf16-mixed",
+    "seeds": [
+      11,
+      23,
+      42,
+      67,
+      101
+    ],
+    "split_assignments": "/root/autodl-tmp/cytobridge_accept_data/processed/sciplex_accept/drug_disjoint_v2/split_assignments.csv",
+    "vehicle_pool_assignments": "/root/autodl-tmp/cytobridge_accept_data/processed/sciplex_accept/drug_disjoint_v2/vehicle_pool_assignments.csv"
+  }
+}

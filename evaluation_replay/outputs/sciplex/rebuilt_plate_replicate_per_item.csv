@@ -1,0 +1,145 @@
+item_index,drug,context,batch,partner_index,partner_batch,n_cells,n_candidates,replicate_score
+0,(+)-JQ1,A549,plate34,1,plate9,98,4,1.0
+1,(+)-JQ1,A549,plate9,0,plate34,37,4,1.0
+2,(+)-JQ1,K562,plate1,3,plate26,62,4,1.0
+3,(+)-JQ1,K562,plate26,2,plate1,48,4,1.0
+4,(+)-JQ1,MCF7,plate17,5,plate42,113,4,1.0
+5,(+)-JQ1,MCF7,plate42,4,plate17,166,4,1.0
+6,Alendronate sodium trihydrate,A549,plate13,7,plate38,44,3,1.0
+7,Alendronate sodium trihydrate,A549,plate38,6,plate13,34,3,1.0
+8,Alendronate sodium trihydrate,K562,plate30,9,plate5,93,3,1.0
+9,Alendronate sodium trihydrate,K562,plate5,8,plate30,134,3,0.3333333333333333
+10,Alendronate sodium trihydrate,MCF7,plate21,11,plate46,83,3,1.0
+11,Alendronate sodium trihydrate,MCF7,plate46,10,plate21,142,3,1.0
+12,Aminoglutethimide,A549,plate13,13,plate38,65,3,0.6666666666666666
+13,Aminoglutethimide,A549,plate38,12,plate13,55,3,1.0
+14,Aminoglutethimide,K562,plate30,15,plate5,99,3,0.3333333333333333
+15,Aminoglutethimide,K562,plate5,14,plate30,144,3,0.3333333333333333
+16,Aminoglutethimide,MCF7,plate21,17,plate46,150,3,0.0
+17,Aminoglutethimide,MCF7,plate46,16,plate21,207,3,1.0
+18,Andarine,A549,plate13,19,plate38,76,3,0.3333333333333333
+19,Andarine,A549,plate38,18,plate13,65,3,0.3333333333333333
+20,Andarine,K562,plate30,21,plate5,104,3,0.6666666666666666
+21,Andarine,K562,plate5,20,plate30,122,3,1.0
+22,Andarine,MCF7,plate21,23,plate46,128,3,0.3333333333333333
+23,Andarine,MCF7,plate46,22,plate21,205,3,0.3333333333333333
+24,Azacitidine,A549,plate34,25,plate9,114,4,0.75
+25,Azacitidine,A549,plate9,24,plate34,35,4,0.25
+26,Azacitidine,K562,plate1,27,plate26,118,4,1.0
+27,Azacitidine,K562,plate26,26,plate1,77,4,1.0
+28,Azacitidine,MCF7,plate17,29,plate42,136,4,0.5
+29,Azacitidine,MCF7,plate42,28,plate17,150,4,1.0
+30,Busulfan,A549,plate13,31,plate38,51,3,1.0
+31,Busulfan,A549,plate38,30,plate13,42,3,1.0
+32,Busulfan,K562,plate30,33,plate5,101,3,0.6666666666666666
+33,Busulfan,K562,plate5,32,plate30,126,3,0.0
+34,Busulfan,MCF7,plate21,35,plate46,157,3,1.0
+35,Busulfan,MCF7,plate46,34,plate21,173,3,0.0
+36,CYC116,A549,plate15,37,plate40,34,8,0.375
+37,CYC116,A549,plate40,36,plate15,25,8,0.0
+38,CYC116,K562,plate32,39,plate7,74,8,1.0
+39,CYC116,K562,plate7,38,plate32,84,8,1.0
+40,CYC116,MCF7,plate23,41,plate48,86,8,1.0
+41,CYC116,MCF7,plate48,40,plate23,81,8,1.0
+42,Curcumin,A549,plate15,43,plate40,51,8,0.75
+43,Curcumin,A549,plate40,42,plate15,45,8,0.375
+44,Curcumin,K562,plate32,45,plate7,107,8,0.25
+45,Curcumin,K562,plate7,44,plate32,107,8,0.375
+46,Curcumin,MCF7,plate23,47,plate48,138,8,0.5
+47,Curcumin,MCF7,plate48,46,plate23,178,8,0.625
+48,FLLL32,A549,plate34,49,plate9,70,4,0.75
+49,FLLL32,A549,plate9,48,plate34,31,4,1.0
+50,FLLL32,K562,plate1,51,plate26,48,4,1.0
+51,FLLL32,K562,plate26,50,plate1,44,4,1.0
+52,FLLL32,MCF7,plate17,53,plate42,176,4,1.0
+53,FLLL32,MCF7,plate42,52,plate17,180,4,1.0
+54,GSK-LSD1 2HCl,A549,plate11,55,plate36,52,5,0.0
+55,GSK-LSD1 2HCl,A549,plate36,54,plate11,38,5,0.4
+56,GSK-LSD1 2HCl,K562,plate28,57,plate3,94,5,1.0
+57,GSK-LSD1 2HCl,K562,plate3,56,plate28,97,5,1.0
+58,GSK-LSD1 2HCl,MCF7,plate19,59,plate44,101,5,0.2
+59,GSK-LSD1 2HCl,MCF7,plate44,58,plate19,223,5,1.0
+60,Givinostat (ITF2357),A549,plate11,61,plate36,10,5,1.0
+61,Givinostat (ITF2357),A549,plate36,60,plate11,62,5,1.0
+62,Givinostat (ITF2357),K562,plate28,63,plate3,31,5,1.0
+63,Givinostat (ITF2357),K562,plate3,62,plate28,41,5,1.0
+64,Givinostat (ITF2357),MCF7,plate19,65,plate44,87,5,1.0
+65,Givinostat (ITF2357),MCF7,plate44,64,plate19,208,5,1.0
+66,Iniparib (BSI-201),A549,plate34,67,plate9,51,4,0.25
+67,Iniparib (BSI-201),A549,plate9,66,plate34,25,4,0.0
+68,Iniparib (BSI-201),K562,plate1,69,plate26,142,4,0.75
+69,Iniparib (BSI-201),K562,plate26,68,plate1,60,4,1.0
+70,Iniparib (BSI-201),MCF7,plate17,71,plate42,164,4,0.5
+71,Iniparib (BSI-201),MCF7,plate42,70,plate17,149,4,0.0
+72,JNJ-26854165 (Serdemetan),A549,plate15,73,plate40,41,8,1.0
+73,JNJ-26854165 (Serdemetan),A549,plate40,72,plate15,42,8,1.0
+74,JNJ-26854165 (Serdemetan),K562,plate32,75,plate7,85,8,1.0
+75,JNJ-26854165 (Serdemetan),K562,plate7,74,plate32,120,8,1.0
+76,JNJ-26854165 (Serdemetan),MCF7,plate23,77,plate48,99,8,1.0
+77,JNJ-26854165 (Serdemetan),MCF7,plate48,76,plate23,163,8,1.0
+78,Lomustine,A549,plate15,79,plate40,65,8,0.75
+79,Lomustine,A549,plate40,78,plate15,52,8,0.375
+80,Lomustine,K562,plate32,81,plate7,67,8,0.875
+81,Lomustine,K562,plate7,80,plate32,118,8,0.625
+82,Lomustine,MCF7,plate23,83,plate48,125,8,0.5
+83,Lomustine,MCF7,plate48,82,plate23,162,8,0.125
+84,M344,A549,plate11,85,plate36,20,5,0.8
+85,M344,A549,plate36,84,plate11,59,5,1.0
+86,M344,K562,plate28,87,plate3,28,5,0.6
+87,M344,K562,plate3,86,plate28,32,5,0.6
+88,M344,MCF7,plate19,89,plate44,60,5,0.6
+89,M344,MCF7,plate44,88,plate19,203,5,1.0
+90,MK-0752,A549,plate15,91,plate40,93,8,1.0
+91,MK-0752,A549,plate40,90,plate15,70,8,0.875
+92,MK-0752,K562,plate32,93,plate7,84,8,0.5
+93,MK-0752,K562,plate7,92,plate32,135,8,0.125
+94,MK-0752,MCF7,plate23,95,plate48,58,8,0.875
+95,MK-0752,MCF7,plate48,94,plate23,177,8,1.0
+96,PF-3845,A549,plate15,97,plate40,70,8,0.5
+97,PF-3845,A549,plate40,96,plate15,55,8,0.25
+98,PF-3845,K562,plate32,99,plate7,83,8,0.25
+99,PF-3845,K562,plate7,98,plate32,135,8,0.875
+100,PF-3845,MCF7,plate23,101,plate48,98,8,0.75
+101,PF-3845,MCF7,plate48,100,plate23,188,8,1.0
+102,Resminostat,A549,plate11,103,plate36,14,5,0.8
+103,Resminostat,A549,plate36,102,plate11,50,5,1.0
+104,Resminostat,K562,plate28,105,plate3,34,5,1.0
+105,Resminostat,K562,plate3,104,plate28,66,5,0.8
+106,Resminostat,MCF7,plate19,107,plate44,71,5,1.0
+107,Resminostat,MCF7,plate44,106,plate19,140,5,1.0
+108,SL-327,A549,plate15,109,plate40,73,8,1.0
+109,SL-327,A549,plate40,108,plate15,51,8,1.0
+110,SL-327,K562,plate32,111,plate7,85,8,1.0
+111,SL-327,K562,plate7,110,plate32,127,8,0.875
+112,SL-327,MCF7,plate23,113,plate48,53,8,0.625
+113,SL-327,MCF7,plate48,112,plate23,181,8,1.0
+114,SRT2104 (GSK2245840),A549,plate34,115,plate9,78,4,0.0
+115,SRT2104 (GSK2245840),A549,plate9,114,plate34,34,4,0.0
+116,SRT2104 (GSK2245840),K562,plate1,117,plate26,135,4,0.0
+117,SRT2104 (GSK2245840),K562,plate26,116,plate1,100,4,1.0
+118,SRT2104 (GSK2245840),MCF7,plate17,119,plate42,131,4,0.25
+119,SRT2104 (GSK2245840),MCF7,plate42,118,plate17,200,4,0.75
+120,Tacedinaline (CI994),A549,plate11,121,plate36,31,5,1.0
+121,Tacedinaline (CI994),A549,plate36,120,plate11,62,5,1.0
+122,Tacedinaline (CI994),K562,plate28,123,plate3,72,5,1.0
+123,Tacedinaline (CI994),K562,plate3,122,plate28,55,5,0.4
+124,Tacedinaline (CI994),MCF7,plate19,125,plate44,74,5,1.0
+125,Tacedinaline (CI994),MCF7,plate44,124,plate19,207,5,1.0
+126,"Temsirolimus (CCI-779, NSC 683864)",A549,plate15,127,plate40,57,8,1.0
+127,"Temsirolimus (CCI-779, NSC 683864)",A549,plate40,126,plate15,41,8,1.0
+128,"Temsirolimus (CCI-779, NSC 683864)",K562,plate32,129,plate7,65,8,0.875
+129,"Temsirolimus (CCI-779, NSC 683864)",K562,plate7,128,plate32,74,8,0.75
+130,"Temsirolimus (CCI-779, NSC 683864)",MCF7,plate23,131,plate48,99,8,1.0
+131,"Temsirolimus (CCI-779, NSC 683864)",MCF7,plate48,130,plate23,151,8,1.0
+132,Thalidomide,A549,plate15,133,plate40,40,8,0.125
+133,Thalidomide,A549,plate40,132,plate15,56,8,0.625
+134,Thalidomide,K562,plate32,135,plate7,100,8,1.0
+135,Thalidomide,K562,plate7,134,plate32,119,8,0.625
+136,Thalidomide,MCF7,plate23,137,plate48,113,8,0.375
+137,Thalidomide,MCF7,plate48,136,plate23,179,8,1.0
+138,Tubastatin A HCl,A549,plate11,139,plate36,29,5,1.0
+139,Tubastatin A HCl,A549,plate36,138,plate11,58,5,0.8
+140,Tubastatin A HCl,K562,plate28,141,plate3,83,5,0.8
+141,Tubastatin A HCl,K562,plate3,140,plate28,114,5,0.8
+142,Tubastatin A HCl,MCF7,plate19,143,plate44,66,5,1.0
+143,Tubastatin A HCl,MCF7,plate44,142,plate19,215,5,1.0

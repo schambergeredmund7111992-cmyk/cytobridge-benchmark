@@ -1,0 +1,11 @@
+{
+  "configuration_source": "frozen accept_base configuration inherited by accept_final_refit",
+  "source_sha256": "949aaf5ce66e8af3d8783f3476f5e865e166d834b98b28d0347eebd620511452",
+  "n_layers": 4,
+  "n_heads": 8,
+  "hidden_width": 256,
+  "pathway_tokens": 50,
+  "prototype_initialization": "random; Hallmark supervision via pathway loss",
+  "human_output_width": 2148,
+  "scope": "configuration source checked locally; no model rerun or checkpoint inspection in this figure edit"
+}

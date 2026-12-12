@@ -17,3 +17,6 @@
 *.pdf binary
 *.png binary
 *.svg text=auto
+
+# Preserve exact frozen replay bytes for SHA-256 verification on every platform.
+evaluation_replay/** -text whitespace=cr-at-eol

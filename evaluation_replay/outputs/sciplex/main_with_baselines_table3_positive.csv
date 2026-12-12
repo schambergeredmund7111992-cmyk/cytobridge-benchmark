@@ -1,0 +1,4 @@
+comparison,positive_drugs,ties,losses,n_drugs,mean_delta,min_abs_tie
+cytobridge_full - trained_random,14,1,9,24,0.03908564814814814,0.0
+cytobridge_full - ridge,14,0,10,24,0.05045138888888887,
+cytobridge_full - contextmean,13,1,10,24,0.04240740740740737,5.551115123125783e-17

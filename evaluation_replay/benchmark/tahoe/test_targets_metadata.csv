@@ -1,0 +1,141 @@
+pair_id,drug_id,context_id,n_cells,pair_index,split,dataset
+8-Hydroxyquinoline::CVCL_0023,8-Hydroxyquinoline,CVCL_0023,32,0,test,tahoe-100m
+8-Hydroxyquinoline::CVCL_0131,8-Hydroxyquinoline,CVCL_0131,32,1,test,tahoe-100m
+8-Hydroxyquinoline::CVCL_0293,8-Hydroxyquinoline,CVCL_0293,32,2,test,tahoe-100m
+8-Hydroxyquinoline::CVCL_0399,8-Hydroxyquinoline,CVCL_0399,32,3,test,tahoe-100m
+8-Hydroxyquinoline::CVCL_0459,8-Hydroxyquinoline,CVCL_0459,32,4,test,tahoe-100m
+8-Hydroxyquinoline::CVCL_0480,8-Hydroxyquinoline,CVCL_0480,32,5,test,tahoe-100m
+8-Hydroxyquinoline::CVCL_0546,8-Hydroxyquinoline,CVCL_0546,32,6,test,tahoe-100m
+8-Hydroxyquinoline::CVCL_1056,8-Hydroxyquinoline,CVCL_1056,32,7,test,tahoe-100m
+8-Hydroxyquinoline::CVCL_1285,8-Hydroxyquinoline,CVCL_1285,32,8,test,tahoe-100m
+8-Hydroxyquinoline::CVCL_1517,8-Hydroxyquinoline,CVCL_1517,32,9,test,tahoe-100m
+Aliskiren::CVCL_0023,Aliskiren,CVCL_0023,32,10,test,tahoe-100m
+Aliskiren::CVCL_0131,Aliskiren,CVCL_0131,32,11,test,tahoe-100m
+Aliskiren::CVCL_0293,Aliskiren,CVCL_0293,32,12,test,tahoe-100m
+Aliskiren::CVCL_0399,Aliskiren,CVCL_0399,32,13,test,tahoe-100m
+Aliskiren::CVCL_0459,Aliskiren,CVCL_0459,32,14,test,tahoe-100m
+Aliskiren::CVCL_0480,Aliskiren,CVCL_0480,32,15,test,tahoe-100m
+Aliskiren::CVCL_0546,Aliskiren,CVCL_0546,32,16,test,tahoe-100m
+Aliskiren::CVCL_1056,Aliskiren,CVCL_1056,32,17,test,tahoe-100m
+Aliskiren::CVCL_1285,Aliskiren,CVCL_1285,32,18,test,tahoe-100m
+Aliskiren::CVCL_1517,Aliskiren,CVCL_1517,32,19,test,tahoe-100m
+Baicalin::CVCL_0023,Baicalin,CVCL_0023,32,20,test,tahoe-100m
+Baicalin::CVCL_0131,Baicalin,CVCL_0131,32,21,test,tahoe-100m
+Baicalin::CVCL_0293,Baicalin,CVCL_0293,32,22,test,tahoe-100m
+Baicalin::CVCL_0399,Baicalin,CVCL_0399,32,23,test,tahoe-100m
+Baicalin::CVCL_0459,Baicalin,CVCL_0459,32,24,test,tahoe-100m
+Baicalin::CVCL_0480,Baicalin,CVCL_0480,32,25,test,tahoe-100m
+Baicalin::CVCL_0546,Baicalin,CVCL_0546,32,26,test,tahoe-100m
+Baicalin::CVCL_1056,Baicalin,CVCL_1056,32,27,test,tahoe-100m
+Baicalin::CVCL_1285,Baicalin,CVCL_1285,32,28,test,tahoe-100m
+Baicalin::CVCL_1517,Baicalin,CVCL_1517,32,29,test,tahoe-100m
+Busulfan::CVCL_0023,Busulfan,CVCL_0023,32,30,test,tahoe-100m
+Busulfan::CVCL_0131,Busulfan,CVCL_0131,32,31,test,tahoe-100m
+Busulfan::CVCL_0293,Busulfan,CVCL_0293,32,32,test,tahoe-100m
+Busulfan::CVCL_0399,Busulfan,CVCL_0399,32,33,test,tahoe-100m
+Busulfan::CVCL_0459,Busulfan,CVCL_0459,32,34,test,tahoe-100m
+Busulfan::CVCL_0480,Busulfan,CVCL_0480,32,35,test,tahoe-100m
+Busulfan::CVCL_0546,Busulfan,CVCL_0546,32,36,test,tahoe-100m
+Busulfan::CVCL_1056,Busulfan,CVCL_1056,32,37,test,tahoe-100m
+Busulfan::CVCL_1285,Busulfan,CVCL_1285,32,38,test,tahoe-100m
+Busulfan::CVCL_1517,Busulfan,CVCL_1517,32,39,test,tahoe-100m
+Chlorhexidine (diacetate)::CVCL_0023,Chlorhexidine (diacetate),CVCL_0023,32,40,test,tahoe-100m
+Chlorhexidine (diacetate)::CVCL_0131,Chlorhexidine (diacetate),CVCL_0131,32,41,test,tahoe-100m
+Chlorhexidine (diacetate)::CVCL_0293,Chlorhexidine (diacetate),CVCL_0293,32,42,test,tahoe-100m
+Chlorhexidine (diacetate)::CVCL_0399,Chlorhexidine (diacetate),CVCL_0399,32,43,test,tahoe-100m
+Chlorhexidine (diacetate)::CVCL_0459,Chlorhexidine (diacetate),CVCL_0459,32,44,test,tahoe-100m
+Chlorhexidine (diacetate)::CVCL_0480,Chlorhexidine (diacetate),CVCL_0480,32,45,test,tahoe-100m
+Chlorhexidine (diacetate)::CVCL_0546,Chlorhexidine (diacetate),CVCL_0546,32,46,test,tahoe-100m
+Chlorhexidine (diacetate)::CVCL_1056,Chlorhexidine (diacetate),CVCL_1056,32,47,test,tahoe-100m
+Chlorhexidine (diacetate)::CVCL_1285,Chlorhexidine (diacetate),CVCL_1285,32,48,test,tahoe-100m
+Chlorhexidine (diacetate)::CVCL_1517,Chlorhexidine (diacetate),CVCL_1517,32,49,test,tahoe-100m
+Fusidic acid::CVCL_0023,Fusidic acid,CVCL_0023,32,50,test,tahoe-100m
+Fusidic acid::CVCL_0131,Fusidic acid,CVCL_0131,32,51,test,tahoe-100m
+Fusidic acid::CVCL_0293,Fusidic acid,CVCL_0293,32,52,test,tahoe-100m
+Fusidic acid::CVCL_0399,Fusidic acid,CVCL_0399,32,53,test,tahoe-100m
+Fusidic acid::CVCL_0459,Fusidic acid,CVCL_0459,32,54,test,tahoe-100m
+Fusidic acid::CVCL_0480,Fusidic acid,CVCL_0480,32,55,test,tahoe-100m
+Fusidic acid::CVCL_0546,Fusidic acid,CVCL_0546,32,56,test,tahoe-100m
+Fusidic acid::CVCL_1056,Fusidic acid,CVCL_1056,32,57,test,tahoe-100m
+Fusidic acid::CVCL_1285,Fusidic acid,CVCL_1285,32,58,test,tahoe-100m
+Fusidic acid::CVCL_1517,Fusidic acid,CVCL_1517,32,59,test,tahoe-100m
+Gallic acid::CVCL_0023,Gallic acid,CVCL_0023,32,60,test,tahoe-100m
+Gallic acid::CVCL_0131,Gallic acid,CVCL_0131,32,61,test,tahoe-100m
+Gallic acid::CVCL_0293,Gallic acid,CVCL_0293,32,62,test,tahoe-100m
+Gallic acid::CVCL_0399,Gallic acid,CVCL_0399,32,63,test,tahoe-100m
+Gallic acid::CVCL_0459,Gallic acid,CVCL_0459,32,64,test,tahoe-100m
+Gallic acid::CVCL_0480,Gallic acid,CVCL_0480,32,65,test,tahoe-100m
+Gallic acid::CVCL_0546,Gallic acid,CVCL_0546,32,66,test,tahoe-100m
+Gallic acid::CVCL_1056,Gallic acid,CVCL_1056,20,67,test,tahoe-100m
+Gallic acid::CVCL_1285,Gallic acid,CVCL_1285,32,68,test,tahoe-100m
+Gallic acid::CVCL_1517,Gallic acid,CVCL_1517,32,69,test,tahoe-100m
+Idarubicin (hydrochloride)::CVCL_0023,Idarubicin (hydrochloride),CVCL_0023,32,70,test,tahoe-100m
+Idarubicin (hydrochloride)::CVCL_0131,Idarubicin (hydrochloride),CVCL_0131,32,71,test,tahoe-100m
+Idarubicin (hydrochloride)::CVCL_0293,Idarubicin (hydrochloride),CVCL_0293,32,72,test,tahoe-100m
+Idarubicin (hydrochloride)::CVCL_0399,Idarubicin (hydrochloride),CVCL_0399,32,73,test,tahoe-100m
+Idarubicin (hydrochloride)::CVCL_0459,Idarubicin (hydrochloride),CVCL_0459,32,74,test,tahoe-100m
+Idarubicin (hydrochloride)::CVCL_0480,Idarubicin (hydrochloride),CVCL_0480,32,75,test,tahoe-100m
+Idarubicin (hydrochloride)::CVCL_0546,Idarubicin (hydrochloride),CVCL_0546,32,76,test,tahoe-100m
+Idarubicin (hydrochloride)::CVCL_1056,Idarubicin (hydrochloride),CVCL_1056,32,77,test,tahoe-100m
+Idarubicin (hydrochloride)::CVCL_1285,Idarubicin (hydrochloride),CVCL_1285,32,78,test,tahoe-100m
+Idarubicin (hydrochloride)::CVCL_1517,Idarubicin (hydrochloride),CVCL_1517,32,79,test,tahoe-100m
+Larotrectinib::CVCL_0023,Larotrectinib,CVCL_0023,32,80,test,tahoe-100m
+Larotrectinib::CVCL_0131,Larotrectinib,CVCL_0131,32,81,test,tahoe-100m
+Larotrectinib::CVCL_0293,Larotrectinib,CVCL_0293,32,82,test,tahoe-100m
+Larotrectinib::CVCL_0399,Larotrectinib,CVCL_0399,32,83,test,tahoe-100m
+Larotrectinib::CVCL_0459,Larotrectinib,CVCL_0459,32,84,test,tahoe-100m
+Larotrectinib::CVCL_0480,Larotrectinib,CVCL_0480,32,85,test,tahoe-100m
+Larotrectinib::CVCL_0546,Larotrectinib,CVCL_0546,32,86,test,tahoe-100m
+Larotrectinib::CVCL_1056,Larotrectinib,CVCL_1056,32,87,test,tahoe-100m
+Larotrectinib::CVCL_1285,Larotrectinib,CVCL_1285,32,88,test,tahoe-100m
+Larotrectinib::CVCL_1517,Larotrectinib,CVCL_1517,32,89,test,tahoe-100m
+Lenalidomide (hemihydrate)::CVCL_0023,Lenalidomide (hemihydrate),CVCL_0023,32,90,test,tahoe-100m
+Lenalidomide (hemihydrate)::CVCL_0131,Lenalidomide (hemihydrate),CVCL_0131,32,91,test,tahoe-100m
+Lenalidomide (hemihydrate)::CVCL_0293,Lenalidomide (hemihydrate),CVCL_0293,32,92,test,tahoe-100m
+Lenalidomide (hemihydrate)::CVCL_0399,Lenalidomide (hemihydrate),CVCL_0399,32,93,test,tahoe-100m
+Lenalidomide (hemihydrate)::CVCL_0459,Lenalidomide (hemihydrate),CVCL_0459,32,94,test,tahoe-100m
+Lenalidomide (hemihydrate)::CVCL_0480,Lenalidomide (hemihydrate),CVCL_0480,32,95,test,tahoe-100m
+Lenalidomide (hemihydrate)::CVCL_0546,Lenalidomide (hemihydrate),CVCL_0546,32,96,test,tahoe-100m
+Lenalidomide (hemihydrate)::CVCL_1056,Lenalidomide (hemihydrate),CVCL_1056,32,97,test,tahoe-100m
+Lenalidomide (hemihydrate)::CVCL_1285,Lenalidomide (hemihydrate),CVCL_1285,32,98,test,tahoe-100m
+Lenalidomide (hemihydrate)::CVCL_1517,Lenalidomide (hemihydrate),CVCL_1517,32,99,test,tahoe-100m
+Quinestrol::CVCL_0023,Quinestrol,CVCL_0023,32,100,test,tahoe-100m
+Quinestrol::CVCL_0131,Quinestrol,CVCL_0131,32,101,test,tahoe-100m
+Quinestrol::CVCL_0293,Quinestrol,CVCL_0293,32,102,test,tahoe-100m
+Quinestrol::CVCL_0399,Quinestrol,CVCL_0399,32,103,test,tahoe-100m
+Quinestrol::CVCL_0459,Quinestrol,CVCL_0459,32,104,test,tahoe-100m
+Quinestrol::CVCL_0480,Quinestrol,CVCL_0480,32,105,test,tahoe-100m
+Quinestrol::CVCL_0546,Quinestrol,CVCL_0546,32,106,test,tahoe-100m
+Quinestrol::CVCL_1056,Quinestrol,CVCL_1056,32,107,test,tahoe-100m
+Quinestrol::CVCL_1285,Quinestrol,CVCL_1285,32,108,test,tahoe-100m
+Quinestrol::CVCL_1517,Quinestrol,CVCL_1517,32,109,test,tahoe-100m
+Triamcinolone::CVCL_0023,Triamcinolone,CVCL_0023,32,110,test,tahoe-100m
+Triamcinolone::CVCL_0131,Triamcinolone,CVCL_0131,32,111,test,tahoe-100m
+Triamcinolone::CVCL_0293,Triamcinolone,CVCL_0293,32,112,test,tahoe-100m
+Triamcinolone::CVCL_0399,Triamcinolone,CVCL_0399,32,113,test,tahoe-100m
+Triamcinolone::CVCL_0459,Triamcinolone,CVCL_0459,32,114,test,tahoe-100m
+Triamcinolone::CVCL_0480,Triamcinolone,CVCL_0480,32,115,test,tahoe-100m
+Triamcinolone::CVCL_0546,Triamcinolone,CVCL_0546,32,116,test,tahoe-100m
+Triamcinolone::CVCL_1056,Triamcinolone,CVCL_1056,32,117,test,tahoe-100m
+Triamcinolone::CVCL_1285,Triamcinolone,CVCL_1285,32,118,test,tahoe-100m
+Triamcinolone::CVCL_1517,Triamcinolone,CVCL_1517,32,119,test,tahoe-100m
+Vilanterol::CVCL_0023,Vilanterol,CVCL_0023,32,120,test,tahoe-100m
+Vilanterol::CVCL_0131,Vilanterol,CVCL_0131,32,121,test,tahoe-100m
+Vilanterol::CVCL_0293,Vilanterol,CVCL_0293,32,122,test,tahoe-100m
+Vilanterol::CVCL_0399,Vilanterol,CVCL_0399,32,123,test,tahoe-100m
+Vilanterol::CVCL_0459,Vilanterol,CVCL_0459,32,124,test,tahoe-100m
+Vilanterol::CVCL_0480,Vilanterol,CVCL_0480,32,125,test,tahoe-100m
+Vilanterol::CVCL_0546,Vilanterol,CVCL_0546,32,126,test,tahoe-100m
+Vilanterol::CVCL_1056,Vilanterol,CVCL_1056,32,127,test,tahoe-100m
+Vilanterol::CVCL_1285,Vilanterol,CVCL_1285,32,128,test,tahoe-100m
+Vilanterol::CVCL_1517,Vilanterol,CVCL_1517,32,129,test,tahoe-100m
+Vinblastine (sulfate)::CVCL_0023,Vinblastine (sulfate),CVCL_0023,32,130,test,tahoe-100m
+Vinblastine (sulfate)::CVCL_0131,Vinblastine (sulfate),CVCL_0131,32,131,test,tahoe-100m
+Vinblastine (sulfate)::CVCL_0293,Vinblastine (sulfate),CVCL_0293,32,132,test,tahoe-100m
+Vinblastine (sulfate)::CVCL_0399,Vinblastine (sulfate),CVCL_0399,32,133,test,tahoe-100m
+Vinblastine (sulfate)::CVCL_0459,Vinblastine (sulfate),CVCL_0459,32,134,test,tahoe-100m
+Vinblastine (sulfate)::CVCL_0480,Vinblastine (sulfate),CVCL_0480,32,135,test,tahoe-100m
+Vinblastine (sulfate)::CVCL_0546,Vinblastine (sulfate),CVCL_0546,32,136,test,tahoe-100m
+Vinblastine (sulfate)::CVCL_1056,Vinblastine (sulfate),CVCL_1056,32,137,test,tahoe-100m
+Vinblastine (sulfate)::CVCL_1285,Vinblastine (sulfate),CVCL_1285,32,138,test,tahoe-100m
+Vinblastine (sulfate)::CVCL_1517,Vinblastine (sulfate),CVCL_1517,32,139,test,tahoe-100m

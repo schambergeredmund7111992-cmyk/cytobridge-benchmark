@@ -1,0 +1,406 @@
+pair_id,drug_id,context_id,n_cells,pair_index,split,dataset
+2-Methoxyestradiol (2-MeOE2)::A549,2-Methoxyestradiol (2-MeOE2),A549,93,0,fit,sciplex
+2-Methoxyestradiol (2-MeOE2)::K562,2-Methoxyestradiol (2-MeOE2),K562,70,1,fit,sciplex
+2-Methoxyestradiol (2-MeOE2)::MCF7,2-Methoxyestradiol (2-MeOE2),MCF7,204,2,fit,sciplex
+A-366::A549,A-366,A549,123,3,fit,sciplex
+A-366::K562,A-366,K562,200,4,fit,sciplex
+A-366::MCF7,A-366,MCF7,360,5,fit,sciplex
+ABT-737::A549,ABT-737,A549,87,6,fit,sciplex
+ABT-737::K562,ABT-737,K562,164,7,fit,sciplex
+ABT-737::MCF7,ABT-737,MCF7,273,8,fit,sciplex
+AC480 (BMS-599626)::A549,AC480 (BMS-599626),A549,125,9,fit,sciplex
+AC480 (BMS-599626)::K562,AC480 (BMS-599626),K562,160,10,fit,sciplex
+AC480 (BMS-599626)::MCF7,AC480 (BMS-599626),MCF7,238,11,fit,sciplex
+AG-14361::A549,AG-14361,A549,104,12,fit,sciplex
+AG-14361::K562,AG-14361,K562,179,13,fit,sciplex
+AG-14361::MCF7,AG-14361,MCF7,338,14,fit,sciplex
+AG-490 (Tyrphostin B42)::A549,AG-490 (Tyrphostin B42),A549,104,15,fit,sciplex
+AG-490 (Tyrphostin B42)::K562,AG-490 (Tyrphostin B42),K562,213,16,fit,sciplex
+AG-490 (Tyrphostin B42)::MCF7,AG-490 (Tyrphostin B42),MCF7,337,17,fit,sciplex
+AICAR (Acadesine)::A549,AICAR (Acadesine),A549,144,18,fit,sciplex
+AICAR (Acadesine)::K562,AICAR (Acadesine),K562,240,19,fit,sciplex
+AICAR (Acadesine)::MCF7,AICAR (Acadesine),MCF7,257,20,fit,sciplex
+AMG-900::A549,AMG-900,A549,85,21,fit,sciplex
+AMG-900::K562,AMG-900,K562,157,22,fit,sciplex
+AMG-900::MCF7,AMG-900,MCF7,233,23,fit,sciplex
+AR-42::A549,AR-42,A549,73,24,fit,sciplex
+AR-42::K562,AR-42,K562,63,25,fit,sciplex
+AR-42::MCF7,AR-42,MCF7,231,26,fit,sciplex
+AT9283::A549,AT9283,A549,61,27,fit,sciplex
+AT9283::K562,AT9283,K562,76,28,fit,sciplex
+AT9283::MCF7,AT9283,MCF7,251,29,fit,sciplex
+Abexinostat (PCI-24781)::A549,Abexinostat (PCI-24781),A549,96,30,fit,sciplex
+Abexinostat (PCI-24781)::K562,Abexinostat (PCI-24781),K562,72,31,fit,sciplex
+Abexinostat (PCI-24781)::MCF7,Abexinostat (PCI-24781),MCF7,226,32,fit,sciplex
+Altretamine::A549,Altretamine,A549,140,33,fit,sciplex
+Altretamine::K562,Altretamine,K562,215,34,fit,sciplex
+Altretamine::MCF7,Altretamine,MCF7,262,35,fit,sciplex
+Amisulpride::A549,Amisulpride,A549,118,36,fit,sciplex
+Amisulpride::K562,Amisulpride,K562,245,37,fit,sciplex
+Amisulpride::MCF7,Amisulpride,MCF7,307,38,fit,sciplex
+Anacardic Acid::A549,Anacardic Acid,A549,106,39,fit,sciplex
+Anacardic Acid::K562,Anacardic Acid,K562,192,40,fit,sciplex
+Anacardic Acid::MCF7,Anacardic Acid,MCF7,308,41,fit,sciplex
+Aurora A Inhibitor I::A549,Aurora A Inhibitor I,A549,57,42,fit,sciplex
+Aurora A Inhibitor I::K562,Aurora A Inhibitor I,K562,133,43,fit,sciplex
+Aurora A Inhibitor I::MCF7,Aurora A Inhibitor I,MCF7,260,44,fit,sciplex
+Avagacestat (BMS-708163)::A549,Avagacestat (BMS-708163),A549,121,45,fit,sciplex
+Avagacestat (BMS-708163)::K562,Avagacestat (BMS-708163),K562,169,46,fit,sciplex
+Avagacestat (BMS-708163)::MCF7,Avagacestat (BMS-708163),MCF7,304,47,fit,sciplex
+BMS-536924::A549,BMS-536924,A549,94,48,fit,sciplex
+BMS-536924::K562,BMS-536924,K562,186,49,fit,sciplex
+BMS-536924::MCF7,BMS-536924,MCF7,190,50,fit,sciplex
+BMS-911543::A549,BMS-911543,A549,70,51,fit,sciplex
+BMS-911543::K562,BMS-911543,K562,230,52,fit,sciplex
+BMS-911543::MCF7,BMS-911543,MCF7,317,53,fit,sciplex
+BRD4770::A549,BRD4770,A549,96,54,fit,sciplex
+BRD4770::K562,BRD4770,K562,182,55,fit,sciplex
+BRD4770::MCF7,BRD4770,MCF7,308,56,fit,sciplex
+"Baricitinib (LY3009104, INCB028050)::A549","Baricitinib (LY3009104, INCB028050)",A549,86,57,fit,sciplex
+"Baricitinib (LY3009104, INCB028050)::K562","Baricitinib (LY3009104, INCB028050)",K562,216,58,fit,sciplex
+"Baricitinib (LY3009104, INCB028050)::MCF7","Baricitinib (LY3009104, INCB028050)",MCF7,319,59,fit,sciplex
+Belinostat (PXD101)::A549,Belinostat (PXD101),A549,63,60,fit,sciplex
+Belinostat (PXD101)::K562,Belinostat (PXD101),K562,63,61,fit,sciplex
+Belinostat (PXD101)::MCF7,Belinostat (PXD101),MCF7,234,62,fit,sciplex
+CEP-33779::A549,CEP-33779,A549,100,63,fit,sciplex
+CEP-33779::K562,CEP-33779,K562,173,64,fit,sciplex
+CEP-33779::MCF7,CEP-33779,MCF7,398,65,fit,sciplex
+CUDC-101::A549,CUDC-101,A549,69,66,fit,sciplex
+CUDC-101::K562,CUDC-101,K562,69,67,fit,sciplex
+CUDC-101::MCF7,CUDC-101,MCF7,306,68,fit,sciplex
+Capecitabine ::A549,Capecitabine ,A549,95,69,fit,sciplex
+Capecitabine ::K562,Capecitabine ,K562,267,70,fit,sciplex
+Capecitabine ::MCF7,Capecitabine ,MCF7,360,71,fit,sciplex
+Carmofur::A549,Carmofur,A549,69,72,fit,sciplex
+Carmofur::K562,Carmofur,K562,219,73,fit,sciplex
+Carmofur::MCF7,Carmofur,MCF7,168,74,fit,sciplex
+Cediranib (AZD2171)::A549,Cediranib (AZD2171),A549,65,75,fit,sciplex
+Cediranib (AZD2171)::K562,Cediranib (AZD2171),K562,89,76,fit,sciplex
+Cediranib (AZD2171)::MCF7,Cediranib (AZD2171),MCF7,131,77,fit,sciplex
+Celecoxib::A549,Celecoxib,A549,119,78,fit,sciplex
+Celecoxib::K562,Celecoxib,K562,224,79,fit,sciplex
+Celecoxib::MCF7,Celecoxib,MCF7,296,80,fit,sciplex
+Cimetidine ::A549,Cimetidine ,A549,90,81,fit,sciplex
+Cimetidine ::K562,Cimetidine ,K562,201,82,fit,sciplex
+Cimetidine ::MCF7,Cimetidine ,MCF7,231,83,fit,sciplex
+Clevudine ::A549,Clevudine ,A549,123,84,fit,sciplex
+Clevudine ::K562,Clevudine ,K562,211,85,fit,sciplex
+Clevudine ::MCF7,Clevudine ,MCF7,298,86,fit,sciplex
+Costunolide::A549,Costunolide,A549,91,87,fit,sciplex
+Costunolide::K562,Costunolide,K562,230,88,fit,sciplex
+Costunolide::MCF7,Costunolide,MCF7,273,89,fit,sciplex
+Cyclocytidine HCl::A549,Cyclocytidine HCl,A549,123,90,fit,sciplex
+Cyclocytidine HCl::K562,Cyclocytidine HCl,K562,220,91,fit,sciplex
+Cyclocytidine HCl::MCF7,Cyclocytidine HCl,MCF7,131,92,fit,sciplex
+Dacinostat (LAQ824)::A549,Dacinostat (LAQ824),A549,57,93,fit,sciplex
+Dacinostat (LAQ824)::K562,Dacinostat (LAQ824),K562,58,94,fit,sciplex
+Dacinostat (LAQ824)::MCF7,Dacinostat (LAQ824),MCF7,209,95,fit,sciplex
+Daphnetin::A549,Daphnetin,A549,112,96,fit,sciplex
+Daphnetin::K562,Daphnetin,K562,168,97,fit,sciplex
+Daphnetin::MCF7,Daphnetin,MCF7,282,98,fit,sciplex
+Dasatinib::A549,Dasatinib,A549,80,99,fit,sciplex
+Dasatinib::K562,Dasatinib,K562,112,100,fit,sciplex
+Dasatinib::MCF7,Dasatinib,MCF7,123,101,fit,sciplex
+Decitabine::A549,Decitabine,A549,92,102,fit,sciplex
+Decitabine::K562,Decitabine,K562,185,103,fit,sciplex
+Decitabine::MCF7,Decitabine,MCF7,226,104,fit,sciplex
+Disulfiram ::A549,Disulfiram ,A549,126,105,fit,sciplex
+Disulfiram ::K562,Disulfiram ,K562,212,106,fit,sciplex
+Disulfiram ::MCF7,Disulfiram ,MCF7,257,107,fit,sciplex
+Divalproex Sodium::A549,Divalproex Sodium,A549,69,108,fit,sciplex
+Divalproex Sodium::K562,Divalproex Sodium,K562,194,109,fit,sciplex
+Divalproex Sodium::MCF7,Divalproex Sodium,MCF7,333,110,fit,sciplex
+Droxinostat::A549,Droxinostat,A549,144,111,fit,sciplex
+Droxinostat::K562,Droxinostat,K562,160,112,fit,sciplex
+Droxinostat::MCF7,Droxinostat,MCF7,304,113,fit,sciplex
+EED226::A549,EED226,A549,79,114,fit,sciplex
+EED226::K562,EED226,K562,206,115,fit,sciplex
+EED226::MCF7,EED226,MCF7,325,116,fit,sciplex
+Ellagic acid::A549,Ellagic acid,A549,112,117,fit,sciplex
+Ellagic acid::K562,Ellagic acid,K562,246,118,fit,sciplex
+Ellagic acid::MCF7,Ellagic acid,MCF7,354,119,fit,sciplex
+Entacapone::A549,Entacapone,A549,125,120,fit,sciplex
+Entacapone::K562,Entacapone,K562,196,121,fit,sciplex
+Entacapone::MCF7,Entacapone,MCF7,306,122,fit,sciplex
+Entinostat (MS-275)::A549,Entinostat (MS-275),A549,133,123,fit,sciplex
+Entinostat (MS-275)::K562,Entinostat (MS-275),K562,111,124,fit,sciplex
+Entinostat (MS-275)::MCF7,Entinostat (MS-275),MCF7,214,125,fit,sciplex
+Enzastaurin (LY317615)::A549,Enzastaurin (LY317615),A549,162,126,fit,sciplex
+Enzastaurin (LY317615)::K562,Enzastaurin (LY317615),K562,158,127,fit,sciplex
+Enzastaurin (LY317615)::MCF7,Enzastaurin (LY317615),MCF7,375,128,fit,sciplex
+Epothilone A::A549,Epothilone A,A549,65,129,fit,sciplex
+Epothilone A::K562,Epothilone A,K562,65,130,fit,sciplex
+Epothilone A::MCF7,Epothilone A,MCF7,104,131,fit,sciplex
+Fasudil (HA-1077) HCl::A549,Fasudil (HA-1077) HCl,A549,103,132,fit,sciplex
+Fasudil (HA-1077) HCl::K562,Fasudil (HA-1077) HCl,K562,192,133,fit,sciplex
+Fasudil (HA-1077) HCl::MCF7,Fasudil (HA-1077) HCl,MCF7,376,134,fit,sciplex
+"Fedratinib (SAR302503, TG101348)::A549","Fedratinib (SAR302503, TG101348)",A549,56,135,fit,sciplex
+"Fedratinib (SAR302503, TG101348)::K562","Fedratinib (SAR302503, TG101348)",K562,64,136,fit,sciplex
+"Fedratinib (SAR302503, TG101348)::MCF7","Fedratinib (SAR302503, TG101348)",MCF7,158,137,fit,sciplex
+Filgotinib (GLPG0634)::A549,Filgotinib (GLPG0634),A549,84,138,fit,sciplex
+Filgotinib (GLPG0634)::K562,Filgotinib (GLPG0634),K562,221,139,fit,sciplex
+Filgotinib (GLPG0634)::MCF7,Filgotinib (GLPG0634),MCF7,242,140,fit,sciplex
+"Fluorouracil (5-Fluoracil, 5-FU)::A549","Fluorouracil (5-Fluoracil, 5-FU)",A549,60,141,fit,sciplex
+"Fluorouracil (5-Fluoracil, 5-FU)::K562","Fluorouracil (5-Fluoracil, 5-FU)",K562,226,142,fit,sciplex
+"Fluorouracil (5-Fluoracil, 5-FU)::MCF7","Fluorouracil (5-Fluoracil, 5-FU)",MCF7,204,143,fit,sciplex
+Fulvestrant::A549,Fulvestrant,A549,156,144,fit,sciplex
+Fulvestrant::K562,Fulvestrant,K562,214,145,fit,sciplex
+Fulvestrant::MCF7,Fulvestrant,MCF7,278,146,fit,sciplex
+G007-LK::A549,G007-LK,A549,82,147,fit,sciplex
+G007-LK::K562,G007-LK,K562,202,148,fit,sciplex
+G007-LK::MCF7,G007-LK,MCF7,277,149,fit,sciplex
+GSK J1::A549,GSK J1,A549,98,150,fit,sciplex
+GSK J1::K562,GSK J1,K562,186,151,fit,sciplex
+GSK J1::MCF7,GSK J1,MCF7,311,152,fit,sciplex
+Gandotinib (LY2784544)::A549,Gandotinib (LY2784544),A549,59,153,fit,sciplex
+Gandotinib (LY2784544)::K562,Gandotinib (LY2784544),K562,145,154,fit,sciplex
+Gandotinib (LY2784544)::MCF7,Gandotinib (LY2784544),MCF7,185,155,fit,sciplex
+Glesatinib?(MGCD265)::A549,Glesatinib?(MGCD265),A549,122,156,fit,sciplex
+Glesatinib?(MGCD265)::K562,Glesatinib?(MGCD265),K562,114,157,fit,sciplex
+Glesatinib?(MGCD265)::MCF7,Glesatinib?(MGCD265),MCF7,186,158,fit,sciplex
+INO-1001 (3-Aminobenzamide)::A549,INO-1001 (3-Aminobenzamide),A549,76,159,fit,sciplex
+INO-1001 (3-Aminobenzamide)::K562,INO-1001 (3-Aminobenzamide),K562,241,160,fit,sciplex
+INO-1001 (3-Aminobenzamide)::MCF7,INO-1001 (3-Aminobenzamide),MCF7,330,161,fit,sciplex
+IOX2::A549,IOX2,A549,144,162,fit,sciplex
+IOX2::K562,IOX2,K562,211,163,fit,sciplex
+IOX2::MCF7,IOX2,MCF7,314,164,fit,sciplex
+ITSA-1 (ITSA1)::A549,ITSA-1 (ITSA1),A549,84,165,fit,sciplex
+ITSA-1 (ITSA1)::K562,ITSA-1 (ITSA1),K562,189,166,fit,sciplex
+ITSA-1 (ITSA1)::MCF7,ITSA-1 (ITSA1),MCF7,313,167,fit,sciplex
+Ivosidenib (AG-120)::A549,Ivosidenib (AG-120),A549,52,168,fit,sciplex
+Ivosidenib (AG-120)::K562,Ivosidenib (AG-120),K562,184,169,fit,sciplex
+Ivosidenib (AG-120)::MCF7,Ivosidenib (AG-120),MCF7,189,170,fit,sciplex
+Ki16425::A549,Ki16425,A549,114,171,fit,sciplex
+Ki16425::K562,Ki16425,K562,186,172,fit,sciplex
+Ki16425::MCF7,Ki16425,MCF7,307,173,fit,sciplex
+Ki8751::A549,Ki8751,A549,125,174,fit,sciplex
+Ki8751::K562,Ki8751,K562,160,175,fit,sciplex
+Ki8751::MCF7,Ki8751,MCF7,193,176,fit,sciplex
+Lapatinib (GW-572016) Ditosylate::A549,Lapatinib (GW-572016) Ditosylate,A549,80,177,fit,sciplex
+Lapatinib (GW-572016) Ditosylate::K562,Lapatinib (GW-572016) Ditosylate,K562,178,178,fit,sciplex
+Lapatinib (GW-572016) Ditosylate::MCF7,Lapatinib (GW-572016) Ditosylate,MCF7,183,179,fit,sciplex
+Lenalidomide (CC-5013)::A549,Lenalidomide (CC-5013),A549,91,180,fit,sciplex
+Lenalidomide (CC-5013)::K562,Lenalidomide (CC-5013),K562,244,181,fit,sciplex
+Lenalidomide (CC-5013)::MCF7,Lenalidomide (CC-5013),MCF7,277,182,fit,sciplex
+Linifanib (ABT-869)::A549,Linifanib (ABT-869),A549,125,183,fit,sciplex
+Linifanib (ABT-869)::K562,Linifanib (ABT-869),K562,230,184,fit,sciplex
+Linifanib (ABT-869)::MCF7,Linifanib (ABT-869),MCF7,189,185,fit,sciplex
+"Luminespib (AUY-922, NVP-AUY922)::A549","Luminespib (AUY-922, NVP-AUY922)",A549,94,186,fit,sciplex
+"Luminespib (AUY-922, NVP-AUY922)::K562","Luminespib (AUY-922, NVP-AUY922)",K562,92,187,fit,sciplex
+"Luminespib (AUY-922, NVP-AUY922)::MCF7","Luminespib (AUY-922, NVP-AUY922)",MCF7,50,188,fit,sciplex
+MC1568::A549,MC1568,A549,85,189,fit,sciplex
+MC1568::K562,MC1568,K562,223,190,fit,sciplex
+MC1568::MCF7,MC1568,MCF7,359,191,fit,sciplex
+MK-5108 (VX-689)::A549,MK-5108 (VX-689),A549,56,192,fit,sciplex
+MK-5108 (VX-689)::K562,MK-5108 (VX-689),K562,53,193,fit,sciplex
+MK-5108 (VX-689)::MCF7,MK-5108 (VX-689),MCF7,193,194,fit,sciplex
+Maraviroc::A549,Maraviroc,A549,142,195,fit,sciplex
+Maraviroc::K562,Maraviroc,K562,192,196,fit,sciplex
+Maraviroc::MCF7,Maraviroc,MCF7,305,197,fit,sciplex
+Meprednisone::A549,Meprednisone,A549,113,198,fit,sciplex
+Meprednisone::K562,Meprednisone,K562,258,199,fit,sciplex
+Meprednisone::MCF7,Meprednisone,MCF7,279,200,fit,sciplex
+Mercaptopurine (6-MP)::A549,Mercaptopurine (6-MP),A549,129,201,fit,sciplex
+Mercaptopurine (6-MP)::K562,Mercaptopurine (6-MP),K562,165,202,fit,sciplex
+Mercaptopurine (6-MP)::MCF7,Mercaptopurine (6-MP),MCF7,153,203,fit,sciplex
+Mesna ::A549,Mesna ,A549,120,204,fit,sciplex
+Mesna ::K562,Mesna ,K562,254,205,fit,sciplex
+Mesna ::MCF7,Mesna ,MCF7,292,206,fit,sciplex
+Mocetinostat (MGCD0103)::A549,Mocetinostat (MGCD0103),A549,61,207,fit,sciplex
+Mocetinostat (MGCD0103)::K562,Mocetinostat (MGCD0103),K562,73,208,fit,sciplex
+Mocetinostat (MGCD0103)::MCF7,Mocetinostat (MGCD0103),MCF7,160,209,fit,sciplex
+Momelotinib (CYT387)::A549,Momelotinib (CYT387),A549,51,210,fit,sciplex
+Momelotinib (CYT387)::K562,Momelotinib (CYT387),K562,137,211,fit,sciplex
+Momelotinib (CYT387)::MCF7,Momelotinib (CYT387),MCF7,153,212,fit,sciplex
+Motesanib Diphosphate (AMG-706)::A549,Motesanib Diphosphate (AMG-706),A549,122,213,fit,sciplex
+Motesanib Diphosphate (AMG-706)::K562,Motesanib Diphosphate (AMG-706),K562,202,214,fit,sciplex
+Motesanib Diphosphate (AMG-706)::MCF7,Motesanib Diphosphate (AMG-706),MCF7,254,215,fit,sciplex
+NVP-BSK805 2HCl::A549,NVP-BSK805 2HCl,A549,94,216,fit,sciplex
+NVP-BSK805 2HCl::K562,NVP-BSK805 2HCl,K562,108,217,fit,sciplex
+NVP-BSK805 2HCl::MCF7,NVP-BSK805 2HCl,MCF7,269,218,fit,sciplex
+Nilotinib (AMN-107)::A549,Nilotinib (AMN-107),A549,94,219,fit,sciplex
+Nilotinib (AMN-107)::K562,Nilotinib (AMN-107),K562,138,220,fit,sciplex
+Nilotinib (AMN-107)::MCF7,Nilotinib (AMN-107),MCF7,253,221,fit,sciplex
+Nintedanib (BIBF 1120)::A549,Nintedanib (BIBF 1120),A549,85,222,fit,sciplex
+Nintedanib (BIBF 1120)::K562,Nintedanib (BIBF 1120),K562,81,223,fit,sciplex
+Nintedanib (BIBF 1120)::MCF7,Nintedanib (BIBF 1120),MCF7,135,224,fit,sciplex
+Obatoclax Mesylate (GX15-070)::A549,Obatoclax Mesylate (GX15-070),A549,123,225,fit,sciplex
+Obatoclax Mesylate (GX15-070)::K562,Obatoclax Mesylate (GX15-070),K562,91,226,fit,sciplex
+Obatoclax Mesylate (GX15-070)::MCF7,Obatoclax Mesylate (GX15-070),MCF7,165,227,fit,sciplex
+Ofloxacin::A549,Ofloxacin,A549,90,228,fit,sciplex
+Ofloxacin::K562,Ofloxacin,K562,234,229,fit,sciplex
+Ofloxacin::MCF7,Ofloxacin,MCF7,323,230,fit,sciplex
+PCI-34051::A549,PCI-34051,A549,61,231,fit,sciplex
+PCI-34051::K562,PCI-34051,K562,173,232,fit,sciplex
+PCI-34051::MCF7,PCI-34051,MCF7,198,233,fit,sciplex
+PD173074::A549,PD173074,A549,111,234,fit,sciplex
+PD173074::K562,PD173074,K562,195,235,fit,sciplex
+PD173074::MCF7,PD173074,MCF7,204,236,fit,sciplex
+PD98059::A549,PD98059,A549,149,237,fit,sciplex
+PD98059::K562,PD98059,K562,237,238,fit,sciplex
+PD98059::MCF7,PD98059,MCF7,319,239,fit,sciplex
+PF-573228::A549,PF-573228,A549,108,240,fit,sciplex
+PF-573228::K562,PF-573228,K562,159,241,fit,sciplex
+PF-573228::MCF7,PF-573228,MCF7,180,242,fit,sciplex
+PFI-1 (PF-6405761)::A549,PFI-1 (PF-6405761),A549,71,243,fit,sciplex
+PFI-1 (PF-6405761)::K562,PFI-1 (PF-6405761),K562,120,244,fit,sciplex
+PFI-1 (PF-6405761)::MCF7,PFI-1 (PF-6405761),MCF7,267,245,fit,sciplex
+PJ34::A549,PJ34,A549,85,246,fit,sciplex
+PJ34::K562,PJ34,K562,156,247,fit,sciplex
+PJ34::MCF7,PJ34,MCF7,250,248,fit,sciplex
+Panobinostat (LBH589)::A549,Panobinostat (LBH589),A549,77,249,fit,sciplex
+Panobinostat (LBH589)::K562,Panobinostat (LBH589),K562,60,250,fit,sciplex
+Panobinostat (LBH589)::MCF7,Panobinostat (LBH589),MCF7,281,251,fit,sciplex
+"Patupilone (EPO906, Epothilone B)::A549","Patupilone (EPO906, Epothilone B)",A549,91,252,fit,sciplex
+"Patupilone (EPO906, Epothilone B)::K562","Patupilone (EPO906, Epothilone B)",K562,70,253,fit,sciplex
+"Patupilone (EPO906, Epothilone B)::MCF7","Patupilone (EPO906, Epothilone B)",MCF7,96,254,fit,sciplex
+Pelitinib (EKB-569)::A549,Pelitinib (EKB-569),A549,113,255,fit,sciplex
+Pelitinib (EKB-569)::K562,Pelitinib (EKB-569),K562,105,256,fit,sciplex
+Pelitinib (EKB-569)::MCF7,Pelitinib (EKB-569),MCF7,216,257,fit,sciplex
+Pirarubicin::A549,Pirarubicin,A549,79,258,fit,sciplex
+Pirarubicin::K562,Pirarubicin,K562,132,259,fit,sciplex
+Pirarubicin::MCF7,Pirarubicin,MCF7,101,260,fit,sciplex
+Pracinostat (SB939)::A549,Pracinostat (SB939),A549,74,261,fit,sciplex
+Pracinostat (SB939)::K562,Pracinostat (SB939),K562,70,262,fit,sciplex
+Pracinostat (SB939)::MCF7,Pracinostat (SB939),MCF7,231,263,fit,sciplex
+Prednisone ::A549,Prednisone ,A549,127,264,fit,sciplex
+Prednisone ::K562,Prednisone ,K562,217,265,fit,sciplex
+Prednisone ::MCF7,Prednisone ,MCF7,286,266,fit,sciplex
+Quercetin::A549,Quercetin,A549,111,267,fit,sciplex
+Quercetin::K562,Quercetin,K562,168,268,fit,sciplex
+Quercetin::MCF7,Quercetin,MCF7,282,269,fit,sciplex
+Quisinostat (JNJ-26481585) 2HCl::A549,Quisinostat (JNJ-26481585) 2HCl,A549,64,270,fit,sciplex
+Quisinostat (JNJ-26481585) 2HCl::K562,Quisinostat (JNJ-26481585) 2HCl,K562,54,271,fit,sciplex
+Quisinostat (JNJ-26481585) 2HCl::MCF7,Quisinostat (JNJ-26481585) 2HCl,MCF7,185,272,fit,sciplex
+RG108::A549,RG108,A549,125,273,fit,sciplex
+RG108::K562,RG108,K562,184,274,fit,sciplex
+RG108::MCF7,RG108,MCF7,342,275,fit,sciplex
+Raltitrexed::A549,Raltitrexed,A549,141,276,fit,sciplex
+Raltitrexed::K562,Raltitrexed,K562,211,277,fit,sciplex
+Raltitrexed::MCF7,Raltitrexed,MCF7,168,278,fit,sciplex
+Ramelteon::A549,Ramelteon,A549,122,279,fit,sciplex
+Ramelteon::K562,Ramelteon,K562,252,280,fit,sciplex
+Ramelteon::MCF7,Ramelteon,MCF7,299,281,fit,sciplex
+Regorafenib (BAY 73-4506)::A549,Regorafenib (BAY 73-4506),A549,107,282,fit,sciplex
+Regorafenib (BAY 73-4506)::K562,Regorafenib (BAY 73-4506),K562,105,283,fit,sciplex
+Regorafenib (BAY 73-4506)::MCF7,Regorafenib (BAY 73-4506),MCF7,168,284,fit,sciplex
+Resveratrol::A549,Resveratrol,A549,94,285,fit,sciplex
+Resveratrol::K562,Resveratrol,K562,221,286,fit,sciplex
+Resveratrol::MCF7,Resveratrol,MCF7,314,287,fit,sciplex
+"Roscovitine (Seliciclib,CYC202)::A549","Roscovitine (Seliciclib,CYC202)",A549,132,288,fit,sciplex
+"Roscovitine (Seliciclib,CYC202)::K562","Roscovitine (Seliciclib,CYC202)",K562,231,289,fit,sciplex
+"Roscovitine (Seliciclib,CYC202)::MCF7","Roscovitine (Seliciclib,CYC202)",MCF7,289,290,fit,sciplex
+Roxadustat (FG-4592)::A549,Roxadustat (FG-4592),A549,101,291,fit,sciplex
+Roxadustat (FG-4592)::K562,Roxadustat (FG-4592),K562,228,292,fit,sciplex
+Roxadustat (FG-4592)::MCF7,Roxadustat (FG-4592),MCF7,323,293,fit,sciplex
+Ruxolitinib (INCB018424)::A549,Ruxolitinib (INCB018424),A549,76,294,fit,sciplex
+Ruxolitinib (INCB018424)::K562,Ruxolitinib (INCB018424),K562,228,295,fit,sciplex
+Ruxolitinib (INCB018424)::MCF7,Ruxolitinib (INCB018424),MCF7,315,296,fit,sciplex
+S-Ruxolitinib (INCB018424)::A549,S-Ruxolitinib (INCB018424),A549,116,297,fit,sciplex
+S-Ruxolitinib (INCB018424)::K562,S-Ruxolitinib (INCB018424),K562,206,298,fit,sciplex
+S-Ruxolitinib (INCB018424)::MCF7,S-Ruxolitinib (INCB018424),MCF7,335,299,fit,sciplex
+S3I-201::A549,S3I-201,A549,101,300,fit,sciplex
+S3I-201::K562,S3I-201,K562,252,301,fit,sciplex
+S3I-201::MCF7,S3I-201,MCF7,269,302,fit,sciplex
+SB431542::A549,SB431542,A549,160,303,fit,sciplex
+SB431542::K562,SB431542,K562,288,304,fit,sciplex
+SB431542::MCF7,SB431542,MCF7,272,305,fit,sciplex
+SGI-1776 free base::A549,SGI-1776 free base,A549,77,306,fit,sciplex
+SGI-1776 free base::K562,SGI-1776 free base,K562,52,307,fit,sciplex
+SGI-1776 free base::MCF7,SGI-1776 free base,MCF7,232,308,fit,sciplex
+SNS-314::A549,SNS-314,A549,74,309,fit,sciplex
+SNS-314::K562,SNS-314,K562,151,310,fit,sciplex
+SNS-314::MCF7,SNS-314,MCF7,193,311,fit,sciplex
+SRT3025 HCl::A549,SRT3025 HCl,A549,62,312,fit,sciplex
+SRT3025 HCl::K562,SRT3025 HCl,K562,180,313,fit,sciplex
+SRT3025 HCl::MCF7,SRT3025 HCl,MCF7,302,314,fit,sciplex
+Selisistat (EX 527)::A549,Selisistat (EX 527),A549,112,315,fit,sciplex
+Selisistat (EX 527)::K562,Selisistat (EX 527),K562,237,316,fit,sciplex
+Selisistat (EX 527)::MCF7,Selisistat (EX 527),MCF7,325,317,fit,sciplex
+Sirtinol::A549,Sirtinol,A549,135,318,fit,sciplex
+Sirtinol::K562,Sirtinol,K562,240,319,fit,sciplex
+Sirtinol::MCF7,Sirtinol,MCF7,300,320,fit,sciplex
+Sodium Phenylbutyrate::A549,Sodium Phenylbutyrate,A549,124,321,fit,sciplex
+Sodium Phenylbutyrate::K562,Sodium Phenylbutyrate,K562,186,322,fit,sciplex
+Sodium Phenylbutyrate::MCF7,Sodium Phenylbutyrate,MCF7,287,323,fit,sciplex
+Sorafenib Tosylate::A549,Sorafenib Tosylate,A549,121,324,fit,sciplex
+Sorafenib Tosylate::K562,Sorafenib Tosylate,K562,104,325,fit,sciplex
+Sorafenib Tosylate::MCF7,Sorafenib Tosylate,MCF7,240,326,fit,sciplex
+Streptozotocin (STZ)::A549,Streptozotocin (STZ),A549,99,327,fit,sciplex
+Streptozotocin (STZ)::K562,Streptozotocin (STZ),K562,230,328,fit,sciplex
+Streptozotocin (STZ)::MCF7,Streptozotocin (STZ),MCF7,342,329,fit,sciplex
+TAK-901::A549,TAK-901,A549,64,330,fit,sciplex
+TAK-901::K562,TAK-901,K562,86,331,fit,sciplex
+TAK-901::MCF7,TAK-901,MCF7,65,332,fit,sciplex
+TG101209::A549,TG101209,A549,57,333,fit,sciplex
+TG101209::K562,TG101209,K562,76,334,fit,sciplex
+TG101209::MCF7,TG101209,MCF7,155,335,fit,sciplex
+TGX-221::A549,TGX-221,A549,107,336,fit,sciplex
+TGX-221::K562,TGX-221,K562,208,337,fit,sciplex
+TGX-221::MCF7,TGX-221,MCF7,300,338,fit,sciplex
+TMP195::A549,TMP195,A549,90,339,fit,sciplex
+TMP195::K562,TMP195,K562,195,340,fit,sciplex
+TMP195::MCF7,TMP195,MCF7,278,341,fit,sciplex
+Tanespimycin (17-AAG)::A549,Tanespimycin (17-AAG),A549,63,342,fit,sciplex
+Tanespimycin (17-AAG)::K562,Tanespimycin (17-AAG),K562,90,343,fit,sciplex
+Tanespimycin (17-AAG)::MCF7,Tanespimycin (17-AAG),MCF7,77,344,fit,sciplex
+Tazemetostat (EPZ-6438)::A549,Tazemetostat (EPZ-6438),A549,100,345,fit,sciplex
+Tazemetostat (EPZ-6438)::K562,Tazemetostat (EPZ-6438),K562,214,346,fit,sciplex
+Tazemetostat (EPZ-6438)::MCF7,Tazemetostat (EPZ-6438),MCF7,331,347,fit,sciplex
+Thiotepa::A549,Thiotepa,A549,80,348,fit,sciplex
+Thiotepa::K562,Thiotepa,K562,243,349,fit,sciplex
+Thiotepa::MCF7,Thiotepa,MCF7,240,350,fit,sciplex
+Tie2 kinase inhibitor::A549,Tie2 kinase inhibitor,A549,179,351,fit,sciplex
+Tie2 kinase inhibitor::K562,Tie2 kinase inhibitor,K562,254,352,fit,sciplex
+Tie2 kinase inhibitor::MCF7,Tie2 kinase inhibitor,MCF7,258,353,fit,sciplex
+Tofacitinib (CP-690550) Citrate::A549,Tofacitinib (CP-690550) Citrate,A549,82,354,fit,sciplex
+Tofacitinib (CP-690550) Citrate::K562,Tofacitinib (CP-690550) Citrate,K562,195,355,fit,sciplex
+Tofacitinib (CP-690550) Citrate::MCF7,Tofacitinib (CP-690550) Citrate,MCF7,282,356,fit,sciplex
+Toremifene Citrate::A549,Toremifene Citrate,A549,54,357,fit,sciplex
+Toremifene Citrate::K562,Toremifene Citrate,K562,153,358,fit,sciplex
+Toremifene Citrate::MCF7,Toremifene Citrate,MCF7,244,359,fit,sciplex
+"Tozasertib (VX-680, MK-0457)::A549","Tozasertib (VX-680, MK-0457)",A549,61,360,fit,sciplex
+"Tozasertib (VX-680, MK-0457)::K562","Tozasertib (VX-680, MK-0457)",K562,121,361,fit,sciplex
+"Tozasertib (VX-680, MK-0457)::MCF7","Tozasertib (VX-680, MK-0457)",MCF7,212,362,fit,sciplex
+Trametinib (GSK1120212)::A549,Trametinib (GSK1120212),A549,92,363,fit,sciplex
+Trametinib (GSK1120212)::K562,Trametinib (GSK1120212),K562,97,364,fit,sciplex
+Trametinib (GSK1120212)::MCF7,Trametinib (GSK1120212),MCF7,187,365,fit,sciplex
+Tranylcypromine (2-PCPA) HCl::A549,Tranylcypromine (2-PCPA) HCl,A549,106,366,fit,sciplex
+Tranylcypromine (2-PCPA) HCl::K562,Tranylcypromine (2-PCPA) HCl,K562,192,367,fit,sciplex
+Tranylcypromine (2-PCPA) HCl::MCF7,Tranylcypromine (2-PCPA) HCl,MCF7,332,368,fit,sciplex
+Triamcinolone Acetonide::A549,Triamcinolone Acetonide,A549,70,369,fit,sciplex
+Triamcinolone Acetonide::K562,Triamcinolone Acetonide,K562,277,370,fit,sciplex
+Triamcinolone Acetonide::MCF7,Triamcinolone Acetonide,MCF7,346,371,fit,sciplex
+Trichostatin A (TSA)::A549,Trichostatin A (TSA),A549,113,372,fit,sciplex
+Trichostatin A (TSA)::K562,Trichostatin A (TSA),K562,74,373,fit,sciplex
+Trichostatin A (TSA)::MCF7,Trichostatin A (TSA),MCF7,195,374,fit,sciplex
+Tucidinostat (Chidamide)::A549,Tucidinostat (Chidamide),A549,79,375,fit,sciplex
+Tucidinostat (Chidamide)::K562,Tucidinostat (Chidamide),K562,119,376,fit,sciplex
+Tucidinostat (Chidamide)::MCF7,Tucidinostat (Chidamide),MCF7,241,377,fit,sciplex
+UNC0631::A549,UNC0631,A549,56,378,fit,sciplex
+UNC0631::K562,UNC0631,K562,213,379,fit,sciplex
+UNC0631::MCF7,UNC0631,MCF7,288,380,fit,sciplex
+UNC1999::A549,UNC1999,A549,74,381,fit,sciplex
+UNC1999::K562,UNC1999,K562,185,382,fit,sciplex
+UNC1999::MCF7,UNC1999,MCF7,286,383,fit,sciplex
+Valproic acid sodium salt (Sodium valproate)::A549,Valproic acid sodium salt (Sodium valproate),A549,186,384,fit,sciplex
+Valproic acid sodium salt (Sodium valproate)::K562,Valproic acid sodium salt (Sodium valproate),K562,240,385,fit,sciplex
+Valproic acid sodium salt (Sodium valproate)::MCF7,Valproic acid sodium salt (Sodium valproate),MCF7,278,386,fit,sciplex
+Vandetanib (ZD6474)::A549,Vandetanib (ZD6474),A549,52,387,fit,sciplex
+Vandetanib (ZD6474)::K562,Vandetanib (ZD6474),K562,88,388,fit,sciplex
+Vandetanib (ZD6474)::MCF7,Vandetanib (ZD6474),MCF7,126,389,fit,sciplex
+Veliparib (ABT-888)::A549,Veliparib (ABT-888),A549,99,390,fit,sciplex
+Veliparib (ABT-888)::K562,Veliparib (ABT-888),K562,220,391,fit,sciplex
+Veliparib (ABT-888)::MCF7,Veliparib (ABT-888),MCF7,182,392,fit,sciplex
+WHI-P154::A549,WHI-P154,A549,84,393,fit,sciplex
+WHI-P154::K562,WHI-P154,K562,169,394,fit,sciplex
+WHI-P154::MCF7,WHI-P154,MCF7,339,395,fit,sciplex
+WP1066::A549,WP1066,A549,115,396,fit,sciplex
+WP1066::K562,WP1066,K562,207,397,fit,sciplex
+WP1066::MCF7,WP1066,MCF7,362,398,fit,sciplex
+XAV-939::A549,XAV-939,A549,95,399,fit,sciplex
+XAV-939::K562,XAV-939,K562,185,400,fit,sciplex
+XAV-939::MCF7,XAV-939,MCF7,247,401,fit,sciplex
+Zileuton::A549,Zileuton,A549,79,402,fit,sciplex
+Zileuton::K562,Zileuton,K562,247,403,fit,sciplex
+Zileuton::MCF7,Zileuton,MCF7,267,404,fit,sciplex

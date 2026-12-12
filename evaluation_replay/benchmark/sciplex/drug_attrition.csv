@@ -1,0 +1,35 @@
+drug_id,canonical_smiles,reason_code,context,batch,observed,required
+AZ 960,Cc1cc(Nc2nc(NC(C)c3ccc(F)cc3)c(C#N)cc2F)n[nH]1,insufficient_treated_cells,A549,,45,50
+AZD1480,Cc1cc(Nc2nc(NC(C)c3ncc(F)cn3)ncc2Cl)n[nH]1,insufficient_treated_cells,A549,,46,50
+Alisertib (MLN8237),COc1cc(Nc2ncc3c(n2)-c2ccc(Cl)cc2C(c2c(F)cccc2OC)=NC3)ccc1C(=O)O,insufficient_treated_cells,A549,,25,50
+Alvespimycin (17-DMAG) HCl,COC1C=CC=C(C)C(=O)NC2=CC(=O)C(NCCN(C)C)=C(CC(C)CC(OC)C(O)C(C)C=C(C)C1OC(N)=O)C2=O.Cl,insufficient_treated_cells,MCF7,,5,50
+BMS-265246,CCCCOc1c(C(=O)c2c(F)cc(C)cc2F)cnc2n[nH]cc12,insufficient_treated_cells,A549,,22,50
+BMS-754807,CC1(C(=O)Nc2ccc(F)nc2)CCCN1c1nc(Nc2cc(C3CC3)[nH]n2)c2cccn2n1,insufficient_treated_cells,A549,,48,50
+Barasertib (AZD1152-HQPA),CCN(CCO)CCCOc1ccc2c(Nc3cc(CC(=O)Nc4cccc(F)c4)[nH]n3)ncnc2c1,insufficient_treated_cells,A549,,32,50
+Bisindolylmaleimide IX (Ro 31-8220 Mesylate),CS(=O)(=O)O.Cn1cc(C2=C(c3cn(CCCSC(=N)N)c4ccccc34)C(=O)NC2=O)c2ccccc21,insufficient_treated_cells,K562,,16,50
+Bisindolylmaleimide IX (Ro 31-8220 Mesylate),CS(=O)(=O)O.Cn1cc(C2=C(c3cn(CCCSC(=N)N)c4ccccc34)C(=O)NC2=O)c2ccccc21,insufficient_treated_cells,MCF7,,6,50
+Bisindolylmaleimide IX (Ro 31-8220 Mesylate),CS(=O)(=O)O.Cn1cc(C2=C(c3cn(CCCSC(=N)N)c4ccccc34)C(=O)NC2=O)c2ccccc21,missing_required_context,A549,,0,50
+Bosutinib (SKI-606),COc1cc(Nc2c(C#N)cnc3cc(OCCCN4CCN(C)CC4)c(OC)cc23)c(Cl)cc1Cl,insufficient_treated_cells,K562,,49,50
+CUDC-907,COc1ccc(-c2nc(N3CCOCC3)c3sc(CN(C)c4ncc(C(=O)NO)cn4)cc3n2)cn1,insufficient_treated_cells,A549,,28,50
+CUDC-907,COc1ccc(-c2nc(N3CCOCC3)c3sc(CN(C)c4ncc(C(=O)NO)cn4)cc3n2)cn1,insufficient_treated_cells,K562,,35,50
+"Cerdulatinib (PRT062070, PRT2070)",CCS(=O)(=O)N1CCN(c2ccc(Nc3ncc(C(N)=O)c(NC4CC4)n3)cc2)CC1.Cl,insufficient_treated_cells,A549,,42,50
+Crizotinib (PF-02341066),CC(Oc1cc(-c2cnn(C3CCNCC3)c2)cnc1N)c1c(Cl)ccc(F)c1Cl,insufficient_treated_cells,A549,,42,50
+Danusertib (PHA-739358),COC(C(=O)N1Cc2[nH]nc(NC(=O)c3ccc(N4CCN(C)CC4)cc3)c2C1)c1ccccc1,insufficient_treated_cells,A549,,36,50
+ENMD-2076,Cc1cc(Nc2cc(N3CCN(C)CC3)nc(C=Cc3ccccc3)n2)n[nH]1,insufficient_treated_cells,A549,,30,50
+ENMD-2076 L-(+)-Tartaric acid ,Cc1cc(Nc2cc(N3CCN(C)CC3)nc(C=Cc3ccccc3)n2)n[nH]1.O=C(O)C(O)C(O)C(=O)O,insufficient_treated_cells,A549,,35,50
+Flavopiridol HCl,CN1CCC(c2c(O)cc(O)c3c(=O)cc(-c4ccccc4Cl)oc23)C(O)C1.Cl,insufficient_treated_cells,K562,,10,50
+Flavopiridol HCl,CN1CCC(c2c(O)cc(O)c3c(=O)cc(-c4ccccc4Cl)oc23)C(O)C1.Cl,insufficient_treated_cells,MCF7,,3,50
+GSK1070916,CCn1cc(-c2ccnc3[nH]c(-c4cccc(CN(C)C)c4)cc23)c(-c2ccc(NC(=O)N(C)C)cc2)n1,insufficient_treated_cells,A549,,30,50
+Hesperadin,CCS(=O)(=O)Nc1ccc2[nH]c(O)c(C(=Nc3ccc(CN4CCCCC4)cc3)c3ccccc3)c2c1,insufficient_treated_cells,A549,,25,50
+JNJ-7706621,Nc1nc(Nc2ccc(S(N)(=O)=O)cc2)nn1C(=O)c1c(F)cccc1F,insufficient_treated_cells,A549,,32,50
+KW-2449,O=C(c1ccc(C=Cc2n[nH]c3ccccc23)cc1)N1CCNCC1,insufficient_treated_cells,A549,,29,50
+MLN8054,O=C(O)c1ccc(Nc2ncc3c(n2)-c2ccc(Cl)cc2C(c2c(F)cccc2F)=NC3)cc1,insufficient_treated_cells,A549,,40,50
+Navitoclax (ABT-263),CC1(C)CCC(c2ccc(Cl)cc2)=C(CN2CCN(c3ccc(C(=O)NS(=O)(=O)c4ccc(NC(CCN5CCOCC5)CSc5ccccc5)c(S(=O)(=O)C(F)(F)F)c4)cc3)CC2)C1,insufficient_treated_cells,K562,,46,50
+PHA-680632,CCc1cccc(CC)c1NC(=O)N1Cc2[nH]nc(NC(=O)c3ccc(N4CCN(C)CC4)cc3)c2C1,insufficient_treated_cells,A549,,35,50
+Rigosertib (ON-01910),COc1cc(OC)c(C=CS(=O)(=O)Cc2ccc(OC)c(NCC(=O)[O-])c2)c(OC)c1.[Na+],insufficient_treated_cells,A549,,21,50
+"Rucaparib (AG-014699,PF-01367338) phosphate",CNCc1ccc(-c2[nH]c3cc(F)cc4c3c2CCNC4=O)cc1.O=P(O)(O)O,insufficient_treated_cells,A549,,42,50
+SRT1720 HCl,Cl.O=C(Nc1ccccc1-c1cn2c(CN3CCNCC3)csc2n1)c1cnc2ccccc2n1,insufficient_treated_cells,K562,,46,50
+UNC0379,COc1cc2nc(N3CCCC3)nc(NCCCCCN3CCCC3)c2cc1OC,insufficient_treated_cells,A549,,12,50
+YM155 (Sepantronium Bromide),COCCn1c2c([n+](Cc3cnccn3)c1C)C(=O)c1ccccc1C2=O.[Br-],insufficient_treated_cells,A549,,2,50
+YM155 (Sepantronium Bromide),COCCn1c2c([n+](Cc3cnccn3)c1C)C(=O)c1ccccc1C2=O.[Br-],insufficient_treated_cells,MCF7,,10,50
+ZM 447439,COc1cc2c(Nc3ccc(NC(=O)c4ccccc4)cc3)ncnc2cc1OCCCN1CCOCC1,insufficient_treated_cells,A549,,41,50

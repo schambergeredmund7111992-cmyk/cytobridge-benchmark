@@ -1,0 +1,120 @@
+{
+  "all_pass": true,
+  "fit_cells": 25340,
+  "fit_pairs": 796,
+  "gene_count": 2101,
+  "new_panel_sizes": {
+    "CVCL_0023": 500,
+    "CVCL_0131": 500,
+    "CVCL_0293": 500,
+    "CVCL_0399": 500,
+    "CVCL_0459": 500,
+    "CVCL_0480": 500,
+    "CVCL_0546": 500,
+    "CVCL_1056": 500,
+    "CVCL_1285": 500,
+    "CVCL_1517": 500
+  },
+  "old_panel_contexts": 10,
+  "old_panel_sizes": {
+    "CVCL_0023": 500,
+    "CVCL_0131": 500,
+    "CVCL_0293": 500,
+    "CVCL_0399": 500,
+    "CVCL_0459": 500,
+    "CVCL_0480": 500,
+    "CVCL_0546": 500,
+    "CVCL_1056": 500,
+    "CVCL_1285": 500,
+    "CVCL_1517": 500
+  },
+  "pathway_names": 50,
+  "pathway_shape": [
+    25340,
+    50
+  ],
+  "rng_note": "GSEA ties use stable mergesort on the fixed gene order; fit responses only.",
+  "sample_count_checks": [
+    {
+      "max_abs_diff": 0.0,
+      "pass_": true,
+      "row": 21952,
+      "split": "fit"
+    },
+    {
+      "max_abs_diff": 0.0,
+      "pass_": true,
+      "row": 4830,
+      "split": "fit"
+    },
+    {
+      "max_abs_diff": 0.0,
+      "pass_": true,
+      "row": 7427,
+      "split": "fit"
+    },
+    {
+      "max_abs_diff": 0.0,
+      "pass_": true,
+      "row": 16657,
+      "split": "fit"
+    },
+    {
+      "max_abs_diff": 0.0,
+      "pass_": true,
+      "row": 21878,
+      "split": "fit"
+    },
+    {
+      "max_abs_diff": 0.0,
+      "pass_": true,
+      "row": 2571,
+      "split": "test"
+    },
+    {
+      "max_abs_diff": 0.0,
+      "pass_": true,
+      "row": 407,
+      "split": "test"
+    },
+    {
+      "max_abs_diff": 0.0,
+      "pass_": true,
+      "row": 4300,
+      "split": "test"
+    },
+    {
+      "max_abs_diff": 0.0,
+      "pass_": true,
+      "row": 2053,
+      "split": "test"
+    },
+    {
+      "max_abs_diff": 0.0,
+      "pass_": true,
+      "row": 4177,
+      "split": "test"
+    }
+  ],
+  "sample_target_checks": [
+    {
+      "max_abs_diff": 0.0,
+      "pair_id": "Adenosine::CVCL_0480",
+      "pass_": true
+    },
+    {
+      "max_abs_diff": 0.0,
+      "pair_id": "Salicylic acid::CVCL_0023",
+      "pass_": true
+    },
+    {
+      "max_abs_diff": 0.0,
+      "pair_id": "Goserelin (acetate)::CVCL_1056",
+      "pass_": true
+    }
+  ],
+  "target_indices_unique": true,
+  "test_cells": 4468,
+  "test_pairs": 140,
+  "vehicle_input_truth_overlap": 0
+}

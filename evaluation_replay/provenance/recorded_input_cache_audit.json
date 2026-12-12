@@ -1,0 +1,20 @@
+{
+  "cache": "/root/sciplex_human_trained_random_closeout_20261103/cache/random_tokens_human_seed11.npz",
+  "cache_sha256": "33d04e1766c701d816d298f6ebfd3271e92df548b51c6f859f5a2933bbfacff7",
+  "drug_id": "TAK-901",
+  "drug_index": 156,
+  "masks_shape": [
+    188,
+    128
+  ],
+  "n_drugs": 188,
+  "note": "same cache file is the training and inference entry; mask is the frozen MolFormer length/padding mask",
+  "randomize_drug_emb": false,
+  "seed": 11,
+  "status": "pass",
+  "tokens_shape": [
+    188,
+    128,
+    768
+  ]
+}

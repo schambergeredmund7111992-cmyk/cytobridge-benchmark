@@ -1,0 +1,27 @@
+{
+  "best": null,
+  "config_id": "biolord_02",
+  "evaluations": [],
+  "mode": "final_refit",
+  "model": "biolord",
+  "official_source_commits": {
+    "biolord": "b7688790e49728d7f8d0906b980a629de484b19b",
+    "biolord_reproducibility": "16bfefccc0caa013b11d222f9b02aaf535807f85"
+  },
+  "prediction": {
+    "genes": 2148,
+    "negative_fraction": 0.26449801533674805,
+    "rows": 13518
+  },
+  "schema_version": 1,
+  "seed": 67,
+  "selected_epoch": 440,
+  "source_hashes": {
+    "export": "05df2bf2bec5028b3c463791c9fc2a363ae6417cf1d25ef527f8caa4952c3775",
+    "gene_panels": "88976feadcba19df1ca295d95856359bcbc5deca5f2ba7a2f11df50b8f4e2b44",
+    "manifest": "193abf21f726de1679f17fcd7b559a3e784962dae3c083ec6fab9db4890b2857",
+    "sweeps": "0d1fee26b4fd4bf8a5016cd48adfe41f1c9019dd33fe176c19724c684a8024c3",
+    "treated_counts": "eaa23036b4d6c351b16705cecea5ee1d59290a4299b3f2a9388282e6269ad0f8",
+    "truth_control_counts": "08042597618e424d39e485e0ba4f1b037c43d8e80302374eb963ab356a537dcb"
+  }
+}

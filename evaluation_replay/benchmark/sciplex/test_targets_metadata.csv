@@ -1,0 +1,73 @@
+pair_id,drug_id,context_id,n_cells,pair_index,split,dataset
+(+)-JQ1::A549,(+)-JQ1,A549,135,0,test,sciplex
+(+)-JQ1::K562,(+)-JQ1,K562,110,1,test,sciplex
+(+)-JQ1::MCF7,(+)-JQ1,MCF7,279,2,test,sciplex
+Alendronate sodium trihydrate::A549,Alendronate sodium trihydrate,A549,78,3,test,sciplex
+Alendronate sodium trihydrate::K562,Alendronate sodium trihydrate,K562,227,4,test,sciplex
+Alendronate sodium trihydrate::MCF7,Alendronate sodium trihydrate,MCF7,225,5,test,sciplex
+Aminoglutethimide ::A549,Aminoglutethimide ,A549,120,6,test,sciplex
+Aminoglutethimide ::K562,Aminoglutethimide ,K562,243,7,test,sciplex
+Aminoglutethimide ::MCF7,Aminoglutethimide ,MCF7,357,8,test,sciplex
+Andarine::A549,Andarine,A549,141,9,test,sciplex
+Andarine::K562,Andarine,K562,226,10,test,sciplex
+Andarine::MCF7,Andarine,MCF7,333,11,test,sciplex
+Azacitidine ::A549,Azacitidine ,A549,149,12,test,sciplex
+Azacitidine ::K562,Azacitidine ,K562,195,13,test,sciplex
+Azacitidine ::MCF7,Azacitidine ,MCF7,286,14,test,sciplex
+Busulfan ::A549,Busulfan ,A549,93,15,test,sciplex
+Busulfan ::K562,Busulfan ,K562,227,16,test,sciplex
+Busulfan ::MCF7,Busulfan ,MCF7,330,17,test,sciplex
+CYC116::A549,CYC116,A549,59,18,test,sciplex
+CYC116::K562,CYC116,K562,158,19,test,sciplex
+CYC116::MCF7,CYC116,MCF7,167,20,test,sciplex
+Curcumin::A549,Curcumin,A549,96,21,test,sciplex
+Curcumin::K562,Curcumin,K562,214,22,test,sciplex
+Curcumin::MCF7,Curcumin,MCF7,316,23,test,sciplex
+FLLL32::A549,FLLL32,A549,101,24,test,sciplex
+FLLL32::K562,FLLL32,K562,92,25,test,sciplex
+FLLL32::MCF7,FLLL32,MCF7,356,26,test,sciplex
+GSK-LSD1 2HCl::A549,GSK-LSD1 2HCl,A549,90,27,test,sciplex
+GSK-LSD1 2HCl::K562,GSK-LSD1 2HCl,K562,191,28,test,sciplex
+GSK-LSD1 2HCl::MCF7,GSK-LSD1 2HCl,MCF7,324,29,test,sciplex
+Givinostat (ITF2357)::A549,Givinostat (ITF2357),A549,72,30,test,sciplex
+Givinostat (ITF2357)::K562,Givinostat (ITF2357),K562,72,31,test,sciplex
+Givinostat (ITF2357)::MCF7,Givinostat (ITF2357),MCF7,295,32,test,sciplex
+Iniparib (BSI-201)::A549,Iniparib (BSI-201),A549,76,33,test,sciplex
+Iniparib (BSI-201)::K562,Iniparib (BSI-201),K562,202,34,test,sciplex
+Iniparib (BSI-201)::MCF7,Iniparib (BSI-201),MCF7,313,35,test,sciplex
+JNJ-26854165 (Serdemetan)::A549,JNJ-26854165 (Serdemetan),A549,83,36,test,sciplex
+JNJ-26854165 (Serdemetan)::K562,JNJ-26854165 (Serdemetan),K562,205,37,test,sciplex
+JNJ-26854165 (Serdemetan)::MCF7,JNJ-26854165 (Serdemetan),MCF7,262,38,test,sciplex
+Lomustine ::A549,Lomustine ,A549,117,39,test,sciplex
+Lomustine ::K562,Lomustine ,K562,185,40,test,sciplex
+Lomustine ::MCF7,Lomustine ,MCF7,287,41,test,sciplex
+M344::A549,M344,A549,79,42,test,sciplex
+M344::K562,M344,K562,60,43,test,sciplex
+M344::MCF7,M344,MCF7,263,44,test,sciplex
+MK-0752::A549,MK-0752,A549,163,45,test,sciplex
+MK-0752::K562,MK-0752,K562,219,46,test,sciplex
+MK-0752::MCF7,MK-0752,MCF7,235,47,test,sciplex
+PF-3845::A549,PF-3845,A549,125,48,test,sciplex
+PF-3845::K562,PF-3845,K562,218,49,test,sciplex
+PF-3845::MCF7,PF-3845,MCF7,286,50,test,sciplex
+Resminostat::A549,Resminostat,A549,64,51,test,sciplex
+Resminostat::K562,Resminostat,K562,100,52,test,sciplex
+Resminostat::MCF7,Resminostat,MCF7,211,53,test,sciplex
+SL-327::A549,SL-327,A549,124,54,test,sciplex
+SL-327::K562,SL-327,K562,212,55,test,sciplex
+SL-327::MCF7,SL-327,MCF7,234,56,test,sciplex
+SRT2104 (GSK2245840)::A549,SRT2104 (GSK2245840),A549,112,57,test,sciplex
+SRT2104 (GSK2245840)::K562,SRT2104 (GSK2245840),K562,235,58,test,sciplex
+SRT2104 (GSK2245840)::MCF7,SRT2104 (GSK2245840),MCF7,331,59,test,sciplex
+Tacedinaline (CI994)::A549,Tacedinaline (CI994),A549,93,60,test,sciplex
+Tacedinaline (CI994)::K562,Tacedinaline (CI994),K562,127,61,test,sciplex
+Tacedinaline (CI994)::MCF7,Tacedinaline (CI994),MCF7,281,62,test,sciplex
+"Temsirolimus (CCI-779, NSC 683864)::A549","Temsirolimus (CCI-779, NSC 683864)",A549,98,63,test,sciplex
+"Temsirolimus (CCI-779, NSC 683864)::K562","Temsirolimus (CCI-779, NSC 683864)",K562,139,64,test,sciplex
+"Temsirolimus (CCI-779, NSC 683864)::MCF7","Temsirolimus (CCI-779, NSC 683864)",MCF7,250,65,test,sciplex
+Thalidomide::A549,Thalidomide,A549,96,66,test,sciplex
+Thalidomide::K562,Thalidomide,K562,219,67,test,sciplex
+Thalidomide::MCF7,Thalidomide,MCF7,292,68,test,sciplex
+Tubastatin A HCl::A549,Tubastatin A HCl,A549,87,69,test,sciplex
+Tubastatin A HCl::K562,Tubastatin A HCl,K562,197,70,test,sciplex
+Tubastatin A HCl::MCF7,Tubastatin A HCl,MCF7,281,71,test,sciplex

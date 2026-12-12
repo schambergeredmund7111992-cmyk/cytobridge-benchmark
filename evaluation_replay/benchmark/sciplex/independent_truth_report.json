@@ -1,0 +1,13 @@
+{
+  "n_items": 144,
+  "n_drugs": 24,
+  "n_genes": 2148,
+  "independent_item_truth_vs_saved_max_abs": 0.0,
+  "source_count_arrays_vs_original_mixed_human_prefix_max_abs": {
+    "treated": 0.0,
+    "truth_control": 0.0,
+    "input_control": 0.0
+  },
+  "source": "separate benchmark cell-level counts and per-cell test manifest; no prediction array used to construct targets",
+  "independence_limit": "reconstruction from frozen count export, not reprocessing FASTQ"
+}

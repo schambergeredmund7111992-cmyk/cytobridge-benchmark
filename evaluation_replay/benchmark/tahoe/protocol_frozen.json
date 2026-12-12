@@ -1,0 +1,54 @@
+{
+  "design": "in-dataset Tahoe drug-disjoint external retraining; not sci-Plex zero-shot",
+  "frozen_at_utc": "2026-11-03T04:15:53.869315+00:00",
+  "gene_space": "2101 measured human genes (2148 human features from the frozen 3000; 47 unresolved excluded; 852 mouse excluded)",
+  "hashes": {
+    "fit_pathway_gsea": "139052b331f6aa21eb5a807c38220b0db2be28bec871f4558010f18e8ebd42aa",
+    "fit_targets": "eb6cfbeca5caa6f718b09e876acae78ff39e6e57d11ede4623b586553f9b75f5",
+    "gene_mapping_verified": "ba448d6ef795d854df722d89d35da9022e3acd640fa436e3df85d33de4671d3b",
+    "gene_order": "c1c0be54dadffd16cfe8ec7570851c4147e9c12cd1213dae52cef75b2f0f0afe",
+    "h5ad": "35b6e73d662d5dece003f268e56808c20ec6c8dea989aac18cd50668e3e00906",
+    "test_targets": "dbd2d534848a80e10d80adc9c7d69a7f82f3ca2547052499781ee10b68d0e2d8",
+    "training_gene_panels": "0594bedd334744bcf1bbcc60388dc17be212f2a857c4ac1fe316624b99235fde"
+  },
+  "n_genes": 2101,
+  "new_panel_rule": "top-500 per context by mean absolute fit-target logFC, fit only",
+  "old_panel_retained": true,
+  "old_results_status": "superseded_mapping_incomplete; retained, not a formal external negative conclusion",
+  "protocol_name": "tahoe_mapping_fixed_v4_20261103",
+  "random_token_control": "Same precomputed random-token cache for training and inference; data.randomize_drug_emb=false; seed+2 cache files.",
+  "source_mapping": "sci-Plex raw var gene_symbol/Ensembl crosswalk + HGNC Approved complete set; human features only",
+  "unchanged": {
+    "contexts": [
+      "CVCL_0023",
+      "CVCL_0131",
+      "CVCL_0293",
+      "CVCL_0399",
+      "CVCL_0459",
+      "CVCL_0480",
+      "CVCL_0546",
+      "CVCL_1056",
+      "CVCL_1285",
+      "CVCL_1517"
+    ],
+    "dose": "1uM",
+    "drug_counts": {
+      "test": 14,
+      "train": 66,
+      "val": 14
+    },
+    "fit_definition": "train+val refit; test held out",
+    "model_config": "cytobridge_09 frozen config; epoch 1; lam_drugspec 5.0; lam_recon 0.1; full and random-token arms",
+    "plate": "plate4",
+    "seeds": [
+      11,
+      23,
+      42,
+      67,
+      101
+    ],
+    "split_seed": 20260710,
+    "tahoe_panel": "/root/autodl-tmp/tahoe_from_local.h5ad",
+    "vehicle_seed": 1729
+  }
+}

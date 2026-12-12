@@ -1,0 +1,169 @@
+model,seed,drug,test_only_acc
+cytobridge_full,11,8-Hydroxyquinoline,0.30769230769230765
+cytobridge_full,11,Aliskiren,0.6615384615384615
+cytobridge_full,11,Baicalin,0.5538461538461539
+cytobridge_full,11,Busulfan,0.3384615384615385
+cytobridge_full,11,Chlorhexidine (diacetate),0.13846153846153847
+cytobridge_full,11,Fusidic acid,0.5538461538461539
+cytobridge_full,11,Gallic acid,0.7153846153846154
+cytobridge_full,11,Idarubicin (hydrochloride),0.7461538461538461
+cytobridge_full,11,Larotrectinib,0.8307692307692308
+cytobridge_full,11,Lenalidomide (hemihydrate),0.10769230769230771
+cytobridge_full,11,Quinestrol,0.6
+cytobridge_full,11,Triamcinolone,0.4384615384615384
+cytobridge_full,11,Vilanterol,0.46923076923076923
+cytobridge_full,11,Vinblastine (sulfate),0.48461538461538456
+cytobridge_full,23,8-Hydroxyquinoline,0.3230769230769231
+cytobridge_full,23,Aliskiren,0.6538461538461539
+cytobridge_full,23,Baicalin,0.5538461538461539
+cytobridge_full,23,Busulfan,0.31538461538461543
+cytobridge_full,23,Chlorhexidine (diacetate),0.16923076923076924
+cytobridge_full,23,Fusidic acid,0.5692307692307692
+cytobridge_full,23,Gallic acid,0.7230769230769231
+cytobridge_full,23,Idarubicin (hydrochloride),0.7538461538461539
+cytobridge_full,23,Larotrectinib,0.823076923076923
+cytobridge_full,23,Lenalidomide (hemihydrate),0.09230769230769231
+cytobridge_full,23,Quinestrol,0.6076923076923078
+cytobridge_full,23,Triamcinolone,0.46923076923076923
+cytobridge_full,23,Vilanterol,0.4615384615384614
+cytobridge_full,23,Vinblastine (sulfate),0.46923076923076923
+cytobridge_full,42,8-Hydroxyquinoline,0.31538461538461543
+cytobridge_full,42,Aliskiren,0.6923076923076923
+cytobridge_full,42,Baicalin,0.5538461538461539
+cytobridge_full,42,Busulfan,0.3846153846153846
+cytobridge_full,42,Chlorhexidine (diacetate),0.16153846153846152
+cytobridge_full,42,Fusidic acid,0.5538461538461539
+cytobridge_full,42,Gallic acid,0.7461538461538462
+cytobridge_full,42,Idarubicin (hydrochloride),0.7461538461538461
+cytobridge_full,42,Larotrectinib,0.8
+cytobridge_full,42,Lenalidomide (hemihydrate),0.09230769230769231
+cytobridge_full,42,Quinestrol,0.6076923076923078
+cytobridge_full,42,Triamcinolone,0.4384615384615385
+cytobridge_full,42,Vilanterol,0.4461538461538462
+cytobridge_full,42,Vinblastine (sulfate),0.4230769230769231
+cytobridge_full,67,8-Hydroxyquinoline,0.3384615384615385
+cytobridge_full,67,Aliskiren,0.6461538461538462
+cytobridge_full,67,Baicalin,0.5307692307692309
+cytobridge_full,67,Busulfan,0.3076923076923077
+cytobridge_full,67,Chlorhexidine (diacetate),0.21538461538461542
+cytobridge_full,67,Fusidic acid,0.5461538461538461
+cytobridge_full,67,Gallic acid,0.7
+cytobridge_full,67,Idarubicin (hydrochloride),0.7461538461538462
+cytobridge_full,67,Larotrectinib,0.7692307692307693
+cytobridge_full,67,Lenalidomide (hemihydrate),0.12307692307692308
+cytobridge_full,67,Quinestrol,0.6230769230769231
+cytobridge_full,67,Triamcinolone,0.48461538461538456
+cytobridge_full,67,Vilanterol,0.4615384615384615
+cytobridge_full,67,Vinblastine (sulfate),0.45384615384615384
+cytobridge_full,101,8-Hydroxyquinoline,0.31538461538461543
+cytobridge_full,101,Aliskiren,0.676923076923077
+cytobridge_full,101,Baicalin,0.5615384615384615
+cytobridge_full,101,Busulfan,0.31538461538461543
+cytobridge_full,101,Chlorhexidine (diacetate),0.14615384615384613
+cytobridge_full,101,Fusidic acid,0.5461538461538462
+cytobridge_full,101,Gallic acid,0.7307692307692307
+cytobridge_full,101,Idarubicin (hydrochloride),0.7307692307692307
+cytobridge_full,101,Larotrectinib,0.8153846153846154
+cytobridge_full,101,Lenalidomide (hemihydrate),0.09230769230769231
+cytobridge_full,101,Quinestrol,0.6230769230769231
+cytobridge_full,101,Triamcinolone,0.49230769230769245
+cytobridge_full,101,Vilanterol,0.45384615384615384
+cytobridge_full,101,Vinblastine (sulfate),0.4230769230769231
+random_token,11,8-Hydroxyquinoline,0.3
+random_token,11,Aliskiren,0.7000000000000001
+random_token,11,Baicalin,0.5615384615384617
+random_token,11,Busulfan,0.36923076923076925
+random_token,11,Chlorhexidine (diacetate),0.16923076923076924
+random_token,11,Fusidic acid,0.6
+random_token,11,Gallic acid,0.7307692307692307
+random_token,11,Idarubicin (hydrochloride),0.7461538461538461
+random_token,11,Larotrectinib,0.8
+random_token,11,Lenalidomide (hemihydrate),0.09230769230769233
+random_token,11,Quinestrol,0.6
+random_token,11,Triamcinolone,0.4384615384615384
+random_token,11,Vilanterol,0.4461538461538462
+random_token,11,Vinblastine (sulfate),0.43076923076923085
+random_token,23,8-Hydroxyquinoline,0.31538461538461543
+random_token,23,Aliskiren,0.6692307692307693
+random_token,23,Baicalin,0.5615384615384615
+random_token,23,Busulfan,0.3307692307692308
+random_token,23,Chlorhexidine (diacetate),0.1769230769230769
+random_token,23,Fusidic acid,0.5692307692307692
+random_token,23,Gallic acid,0.7230769230769231
+random_token,23,Idarubicin (hydrochloride),0.7538461538461539
+random_token,23,Larotrectinib,0.823076923076923
+random_token,23,Lenalidomide (hemihydrate),0.09230769230769231
+random_token,23,Quinestrol,0.5846153846153846
+random_token,23,Triamcinolone,0.46923076923076923
+random_token,23,Vilanterol,0.45384615384615384
+random_token,23,Vinblastine (sulfate),0.43076923076923074
+random_token,42,8-Hydroxyquinoline,0.3230769230769231
+random_token,42,Aliskiren,0.7076923076923076
+random_token,42,Baicalin,0.5615384615384617
+random_token,42,Busulfan,0.4
+random_token,42,Chlorhexidine (diacetate),0.14615384615384613
+random_token,42,Fusidic acid,0.5538461538461539
+random_token,42,Gallic acid,0.7538461538461539
+random_token,42,Idarubicin (hydrochloride),0.7538461538461538
+random_token,42,Larotrectinib,0.8
+random_token,42,Lenalidomide (hemihydrate),0.10000000000000002
+random_token,42,Quinestrol,0.6076923076923078
+random_token,42,Triamcinolone,0.4461538461538462
+random_token,42,Vilanterol,0.4461538461538462
+random_token,42,Vinblastine (sulfate),0.4076923076923077
+random_token,67,8-Hydroxyquinoline,0.3230769230769231
+random_token,67,Aliskiren,0.6846153846153846
+random_token,67,Baicalin,0.5384615384615385
+random_token,67,Busulfan,0.3769230769230769
+random_token,67,Chlorhexidine (diacetate),0.16923076923076924
+random_token,67,Fusidic acid,0.5538461538461539
+random_token,67,Gallic acid,0.7307692307692307
+random_token,67,Idarubicin (hydrochloride),0.7461538461538461
+random_token,67,Larotrectinib,0.8076923076923077
+random_token,67,Lenalidomide (hemihydrate),0.11538461538461539
+random_token,67,Quinestrol,0.6153846153846154
+random_token,67,Triamcinolone,0.4230769230769231
+random_token,67,Vilanterol,0.45384615384615384
+random_token,67,Vinblastine (sulfate),0.4461538461538462
+random_token,101,8-Hydroxyquinoline,0.3307692307692308
+random_token,101,Aliskiren,0.676923076923077
+random_token,101,Baicalin,0.5461538461538462
+random_token,101,Busulfan,0.3769230769230769
+random_token,101,Chlorhexidine (diacetate),0.14615384615384613
+random_token,101,Fusidic acid,0.5692307692307692
+random_token,101,Gallic acid,0.7384615384615385
+random_token,101,Idarubicin (hydrochloride),0.7461538461538461
+random_token,101,Larotrectinib,0.8076923076923077
+random_token,101,Lenalidomide (hemihydrate),0.08461538461538462
+random_token,101,Quinestrol,0.6230769230769231
+random_token,101,Triamcinolone,0.4923076923076922
+random_token,101,Vilanterol,0.4692307692307692
+random_token,101,Vinblastine (sulfate),0.41538461538461535
+ridge,NA_single,8-Hydroxyquinoline,0.38461538461538464
+ridge,NA_single,Aliskiren,0.6461538461538462
+ridge,NA_single,Baicalin,0.5153846153846154
+ridge,NA_single,Busulfan,0.5
+ridge,NA_single,Chlorhexidine (diacetate),0.23846153846153845
+ridge,NA_single,Fusidic acid,0.6384615384615384
+ridge,NA_single,Gallic acid,0.6461538461538463
+ridge,NA_single,Idarubicin (hydrochloride),0.5538461538461539
+ridge,NA_single,Larotrectinib,0.7769230769230769
+ridge,NA_single,Lenalidomide (hemihydrate),0.1769230769230769
+ridge,NA_single,Quinestrol,0.6
+ridge,NA_single,Triamcinolone,0.41538461538461535
+ridge,NA_single,Vilanterol,0.4076923076923077
+ridge,NA_single,Vinblastine (sulfate),0.46923076923076923
+contextmean,NA_single,8-Hydroxyquinoline,0.48461538461538456
+contextmean,NA_single,Aliskiren,0.6153846153846153
+contextmean,NA_single,Baicalin,0.7000000000000001
+contextmean,NA_single,Busulfan,0.4538461538461539
+contextmean,NA_single,Chlorhexidine (diacetate),0.38461538461538464
+contextmean,NA_single,Fusidic acid,0.6846153846153846
+contextmean,NA_single,Gallic acid,0.6769230769230768
+contextmean,NA_single,Idarubicin (hydrochloride),0.24615384615384617
+contextmean,NA_single,Larotrectinib,0.5076923076923078
+contextmean,NA_single,Lenalidomide (hemihydrate),0.3769230769230769
+contextmean,NA_single,Quinestrol,0.7384615384615385
+contextmean,NA_single,Triamcinolone,0.27692307692307694
+contextmean,NA_single,Vilanterol,0.576923076923077
+contextmean,NA_single,Vinblastine (sulfate),0.27692307692307694

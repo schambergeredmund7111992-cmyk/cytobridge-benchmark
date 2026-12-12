@@ -1,0 +1,17 @@
+{
+  "bidirectional": true,
+  "design": "plate-level repeat: same drug/context measured on two different plates; query = other plate's observed response; candidates = other test drugs on the target plate",
+  "independence_limit": "different plates, same cell line and experiment; not an independent biological donor replicate; input/truth vehicle pools are disjoint across plates",
+  "mean_replicate_score": 0.7365162037037037,
+  "n_drugs": 24,
+  "n_items": 144,
+  "n_pairs": 72,
+  "null_mean": 0.39785865162037043,
+  "null_sd": 0.018456521316117483,
+  "p_positive": 0.0004997501249375312,
+  "per_context": {
+    "A549": 0.6902777777777778,
+    "K562": 0.7517361111111112,
+    "MCF7": 0.7675347222222223
+  }
+}

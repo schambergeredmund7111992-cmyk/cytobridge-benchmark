@@ -1,0 +1,34 @@
+{
+  "fit_cells": 70435,
+  "fit_pairs": 405,
+  "human_gene_count": 2148,
+  "old_human_panel_sizes": {
+    "A549": 498,
+    "K562": 497,
+    "MCF7": 500
+  },
+  "panels_size": {
+    "A549": 500,
+    "K562": 500,
+    "MCF7": 500
+  },
+  "pathway_shape": [
+    70435,
+    50
+  ],
+  "scgpt_cache_sha256": "f85bc5748d341a156bcdbc28fccff8f1c376610f19326b11365d640de220eaca",
+  "scgpt_cache_shape": [
+    94130,
+    1,
+    512
+  ],
+  "split_vehicle_files": [
+    "split_assignments.csv",
+    "vehicle_pool_assignments.csv"
+  ],
+  "test_cells": 13518,
+  "test_targets": [
+    72,
+    2148
+  ]
+}

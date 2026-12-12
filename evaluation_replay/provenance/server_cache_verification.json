@@ -1,0 +1,61 @@
+{
+  "all_caches_verified": true,
+  "cell_embedding_shape": [
+    94130,
+    1,
+    512
+  ],
+  "cache_records": [
+    {
+      "seed": 11,
+      "cache_file": "random_tokens_human_seed11.npz",
+      "sha256": "33d04e1766c701d816d298f6ebfd3271e92df548b51c6f859f5a2933bbfacff7",
+      "manifest_sha256": "33d04e1766c701d816d298f6ebfd3271e92df548b51c6f859f5a2933bbfacff7",
+      "match": true,
+      "tokens_shape": "188x128x768",
+      "masks_shape": "188x128",
+      "rule": "np.random.default_rng(dataset_seed+7919).standard_normal(tokens.shape); same file for training and inference; no test response"
+    },
+    {
+      "seed": 23,
+      "cache_file": "random_tokens_human_seed23.npz",
+      "sha256": "2a8735cefa015eb368145b2730c84a1de1ccfb8dd48e5e75b43429d204b2c9db",
+      "manifest_sha256": "2a8735cefa015eb368145b2730c84a1de1ccfb8dd48e5e75b43429d204b2c9db",
+      "match": true,
+      "tokens_shape": "188x128x768",
+      "masks_shape": "188x128",
+      "rule": "np.random.default_rng(dataset_seed+7919).standard_normal(tokens.shape); same file for training and inference; no test response"
+    },
+    {
+      "seed": 42,
+      "cache_file": "random_tokens_human_seed42.npz",
+      "sha256": "8c268d6b34b2d5ccd9649bdb4b04b991ff4028df08f4c66af227f2a5b3c9ab17",
+      "manifest_sha256": "8c268d6b34b2d5ccd9649bdb4b04b991ff4028df08f4c66af227f2a5b3c9ab17",
+      "match": true,
+      "tokens_shape": "188x128x768",
+      "masks_shape": "188x128",
+      "rule": "np.random.default_rng(dataset_seed+7919).standard_normal(tokens.shape); same file for training and inference; no test response"
+    },
+    {
+      "seed": 67,
+      "cache_file": "random_tokens_human_seed67.npz",
+      "sha256": "28246c530da461ad467ad8222674edd2ec0ae01429f52b6fdc60c8a7935f5ec8",
+      "manifest_sha256": "28246c530da461ad467ad8222674edd2ec0ae01429f52b6fdc60c8a7935f5ec8",
+      "match": true,
+      "tokens_shape": "188x128x768",
+      "masks_shape": "188x128",
+      "rule": "np.random.default_rng(dataset_seed+7919).standard_normal(tokens.shape); same file for training and inference; no test response"
+    },
+    {
+      "seed": 101,
+      "cache_file": "random_tokens_human_seed101.npz",
+      "sha256": "3ff0dd36831177e3659a0a9f60d64535150b731da71b7e5b0dd3123092dcb48c",
+      "manifest_sha256": "3ff0dd36831177e3659a0a9f60d64535150b731da71b7e5b0dd3123092dcb48c",
+      "match": true,
+      "tokens_shape": "188x128x768",
+      "masks_shape": "188x128",
+      "rule": "np.random.default_rng(dataset_seed+7919).standard_normal(tokens.shape); same file for training and inference; no test response"
+    }
+  ],
+  "scope": "cache file content hashes and recorded training/inference identity; no inference loader replay"
+}

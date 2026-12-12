@@ -1,0 +1,668 @@
+[
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/random_token_seed11.npz",
+    "name": "random_token_seed11.npz",
+    "size": 741130,
+    "sha256": "cb849fdaa0be1d40935af7a05d6757e68ab1e4a1d6ec455d3ae27f073fe871b1"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/random_token_seed11_metadata.csv",
+    "name": "random_token_seed11_metadata.csv",
+    "size": 4446,
+    "sha256": "4cde8403c8f01a583295f39a7ef9268964ba92ab514a0ae00f7118f618852133"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/random_token_seed11_audit.json",
+    "name": "random_token_seed11_audit.json",
+    "size": 1175,
+    "sha256": "89e7484fc80e66efcdae26faafb9d3dc9bd43bc7f770733cbd2952b5cd9183f3"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/random_token_seed23.npz",
+    "name": "random_token_seed23.npz",
+    "size": 741189,
+    "sha256": "5e82b79453638cbf55fb6d2676970ccb23606538930dfed05f06a460a9640031"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/random_token_seed23_metadata.csv",
+    "name": "random_token_seed23_metadata.csv",
+    "size": 4446,
+    "sha256": "4cde8403c8f01a583295f39a7ef9268964ba92ab514a0ae00f7118f618852133"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/random_token_seed23_audit.json",
+    "name": "random_token_seed23_audit.json",
+    "size": 1175,
+    "sha256": "895627f73f476ed0b5c2b1b97d26af8e14c4196fea2fbebb93f1c87ccecebcab"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/random_token_seed42.npz",
+    "name": "random_token_seed42.npz",
+    "size": 741175,
+    "sha256": "c872edf714e26500a2719f2770c6c1f586b9bc7668feafe33f900b32cf3b36fa"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/random_token_seed42_metadata.csv",
+    "name": "random_token_seed42_metadata.csv",
+    "size": 4446,
+    "sha256": "4cde8403c8f01a583295f39a7ef9268964ba92ab514a0ae00f7118f618852133"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/random_token_seed42_audit.json",
+    "name": "random_token_seed42_audit.json",
+    "size": 1175,
+    "sha256": "f28e9d5ffa0a95030ca72401897979d4d02b2c3a853ba92824d3cb3966ed4cba"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/random_token_seed67.npz",
+    "name": "random_token_seed67.npz",
+    "size": 741107,
+    "sha256": "891aaca553408e68e02d18c248d725c3bad2780e1c6ee346540cddf818cba0d5"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/random_token_seed67_metadata.csv",
+    "name": "random_token_seed67_metadata.csv",
+    "size": 4446,
+    "sha256": "4cde8403c8f01a583295f39a7ef9268964ba92ab514a0ae00f7118f618852133"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/random_token_seed67_audit.json",
+    "name": "random_token_seed67_audit.json",
+    "size": 1175,
+    "sha256": "4fd7e77d489e983e6283d8f88e5cc9ccc9825efa3688d89b2491e03a2e19edab"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/random_token_seed101.npz",
+    "name": "random_token_seed101.npz",
+    "size": 741077,
+    "sha256": "d0779ad5af5666bd2251ef7758d68095c2ea9975e1103523e6ad6b299d13c6fb"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/random_token_seed101_metadata.csv",
+    "name": "random_token_seed101_metadata.csv",
+    "size": 4446,
+    "sha256": "4cde8403c8f01a583295f39a7ef9268964ba92ab514a0ae00f7118f618852133"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/random_token_seed101_audit.json",
+    "name": "random_token_seed101_audit.json",
+    "size": 1176,
+    "sha256": "e80c3059f7ca18d1c98babd63a8c93422f032ee98f07daa569cb0c14d4b9533b"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/contextmean.npz",
+    "name": "contextmean.npz",
+    "size": 999795,
+    "sha256": "27bca24fefd90157d286f70855cdf912f7add7750492336d18be4a0c383c61d7"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/contextmean_metadata.csv",
+    "name": "contextmean_metadata.csv",
+    "size": 4446,
+    "sha256": "4cde8403c8f01a583295f39a7ef9268964ba92ab514a0ae00f7118f618852133"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/contextmean_audit.json",
+    "name": "contextmean_audit.json",
+    "size": 178,
+    "sha256": "1adcd59b0a3a297ceb7e4defb69e0765d2a7081ced57c74159fad3eb07539375"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/ridge.npz",
+    "name": "ridge.npz",
+    "size": 1043199,
+    "sha256": "0f64480424cfd99be2964b5d569f87c5d0d1fbda85a5894fb07b6ce2d3964cb2"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/ridge_metadata.csv",
+    "name": "ridge_metadata.csv",
+    "size": 4446,
+    "sha256": "4cde8403c8f01a583295f39a7ef9268964ba92ab514a0ae00f7118f618852133"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/ridge_audit.json",
+    "name": "ridge_audit.json",
+    "size": 465,
+    "sha256": "7c602e6b5c72fb8062873d5c60e8bc0f458663636012381276df9f7119615700"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/cytobridge_full_seed11.npz",
+    "name": "cytobridge_full_seed11.npz",
+    "size": 1589409,
+    "sha256": "93f8d4ee2571237b3b7fb0a0bf1f15d6d43fbc23af7aaca2f8f3be462568588a"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/cytobridge_full_seed11_metadata.csv",
+    "name": "cytobridge_full_seed11_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/cytobridge_full_seed23.npz",
+    "name": "cytobridge_full_seed23.npz",
+    "size": 1581730,
+    "sha256": "494734b9cf19a99147cf9787874d9968f05a6e6e2736776a426df6a3c7c3ac10"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/cytobridge_full_seed23_metadata.csv",
+    "name": "cytobridge_full_seed23_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/cytobridge_full_seed42.npz",
+    "name": "cytobridge_full_seed42.npz",
+    "size": 1577480,
+    "sha256": "2edb0097c71fce5770cef327f4275599971703e49bd13647cdefaf7e82efdad3"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/cytobridge_full_seed42_metadata.csv",
+    "name": "cytobridge_full_seed42_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/cytobridge_full_seed67.npz",
+    "name": "cytobridge_full_seed67.npz",
+    "size": 1583067,
+    "sha256": "8d56121825fa4d8c022ffe5d230e23e744594e88d875d6746bbb45f2b5714c77"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/cytobridge_full_seed67_metadata.csv",
+    "name": "cytobridge_full_seed67_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/cytobridge_full_seed101.npz",
+    "name": "cytobridge_full_seed101.npz",
+    "size": 1571701,
+    "sha256": "311ba107bd242fd76a48cfc5b537b0be19c2f34dc73dfc2851973dc452a1901a"
+  },
+  {
+    "path": "/root/sciplex_human_only_control_20261103/predictions/cytobridge_full_seed101_metadata.csv",
+    "name": "cytobridge_full_seed101_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/trained_random_seed11.npz",
+    "name": "trained_random_seed11.npz",
+    "size": 1571341,
+    "sha256": "f3131eccb1a6a780406ba32d77a634f29945e3ec4e557a12c7bb5c13b4fdb2b3"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/trained_random_seed11_metadata.csv",
+    "name": "trained_random_seed11_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/trained_random_seed23.npz",
+    "name": "trained_random_seed23.npz",
+    "size": 1572965,
+    "sha256": "35019f5a6972d1cb566bba8a4e2dc52fa27be2e59ad4c35a3658a618097808b6"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/trained_random_seed23_metadata.csv",
+    "name": "trained_random_seed23_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/trained_random_seed42.npz",
+    "name": "trained_random_seed42.npz",
+    "size": 1566026,
+    "sha256": "b8a6c4dfa49de3aa3b6a4b81e5112c9f35aad3f068d39775598cb96e64a5ea19"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/trained_random_seed42_metadata.csv",
+    "name": "trained_random_seed42_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/trained_random_seed67.npz",
+    "name": "trained_random_seed67.npz",
+    "size": 1565051,
+    "sha256": "9972ff9bdd468a96aba9a8488b885634e178122be4e1ef1b7060c1234d06f933"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/trained_random_seed67_metadata.csv",
+    "name": "trained_random_seed67_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/trained_random_seed101.npz",
+    "name": "trained_random_seed101.npz",
+    "size": 1575193,
+    "sha256": "a9dd68c4a3eb3ab9b148d973b7f7cc97b6b78cfbb378b479fcad04f1c936123d"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/trained_random_seed101_metadata.csv",
+    "name": "trained_random_seed101_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/cytobridge_full_seed11.npz",
+    "name": "cytobridge_full_seed11.npz",
+    "size": 1589409,
+    "sha256": "93f8d4ee2571237b3b7fb0a0bf1f15d6d43fbc23af7aaca2f8f3be462568588a"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/cytobridge_full_seed11_metadata.csv",
+    "name": "cytobridge_full_seed11_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/cytobridge_full_seed23.npz",
+    "name": "cytobridge_full_seed23.npz",
+    "size": 1581730,
+    "sha256": "494734b9cf19a99147cf9787874d9968f05a6e6e2736776a426df6a3c7c3ac10"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/cytobridge_full_seed23_metadata.csv",
+    "name": "cytobridge_full_seed23_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/cytobridge_full_seed42.npz",
+    "name": "cytobridge_full_seed42.npz",
+    "size": 1577480,
+    "sha256": "2edb0097c71fce5770cef327f4275599971703e49bd13647cdefaf7e82efdad3"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/cytobridge_full_seed42_metadata.csv",
+    "name": "cytobridge_full_seed42_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/cytobridge_full_seed67.npz",
+    "name": "cytobridge_full_seed67.npz",
+    "size": 1583067,
+    "sha256": "8d56121825fa4d8c022ffe5d230e23e744594e88d875d6746bbb45f2b5714c77"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/cytobridge_full_seed67_metadata.csv",
+    "name": "cytobridge_full_seed67_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/cytobridge_full_seed101.npz",
+    "name": "cytobridge_full_seed101.npz",
+    "size": 1571701,
+    "sha256": "311ba107bd242fd76a48cfc5b537b0be19c2f34dc73dfc2851973dc452a1901a"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/cytobridge_full_seed101_metadata.csv",
+    "name": "cytobridge_full_seed101_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/ridge.npz",
+    "name": "ridge.npz",
+    "size": 1043199,
+    "sha256": "0f64480424cfd99be2964b5d569f87c5d0d1fbda85a5894fb07b6ce2d3964cb2"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/ridge_metadata.csv",
+    "name": "ridge_metadata.csv",
+    "size": 4446,
+    "sha256": "4cde8403c8f01a583295f39a7ef9268964ba92ab514a0ae00f7118f618852133"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/contextmean.npz",
+    "name": "contextmean.npz",
+    "size": 999795,
+    "sha256": "27bca24fefd90157d286f70855cdf912f7add7750492336d18be4a0c383c61d7"
+  },
+  {
+    "path": "/root/sciplex_human_trained_random_closeout_20261103/predictions_trained/contextmean_metadata.csv",
+    "name": "contextmean_metadata.csv",
+    "size": 4446,
+    "sha256": "4cde8403c8f01a583295f39a7ef9268964ba92ab514a0ae00f7118f618852133"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/chemcpa_seed11.npz",
+    "name": "chemcpa_seed11.npz",
+    "size": 1419084,
+    "sha256": "cbc95ba19a4a51dd2841e46d7eb9f65dea9a71aa5a7eb19f7a278ce5e6cbf1ac"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/chemcpa_seed11_metadata.csv",
+    "name": "chemcpa_seed11_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/chemcpa_seed11_diagnostics.json",
+    "name": "chemcpa_seed11_diagnostics.json",
+    "size": 344,
+    "sha256": "e63838c7f8778c11dc26b6ed2e4d852ddee25dad504187d42eef50050357cfd9"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/chemcpa_seed23.npz",
+    "name": "chemcpa_seed23.npz",
+    "size": 1414077,
+    "sha256": "837dbd7da789ff9006563909a9b5a59012723243db1265a0efa59f797697e7aa"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/chemcpa_seed23_metadata.csv",
+    "name": "chemcpa_seed23_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/chemcpa_seed23_diagnostics.json",
+    "name": "chemcpa_seed23_diagnostics.json",
+    "size": 346,
+    "sha256": "fd44ef9ce8f621e20acfaccc0ab1c4a77215b969a4fe7c9410519e2c0de589f7"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/chemcpa_seed42.npz",
+    "name": "chemcpa_seed42.npz",
+    "size": 1412395,
+    "sha256": "75ecaf7add4b06c9df3c62977d3cc878c11b33c9c7192d76b4b0bcedb4c8037c"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/chemcpa_seed42_metadata.csv",
+    "name": "chemcpa_seed42_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/chemcpa_seed42_diagnostics.json",
+    "name": "chemcpa_seed42_diagnostics.json",
+    "size": 347,
+    "sha256": "700c12ba59b3cd2aaa9c0e631beab2f65e583c46fe28c7aae4f033941cabc1aa"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/chemcpa_seed67.npz",
+    "name": "chemcpa_seed67.npz",
+    "size": 1430614,
+    "sha256": "ac6fea16e267515d24e6c3bee1d831ffb50b0aa76ceb32a0f7c3b32323e789f5"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/chemcpa_seed67_metadata.csv",
+    "name": "chemcpa_seed67_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/chemcpa_seed67_diagnostics.json",
+    "name": "chemcpa_seed67_diagnostics.json",
+    "size": 347,
+    "sha256": "7531acd5fe073c782883a5562b4e8c0845f27c52615112b0f4c422ea1ce3a05d"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/chemcpa_seed101.npz",
+    "name": "chemcpa_seed101.npz",
+    "size": 1421746,
+    "sha256": "6ad69d5a906c0714deaef677aab90dc5cf077717b6f58a11ab322907b4cc438b"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/chemcpa_seed101_metadata.csv",
+    "name": "chemcpa_seed101_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/chemcpa_seed101_diagnostics.json",
+    "name": "chemcpa_seed101_diagnostics.json",
+    "size": 347,
+    "sha256": "3107125987561fb094ef91ed0ddcc7e2cfe784470c88e57ae29b618ec5db074e"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/biolord_seed11.npz",
+    "name": "biolord_seed11.npz",
+    "size": 1814295,
+    "sha256": "60f70a74607d0b79fabfe6b3b5fa185812a6da5b36ef844b31433e384fa4fc46"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/biolord_seed11_metadata.csv",
+    "name": "biolord_seed11_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/biolord_seed11_audit.json",
+    "name": "biolord_seed11_audit.json",
+    "size": 591,
+    "sha256": "239c884fc92c50749f31672d33c20552c9f093aef368a11411190cbb4ad16a1e"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/biolord_seed23.npz",
+    "name": "biolord_seed23.npz",
+    "size": 1823371,
+    "sha256": "63cf660cf02c8f45934dc904c77ecc80db3b16013099a8eac68f3c5bf675125b"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/biolord_seed23_metadata.csv",
+    "name": "biolord_seed23_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/biolord_seed23_audit.json",
+    "name": "biolord_seed23_audit.json",
+    "size": 591,
+    "sha256": "1c6aab635353e2d4c94b747e35e41480bb6bbd317e8355cc201a3e10b4ae53de"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/biolord_seed42.npz",
+    "name": "biolord_seed42.npz",
+    "size": 1817809,
+    "sha256": "cac3d5e610e0889c9febb7b6ddc1ef5882d983cae85a676a36479e853f74864d"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/biolord_seed42_metadata.csv",
+    "name": "biolord_seed42_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/biolord_seed42_audit.json",
+    "name": "biolord_seed42_audit.json",
+    "size": 591,
+    "sha256": "7542627e7a1d393fe88ec41b9d5ba50df55a37a1c74ccba52b306f4e07b1a05f"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/biolord_seed67.npz",
+    "name": "biolord_seed67.npz",
+    "size": 1809941,
+    "sha256": "f2f5d843d161b2a2e63f6e9c4581fb2700d2ade5058e09f6601d68211eccf00a"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/biolord_seed67_metadata.csv",
+    "name": "biolord_seed67_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/biolord_seed67_audit.json",
+    "name": "biolord_seed67_audit.json",
+    "size": 591,
+    "sha256": "53ff843905dc290b15a271de9f7b6fe9f82e0201356354ca4f5a12a6a871e466"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/biolord_seed101.npz",
+    "name": "biolord_seed101.npz",
+    "size": 1821260,
+    "sha256": "a227e9476481c43e32938c3afa66f57b1ae593cca596ccbbe398cd24c330c990"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/biolord_seed101_metadata.csv",
+    "name": "biolord_seed101_metadata.csv",
+    "size": 23938,
+    "sha256": "4d5cfc4d3cf07364f3e116e87a809d8fe3eb9c4a00df50e2c545b744513924bb"
+  },
+  {
+    "path": "/root/autodl-tmp/human_baselines/predictions/biolord_seed101_audit.json",
+    "name": "biolord_seed101_audit.json",
+    "size": 593,
+    "sha256": "d14f7712452d8d523ed1234a0779f6125ff0a7589cb2f9bcbd70ff14b2ec0f65"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/cytobridge_full_seed11.npz",
+    "name": "cytobridge_full_seed11.npz",
+    "size": 979172,
+    "sha256": "934cba4df92cf520c36ca34b8c41be09fec6086c6560fc700d80d602ec0c4486"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/cytobridge_full_seed11_metadata.csv",
+    "name": "cytobridge_full_seed11_metadata.csv",
+    "size": 94731,
+    "sha256": "8dcd8fed44cc8741375835b9e431bc831fb1acf34dd8838a9095ce2429b90eb7"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/ridge.npz",
+    "name": "ridge.npz",
+    "size": 1174882,
+    "sha256": "bab1048e38709f01f8ecf3c5c21bc2274dbefa4c1323a3112594ee95e48d0a35"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/ridge_metadata.csv",
+    "name": "ridge_metadata.csv",
+    "size": 5073,
+    "sha256": "210e1bf0c02b1914253a4937e54e16c72e269aa42f1cc31cd2d4772e903c10da"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/ridge_audit.json",
+    "name": "ridge_audit.json",
+    "size": 1243,
+    "sha256": "27e7628efa96dfd929ee5f8bd5ffcc651e7e75d0589ea99f4d0adab5e339bd33"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/contextmean.npz",
+    "name": "contextmean.npz",
+    "size": 866725,
+    "sha256": "12bc638c8d3026e2e60fbae4d48ce8f4010a8a6b6db39b0d642d3df3ff4be15f"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/contextmean_metadata.csv",
+    "name": "contextmean_metadata.csv",
+    "size": 5073,
+    "sha256": "210e1bf0c02b1914253a4937e54e16c72e269aa42f1cc31cd2d4772e903c10da"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/contextmean_audit.json",
+    "name": "contextmean_audit.json",
+    "size": 246,
+    "sha256": "453975782bb4eaa820e8f9f91e983787abe012259c98f715fd6712bdb17a5c33"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/cytobridge_full_seed23.npz",
+    "name": "cytobridge_full_seed23.npz",
+    "size": 973165,
+    "sha256": "2d48f1f443b12a85b8f31691bd71c91f84254044b8ae9d2129bb1b5810df883e"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/cytobridge_full_seed23_metadata.csv",
+    "name": "cytobridge_full_seed23_metadata.csv",
+    "size": 94731,
+    "sha256": "8dcd8fed44cc8741375835b9e431bc831fb1acf34dd8838a9095ce2429b90eb7"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/cytobridge_full_seed42.npz",
+    "name": "cytobridge_full_seed42.npz",
+    "size": 973341,
+    "sha256": "16cf919164209cc4ba67ae1934fd69a22994a5d96caffe16e92b81e55f2a3ff2"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/cytobridge_full_seed42_metadata.csv",
+    "name": "cytobridge_full_seed42_metadata.csv",
+    "size": 94731,
+    "sha256": "8dcd8fed44cc8741375835b9e431bc831fb1acf34dd8838a9095ce2429b90eb7"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/cytobridge_full_seed67.npz",
+    "name": "cytobridge_full_seed67.npz",
+    "size": 978233,
+    "sha256": "7c3a55f1b06ab6280c8d35a1bbae5185e5be98e773b4e67d5d77a48531bc11eb"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/cytobridge_full_seed67_metadata.csv",
+    "name": "cytobridge_full_seed67_metadata.csv",
+    "size": 94731,
+    "sha256": "8dcd8fed44cc8741375835b9e431bc831fb1acf34dd8838a9095ce2429b90eb7"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/cytobridge_full_seed101.npz",
+    "name": "cytobridge_full_seed101.npz",
+    "size": 983741,
+    "sha256": "f0971aceb045a4b0ccba1dff8ac66c0941230022e893011148d9e18f17617d70"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/cytobridge_full_seed101_metadata.csv",
+    "name": "cytobridge_full_seed101_metadata.csv",
+    "size": 94731,
+    "sha256": "8dcd8fed44cc8741375835b9e431bc831fb1acf34dd8838a9095ce2429b90eb7"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/random_token_seed11.npz",
+    "name": "random_token_seed11.npz",
+    "size": 982702,
+    "sha256": "4c75c4ff075fd206e79f477377634b52aa8a7ddf421cd7f6d82e3617960f26cb"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/random_token_seed11_metadata.csv",
+    "name": "random_token_seed11_metadata.csv",
+    "size": 94731,
+    "sha256": "8dcd8fed44cc8741375835b9e431bc831fb1acf34dd8838a9095ce2429b90eb7"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/random_token_seed23.npz",
+    "name": "random_token_seed23.npz",
+    "size": 983728,
+    "sha256": "148a9690c738a9e2c81829f83e5da91b38273732363d020adf7054479d2382c2"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/random_token_seed23_metadata.csv",
+    "name": "random_token_seed23_metadata.csv",
+    "size": 94731,
+    "sha256": "8dcd8fed44cc8741375835b9e431bc831fb1acf34dd8838a9095ce2429b90eb7"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/random_token_seed42.npz",
+    "name": "random_token_seed42.npz",
+    "size": 984184,
+    "sha256": "7faf0d5af698103518d042ef1572cf7449051a820ca5029ff0c4e86950bc471b"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/random_token_seed42_metadata.csv",
+    "name": "random_token_seed42_metadata.csv",
+    "size": 94731,
+    "sha256": "8dcd8fed44cc8741375835b9e431bc831fb1acf34dd8838a9095ce2429b90eb7"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/random_token_seed67.npz",
+    "name": "random_token_seed67.npz",
+    "size": 980126,
+    "sha256": "d2f2cc7329962d850cf5b361185cab978829fc66312a44e9c38bdfc9d69ab64e"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/random_token_seed67_metadata.csv",
+    "name": "random_token_seed67_metadata.csv",
+    "size": 94731,
+    "sha256": "8dcd8fed44cc8741375835b9e431bc831fb1acf34dd8838a9095ce2429b90eb7"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/random_token_seed101.npz",
+    "name": "random_token_seed101.npz",
+    "size": 982730,
+    "sha256": "ad1f9edcd5e5662164979681459505f8bfe9cd58909af64d0272bd3be30532ac"
+  },
+  {
+    "path": "/root/tahoe_mapping_fixed_v4_20261103/predictions/random_token_seed101_metadata.csv",
+    "name": "random_token_seed101_metadata.csv",
+    "size": 94731,
+    "sha256": "8dcd8fed44cc8741375835b9e431bc831fb1acf34dd8838a9095ce2429b90eb7"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "export": "/root/autodl-tmp/human_baselines/final_refit_human2148.h5ad",
+  "export_sha256": "3701e43e2634187ee14f7d0cd7509052fb52d9935f3a51e8162b3d070d0cf433",
+  "fit_split": "train",
+  "output": "/root/autodl-tmp/human_baselines/final_rdkit2d.parquet",
+  "output_sha256": "4e7d09add43724fb87c2a4fca499c453ab9bdc3da21e52848de8170601a39bf5",
+  "raw_features": 200,
+  "retained_features": 174,
+  "schema_version": 1,
+  "threshold": 0.01,
+  "training_smiles": 111,
+  "validation_or_test_response_used": false
+}

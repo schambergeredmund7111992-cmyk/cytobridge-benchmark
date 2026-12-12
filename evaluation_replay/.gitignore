@@ -1,0 +1,7 @@
+# Keep the compact evaluation core; download large predictions separately.
+!*
+!*/
+predictions/
+replayed/
+rendered_figures/
+**/__pycache__/

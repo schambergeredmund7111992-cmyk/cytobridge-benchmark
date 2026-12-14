@@ -6,9 +6,9 @@ same drug, against the other test drugs measured on the target plate. This is a
 plate-level repeat (different plate, same cell line), not an independent biological
 replicate. The two plates use disjoint truth-vehicle cell-ID pools.
 
-A negative control pairs each query with a different drug of the same context and reports
-the empirical null and p value. Similarities are precomputed per context to keep the
-permutation affordable.
+The negative control fixes each cross-plate query and permutes candidate truth labels
+within each target (plate, context) block. It uses the same shared-permutation and
+mutually exclusive win/tie/loss implementation as the primary scorer.
 """
 from __future__ import annotations
 
@@ -24,7 +24,8 @@ import pandas as pd
 
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from trained_stats_v2 import DEFAULT_TOL, rank_score, similarity
+from trained_stats_v2 import (DEFAULT_TOL, rank_score, similarity, test_only_scores,
+                              make_shared_perms, null_from_perms, drug_macro)
 
 
 def main():
@@ -91,21 +92,15 @@ def main():
         "replicate_score": observed,
     })
 
-    options_by_item = {}
-    for i in range(len(meta)):
-        ctx = meta.loc[i, "context_s"]
-        group = meta[(meta.batch_s == meta.loc[i, "batch_s"]) & (meta.context_s == ctx)]
-        options_by_item[i] = [k for k in group.index if meta.loc[k, "drug_s"] != meta.loc[i, "drug_s"]]
-    rng = np.random.default_rng(args.seed)
-    null = []
-    for _ in range(args.n_perm):
-        vals = []
-        for i in range(len(meta)):
-            options = options_by_item[i]
-            j = int(rng.choice(options))
-            vals.append(score_item(i, j))
-        null.append(float(np.mean(vals)))
-    null = np.asarray(null)
+    # Every query stays on the paired OTHER plate, including in the null.
+    # Permute target labels, never substitute a same-plate truth as query.
+    queries = truth[np.asarray([pair_map[i] for i in range(len(meta))])]
+    check_observed, groups = test_only_scores(queries, truth, meta, panels)
+    np.testing.assert_allclose(check_observed, observed, atol=1e-12, rtol=0)
+    perms, permutation_hash = make_shared_perms(groups, args.n_perm, args.seed)
+    null_items = null_from_perms(groups, perms, len(meta))
+    drug_codes, drug_names = pd.factorize(meta.drug_s, sort=True)
+    null = np.asarray([drug_macro(row, drug_codes, len(drug_names)) for row in null_items])
 
     per_drug = per_item.groupby("drug").replicate_score.mean().reset_index()
     per_context = per_item.groupby("context").replicate_score.mean().reset_index()
@@ -118,6 +113,9 @@ def main():
         design="plate-level repeat: same drug/context measured on two different plates; query = other plate's observed response; candidates = other test drugs on the target plate",
         independence_limit="different plates, same cell line and experiment; not an independent biological donor replicate; input/truth vehicle pools are disjoint across plates",
         bidirectional=True,
+        null_method="fixed cross-plate queries; target truth-label permutation within (plate, context)",
+        n_permutations=args.n_perm, permutation_seed=args.seed,
+        permutation_sha256=permutation_hash,
     )
     per_item.to_csv(str(args.out_prefix) + "_per_item.csv", index=False)
     per_drug.to_csv(str(args.out_prefix) + "_per_drug.csv", index=False)

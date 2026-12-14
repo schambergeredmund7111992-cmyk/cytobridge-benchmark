@@ -1,0 +1,777 @@
+{
+  "source_sha256": {
+    "figure_assets/retained_Fig1.pdf": "01b6a390af048a0ad8fa2864342e03edaf9d38dae12e0c331dce95811aa5275e",
+    "figure_assets/retained_Fig2.pdf": "44acfe5cd2ee19b3e544c9d8ff4e024a866eead8d1408fbc37fde29e45274d86",
+    "historical/tahoe_old_panel_paired_summary.csv": "f1a0452a95fec1b893cdbf604e3b2eca1a745945ba41654f08f2269b67a57e51",
+    "historical/tahoe_old_panel_summary.csv": "cf5685d282685092bb29ba382faeb4a78e800b7f4a5c78de6def29ceca4639a2",
+    "historical/unified_v3_paired_by_seed.csv": "81a49de450259262e71b4692c02a35b9f2d88dfb0843010817c7c3ab70ad7782",
+    "historical/unified_v3_paired_summary.csv": "663881b95001151887f9978867711ba95b89cd9b6777c2c622ffcebaa30730ed",
+    "historical/unified_v3_per_drug.csv": "874b9d7e0543a35228d1b7b9c16a581ff31b5042008e2bdc8f7bf20d9f11089e",
+    "historical/unified_v3_per_seed.csv": "3a7718c983ea9d687fde3e10b1cfd884ed2cbf965a0f6f927edc511fabf105fc",
+    "historical/unified_v3_summary.csv": "aeca9c3fb3b73ec673b1904f620e18d7fbe0d4e857fbb696dfccaf4e70f480fa",
+    "outputs/sciplex/correlation_sciplex_per_drug.csv": "6687692d0fc4a20c4d6d6341303e30f7f4052d0fb19dd652f00fb42eed6ebb77",
+    "outputs/sciplex/correlation_sciplex_summary.csv": "4df2dd774d71c139a0e2e59cf652b3ff215d3d0b865e280bc5cfe409686293b3",
+    "outputs/sciplex/final_paired_summary.csv": "f65866b976b04b5c7468448e2e1b8868eb3c38f6a7a7e3e145cf8578b6d9cd44",
+    "outputs/sciplex/final_per_seed.csv": "70eb06441b0c1a090481d77682b6467f788cf27b0eb3b94f3f1c9857eaa8ddcf",
+    "outputs/sciplex/final_summary.csv": "32a510eb1953e7d63c6850e809043c0ef4f02532500cea79594cb7b129d10723",
+    "outputs/sciplex/plate_replicate_null.npy": "380efca51575bd6788db2c5c34ed67c8bd790742c3f2a10eae246c46fb152b53",
+    "outputs/sciplex/plate_replicate_per_drug.csv": "47b33b2e5ca694c2e33f660604d739f11e04ab9b8ff7feaf0adf2a8ef430f1bd",
+    "outputs/sciplex/plate_replicate_per_item.csv": "3014053a506f6e45a67d931d9d93563eb9c2fe7a433b26768e47e513b0d51e28",
+    "outputs/sciplex/plate_replicate_summary.json": "0a56073f81831bc66a64d74770f94da5a56076599b6181c0f6cb8706d888f6a7",
+    "outputs/tahoe/correlation_tahoe_per_drug.csv": "21e044a50fbb754a783b13d3bb7806ff4db5c9f65daaa3fb23faed4626dfebe0",
+    "outputs/tahoe/correlation_tahoe_summary.csv": "4f5d7519cf015ba66204412450da2aac00de41224dddedf59934d9dd00309008",
+    "outputs/tahoe/final_paired_summary.csv": "b4cdd63b16912f279c907ed977681c6820832499a26cf935c22cadbf78817298",
+    "outputs/tahoe/final_per_drug.csv": "0098a57a65d78e7dc847b2cecaf20724b7c974b17e1463920b487092e226f35d",
+    "outputs/tahoe/final_summary.csv": "494418369f7fc86215e964ffac63e4c4a991f2aa23ade9531dfed47625564325"
+  },
+  "plotted_values": {
+    "Fig3": {
+      "repeat": 0.7365162037037036,
+      "ci": [
+        0.6556712962962963,
+        0.8140653935185185
+      ],
+      "null_mean": 0.5000056423611111,
+      "null_sd": 0.02388419553323361,
+      "p": 0.0004997501249375312,
+      "per_drug": {
+        "SRT2104 (GSK2245840)": 0.3333333333333333,
+        "Iniparib (BSI-201)": 0.4166666666666667,
+        "Curcumin": 0.4791666666666667,
+        "Andarine": 0.5000000000000001,
+        "Lomustine": 0.5416666666666666,
+        "Aminoglutethimide": 0.5555555555555555,
+        "GSK-LSD1 2HCl": 0.6,
+        "PF-3845": 0.6041666666666666,
+        "Busulfan": 0.611111111111111,
+        "Thalidomide": 0.625,
+        "MK-0752": 0.7291666666666666,
+        "CYC116": 0.7291666666666666,
+        "Azacitidine": 0.75,
+        "M344": 0.7666666666666667,
+        "Alendronate sodium trihydrate": 0.888888888888889,
+        "Tacedinaline (CI994)": 0.9,
+        "Tubastatin A HCl": 0.9,
+        "SL-327": 0.9166666666666666,
+        "Resminostat": 0.9333333333333332,
+        "Temsirolimus (CCI-779, NSC 683864)": 0.9375,
+        "FLLL32": 0.9583333333333334,
+        "JNJ-26854165 (Serdemetan)": 1.0,
+        "(+)-JQ1": 1.0,
+        "Givinostat (ITF2357)": 1.0
+      }
+    },
+    "Fig4": {
+      "means": {
+        "cytobridge_full": 0.5424074074074073,
+        "trained_random": 0.5033217592592593,
+        "chemcpa": 0.5032638888888888,
+        "biolord": 0.4869328703703703,
+        "ridge": 0.4919560185185185,
+        "contextmean": 0.5
+      },
+      "effects": {
+        "cytobridge_full - trained_random": {
+          "mean": 0.0390856481481481,
+          "ci_low": -0.0283686342592592,
+          "ci_high": 0.1201087962962962
+        },
+        "cytobridge_full - chemcpa": {
+          "mean": 0.0391435185185185,
+          "ci_low": -0.0966426504629629,
+          "ci_high": 0.1704612268518517
+        },
+        "cytobridge_full - biolord": {
+          "mean": 0.055474537037037,
+          "ci_low": -0.0642065972222222,
+          "ci_high": 0.1788315972222222
+        },
+        "cytobridge_full - ridge": {
+          "mean": 0.0504513888888888,
+          "ci_low": -0.0658564814814814,
+          "ci_high": 0.1646828703703702
+        },
+        "cytobridge_full - contextmean": {
+          "mean": 0.0424074074074073,
+          "ci_low": -0.0893440393518518,
+          "ci_high": 0.1690396412037036
+        }
+      }
+    },
+    "Fig5_sciplex": {
+      "biolord": {
+        "mean_pearson": 0.1315183237461265,
+        "mean_spearman": 0.113156271692902,
+        "ddc": 0.4869328703703703
+      },
+      "chemcpa": {
+        "mean_pearson": 0.1398852314466125,
+        "mean_spearman": 0.1182351567084515,
+        "ddc": 0.503263888888889
+      },
+      "contextmean": {
+        "mean_pearson": 0.2358319566672708,
+        "mean_spearman": 0.2111551713619351,
+        "ddc": 0.5
+      },
+      "cytobridge_full": {
+        "mean_pearson": 0.0664953213563733,
+        "mean_spearman": 0.0285270606842034,
+        "ddc": 0.5424074074074074
+      },
+      "ridge": {
+        "mean_pearson": 0.2156382474875859,
+        "mean_spearman": 0.1912439346990254,
+        "ddc": 0.4919560185185185
+      },
+      "trained_random": {
+        "mean_pearson": -0.0059184950125034,
+        "mean_spearman": -0.0348995327386028,
+        "ddc": 0.5033217592592593
+      }
+    },
+    "Fig5_tahoe": {
+      "contextmean": {
+        "mean_pearson": 0.7938864287529095,
+        "mean_spearman": 0.780278143638611,
+        "ddc": 0.5
+      },
+      "cytobridge_full": {
+        "mean_pearson": 0.2006720226063269,
+        "mean_spearman": 0.2157129644916652,
+        "ddc": 0.4965934065934066
+      },
+      "random_token": {
+        "mean_pearson": 0.2073191344834873,
+        "mean_spearman": 0.2185867924677741,
+        "ddc": 0.4993406593406593
+      },
+      "ridge": {
+        "mean_pearson": 0.4697652471780738,
+        "mean_spearman": 0.4672198774470588,
+        "ddc": 0.4978021978021978
+      }
+    },
+    "Fig6": {
+      "main": {
+        "cytobridge_full": 0.4965934065934065,
+        "random_token": 0.4993406593406594,
+        "ridge": 0.4978021978021978,
+        "contextmean": 0.4999999999999999
+      },
+      "retained": {
+        "cytobridge_full": 0.4960439560439561,
+        "random_token": 0.5003296703296704,
+        "ridge": 0.492857142857143,
+        "contextmean": 0.4999999999999999
+      },
+      "per_drug_delta": {
+        "8-Hydroxyquinoline": 0.0015384615384614886,
+        "Aliskiren": -0.021538461538461506,
+        "Baicalin": -0.003076923076923088,
+        "Busulfan": -0.03846153846153849,
+        "Chlorhexidine (diacetate)": 0.004615384615384632,
+        "Fusidic acid": -0.01538461538461533,
+        "Gallic acid": -0.012307692307692353,
+        "Idarubicin (hydrochloride)": -0.004615384615384577,
+        "Larotrectinib": 0.0,
+        "Lenalidomide (hemihydrate)": 0.0046153846153846045,
+        "Quinestrol": 0.006153846153846176,
+        "Triamcinolone": 0.010769230769230698,
+        "Vilanterol": 0.004615384615384577,
+        "Vinblastine (sulfate)": 0.024615384615384595
+      }
+    },
+    "S1_Fig": {
+      "means": {
+        "cytobridge_full": 0.5389930555555555,
+        "random_token": 0.5004398148148148,
+        "chemcpa": 0.5007060185185185,
+        "biolord": 0.493125,
+        "ridge": 0.496875
+      },
+      "paired": [
+        {
+          "comparison": "cytobridge_full - random_token",
+          "mean": 0.0385532407407407,
+          "ci_low": -0.0353599537037036,
+          "ci_high": 0.130417824074074
+        },
+        {
+          "comparison": "cytobridge_full - chemcpa",
+          "mean": 0.038287037037037,
+          "ci_low": -0.0894829282407407,
+          "ci_high": 0.1601064814814814
+        },
+        {
+          "comparison": "cytobridge_full - biolord",
+          "mean": 0.0458680555555555,
+          "ci_low": -0.0690972222222222,
+          "ci_high": 0.1626467013888888
+        },
+        {
+          "comparison": "cytobridge_full - ridge",
+          "mean": 0.0421180555555555,
+          "ci_low": -0.0646328124999999,
+          "ci_high": 0.1434375
+        },
+        {
+          "comparison": "random_token - chemcpa",
+          "mean": -0.0002662037037037,
+          "ci_low": -0.1573755787037037,
+          "ci_high": 0.1557670717592592
+        },
+        {
+          "comparison": "random_token - biolord",
+          "mean": 0.0073148148148148,
+          "ci_low": -0.1466510416666666,
+          "ci_high": 0.1593564814814814
+        },
+        {
+          "comparison": "random_token - ridge",
+          "mean": 0.0035648148148148,
+          "ci_low": -0.1444563078703704,
+          "ci_high": 0.145521412037037
+        },
+        {
+          "comparison": "chemcpa - biolord",
+          "mean": 0.0075810185185185,
+          "ci_low": -0.0270717592592592,
+          "ci_high": 0.0475468749999999
+        },
+        {
+          "comparison": "chemcpa - ridge",
+          "mean": 0.0038310185185185,
+          "ci_low": -0.0561617476851851,
+          "ci_high": 0.0629560185185184
+        },
+        {
+          "comparison": "biolord - ridge",
+          "mean": -0.00375,
+          "ci_low": -0.0692144097222222,
+          "ci_high": 0.0568981481481481
+        }
+      ]
+    },
+    "S2_Fig": [
+      {
+        "comparison": "cytobridge_full - random_token",
+        "seed": 11,
+        "delta": 0.0240162037037037
+      },
+      {
+        "comparison": "cytobridge_full - random_token",
+        "seed": 23,
+        "delta": 0.0344907407407407
+      },
+      {
+        "comparison": "cytobridge_full - random_token",
+        "seed": 42,
+        "delta": 0.0462962962962962
+      },
+      {
+        "comparison": "cytobridge_full - random_token",
+        "seed": 67,
+        "delta": 0.0371527777777777
+      },
+      {
+        "comparison": "cytobridge_full - random_token",
+        "seed": 101,
+        "delta": 0.0508101851851852
+      },
+      {
+        "comparison": "cytobridge_full - chemcpa",
+        "seed": 11,
+        "delta": 0.0260416666666666
+      },
+      {
+        "comparison": "cytobridge_full - chemcpa",
+        "seed": 23,
+        "delta": 0.0381944444444444
+      },
+      {
+        "comparison": "cytobridge_full - chemcpa",
+        "seed": 42,
+        "delta": 0.0295717592592592
+      },
+      {
+        "comparison": "cytobridge_full - chemcpa",
+        "seed": 67,
+        "delta": 0.0473958333333333
+      },
+      {
+        "comparison": "cytobridge_full - chemcpa",
+        "seed": 101,
+        "delta": 0.0502314814814815
+      },
+      {
+        "comparison": "cytobridge_full - biolord",
+        "seed": 11,
+        "delta": 0.0438078703703703
+      },
+      {
+        "comparison": "cytobridge_full - biolord",
+        "seed": 23,
+        "delta": 0.0353587962962963
+      },
+      {
+        "comparison": "cytobridge_full - biolord",
+        "seed": 42,
+        "delta": 0.0412037037037037
+      },
+      {
+        "comparison": "cytobridge_full - biolord",
+        "seed": 67,
+        "delta": 0.0493055555555555
+      },
+      {
+        "comparison": "cytobridge_full - biolord",
+        "seed": 101,
+        "delta": 0.0596643518518518
+      },
+      {
+        "comparison": "random_token - chemcpa",
+        "seed": 11,
+        "delta": 0.0020254629629629
+      },
+      {
+        "comparison": "random_token - chemcpa",
+        "seed": 23,
+        "delta": 0.0037037037037037
+      },
+      {
+        "comparison": "random_token - chemcpa",
+        "seed": 42,
+        "delta": -0.016724537037037
+      },
+      {
+        "comparison": "random_token - chemcpa",
+        "seed": 67,
+        "delta": 0.0102430555555555
+      },
+      {
+        "comparison": "random_token - chemcpa",
+        "seed": 101,
+        "delta": -0.0005787037037037
+      },
+      {
+        "comparison": "random_token - biolord",
+        "seed": 11,
+        "delta": 0.0197916666666666
+      },
+      {
+        "comparison": "random_token - biolord",
+        "seed": 23,
+        "delta": 0.0008680555555555
+      },
+      {
+        "comparison": "random_token - biolord",
+        "seed": 42,
+        "delta": -0.0050925925925925
+      },
+      {
+        "comparison": "random_token - biolord",
+        "seed": 67,
+        "delta": 0.0121527777777777
+      },
+      {
+        "comparison": "random_token - biolord",
+        "seed": 101,
+        "delta": 0.0088541666666666
+      },
+      {
+        "comparison": "chemcpa - biolord",
+        "seed": 11,
+        "delta": 0.0177662037037037
+      },
+      {
+        "comparison": "chemcpa - biolord",
+        "seed": 23,
+        "delta": -0.0028356481481481
+      },
+      {
+        "comparison": "chemcpa - biolord",
+        "seed": 42,
+        "delta": 0.0116319444444444
+      },
+      {
+        "comparison": "chemcpa - biolord",
+        "seed": 67,
+        "delta": 0.0019097222222222
+      },
+      {
+        "comparison": "chemcpa - biolord",
+        "seed": 101,
+        "delta": 0.0094328703703703
+      }
+    ],
+    "S3_Fig": [
+      {
+        "model": "cytobridge_full",
+        "test_only": 0.5389930555555555,
+        "fit_candidate": 0.5971700840778461,
+        "seed_differences": [
+          0.06067575319087415,
+          0.050397604043437405,
+          0.04478272948535045,
+          0.06677368924092719,
+          0.06825536665086396
+        ]
+      },
+      {
+        "model": "random_token",
+        "test_only": 0.5004398148148147,
+        "fit_candidate": 0.49032257988071165,
+        "seed_differences": [
+          -0.010950533867200518,
+          -0.016015620031076927,
+          -0.0006298687036253581,
+          -0.019303745950251305,
+          -0.0036864061183616847
+        ]
+      },
+      {
+        "model": "chemcpa",
+        "test_only": 0.5007060185185185,
+        "fit_candidate": 0.5265884733248645,
+        "seed_differences": [
+          0.0125906331551493,
+          0.02016038712527285,
+          0.028379117983452717,
+          0.03207439324710826,
+          0.0362077425207466
+        ]
+      }
+    ],
+    "S4_Fig": {
+      "drug_order": [
+        "M344",
+        "CYC116",
+        "Givinostat (ITF2357)",
+        "Alendronate sodium trihydrate",
+        "SRT2104 (GSK2245840)",
+        "JNJ-26854165 (Serdemetan)",
+        "Tubastatin A HCl",
+        "Curcumin",
+        "FLLL32",
+        "GSK-LSD1 2HCl",
+        "Thalidomide",
+        "Azacitidine",
+        "SL-327",
+        "MK-0752",
+        "Resminostat",
+        "Andarine",
+        "Iniparib (BSI-201)",
+        "Aminoglutethimide",
+        "Busulfan",
+        "Lomustine",
+        "Tacedinaline (CI994)",
+        "PF-3845",
+        "Temsirolimus (CCI-779, NSC 683864)",
+        "(+)-JQ1"
+      ],
+      "means": {
+        "M344": {
+          "cytobridge_full": 0.8733333333333333,
+          "random_token": 0.36,
+          "chemcpa": 0.7933333333333333
+        },
+        "CYC116": {
+          "cytobridge_full": 0.7958333333333333,
+          "random_token": 0.8166666666666667,
+          "chemcpa": 0.3
+        },
+        "Givinostat (ITF2357)": {
+          "cytobridge_full": 0.78,
+          "random_token": 0.013333333333333319,
+          "chemcpa": 0.8800000000000001
+        },
+        "Alendronate sodium trihydrate": {
+          "cytobridge_full": 0.7555555555555555,
+          "random_token": 0.7777777777777777,
+          "chemcpa": 0.38888888888888884
+        },
+        "SRT2104 (GSK2245840)": {
+          "cytobridge_full": 0.725,
+          "random_token": 0.7,
+          "chemcpa": 0.24166666666666664
+        },
+        "JNJ-26854165 (Serdemetan)": {
+          "cytobridge_full": 0.7125,
+          "random_token": 0.6208333333333333,
+          "chemcpa": 0.7083333333333333
+        },
+        "Tubastatin A HCl": {
+          "cytobridge_full": 0.7000000000000001,
+          "random_token": 0.9600000000000002,
+          "chemcpa": 0.09333333333333332
+        },
+        "Curcumin": {
+          "cytobridge_full": 0.6416666666666667,
+          "random_token": 0.6125,
+          "chemcpa": 0.36666666666666664
+        },
+        "FLLL32": {
+          "cytobridge_full": 0.6333333333333333,
+          "random_token": 0.5583333333333333,
+          "chemcpa": 0.5
+        },
+        "GSK-LSD1 2HCl": {
+          "cytobridge_full": 0.5599999999999999,
+          "random_token": 0.72,
+          "chemcpa": 0.2133333333333333
+        },
+        "Thalidomide": {
+          "cytobridge_full": 0.5583333333333333,
+          "random_token": 0.4916666666666667,
+          "chemcpa": 0.4166666666666667
+        },
+        "Azacitidine": {
+          "cytobridge_full": 0.55,
+          "random_token": 0.5833333333333333,
+          "chemcpa": 0.475
+        },
+        "SL-327": {
+          "cytobridge_full": 0.5208333333333334,
+          "random_token": 0.5333333333333333,
+          "chemcpa": 0.65
+        },
+        "MK-0752": {
+          "cytobridge_full": 0.5,
+          "random_token": 0.4666666666666667,
+          "chemcpa": 0.4458333333333333
+        },
+        "Resminostat": {
+          "cytobridge_full": 0.4933333333333333,
+          "random_token": 0.32666666666666666,
+          "chemcpa": 0.6799999999999999
+        },
+        "Andarine": {
+          "cytobridge_full": 0.4666666666666666,
+          "random_token": 0.4666666666666666,
+          "chemcpa": 0.44444444444444436
+        },
+        "Iniparib (BSI-201)": {
+          "cytobridge_full": 0.4583333333333333,
+          "random_token": 0.41666666666666663,
+          "chemcpa": 0.3333333333333333
+        },
+        "Aminoglutethimide": {
+          "cytobridge_full": 0.42222222222222217,
+          "random_token": 0.3777777777777777,
+          "chemcpa": 0.48888888888888893
+        },
+        "Busulfan": {
+          "cytobridge_full": 0.3888888888888889,
+          "random_token": 0.4,
+          "chemcpa": 0.5888888888888888
+        },
+        "Lomustine": {
+          "cytobridge_full": 0.3875,
+          "random_token": 0.3875,
+          "chemcpa": 0.4208333333333333
+        },
+        "Tacedinaline (CI994)": {
+          "cytobridge_full": 0.3666666666666666,
+          "random_token": 0.6333333333333334,
+          "chemcpa": 0.3666666666666666
+        },
+        "PF-3845": {
+          "cytobridge_full": 0.32916666666666666,
+          "random_token": 0.33333333333333337,
+          "chemcpa": 0.4833333333333333
+        },
+        "Temsirolimus (CCI-779, NSC 683864)": {
+          "cytobridge_full": 0.1666666666666666,
+          "random_token": 0.17083333333333328,
+          "chemcpa": 0.7375
+        },
+        "(+)-JQ1": {
+          "cytobridge_full": 0.14999999999999997,
+          "random_token": 0.2833333333333333,
+          "chemcpa": 1.0
+        }
+      },
+      "contrasts": {
+        "M344": {
+          "mean": 0.07999999999999993,
+          "min": 0.033333333333333215,
+          "max": 0.1333333333333332
+        },
+        "CYC116": {
+          "mean": 0.4958333333333333,
+          "min": 0.43749999999999994,
+          "max": 0.5208333333333333
+        },
+        "Givinostat (ITF2357)": {
+          "mean": -0.10000000000000002,
+          "min": -0.23333333333333328,
+          "max": 0.10000000000000009
+        },
+        "Alendronate sodium trihydrate": {
+          "mean": 0.36666666666666664,
+          "min": 0.2777777777777778,
+          "max": 0.44444444444444436
+        },
+        "SRT2104 (GSK2245840)": {
+          "mean": 0.4833333333333334,
+          "min": 0.45833333333333337,
+          "max": 0.5000000000000001
+        },
+        "JNJ-26854165 (Serdemetan)": {
+          "mean": 0.004166666666666674,
+          "min": -0.08333333333333337,
+          "max": 0.125
+        },
+        "Tubastatin A HCl": {
+          "mean": 0.6066666666666667,
+          "min": 0.33333333333333337,
+          "max": 0.8666666666666668
+        },
+        "Curcumin": {
+          "mean": 0.275,
+          "min": 0.25,
+          "max": 0.3333333333333333
+        },
+        "FLLL32": {
+          "mean": 0.1333333333333333,
+          "min": 0.04166666666666663,
+          "max": 0.16666666666666663
+        },
+        "GSK-LSD1 2HCl": {
+          "mean": 0.34666666666666673,
+          "min": 0.2000000000000001,
+          "max": 0.46666666666666673
+        },
+        "Thalidomide": {
+          "mean": 0.14166666666666666,
+          "min": 0.10416666666666669,
+          "max": 0.20833333333333337
+        },
+        "Azacitidine": {
+          "mean": 0.07499999999999998,
+          "min": -0.04166666666666674,
+          "max": 0.20833333333333337
+        },
+        "SL-327": {
+          "mean": -0.12916666666666665,
+          "min": -0.22916666666666663,
+          "max": -0.10416666666666663
+        },
+        "MK-0752": {
+          "mean": 0.05416666666666668,
+          "min": -0.020833333333333315,
+          "max": 0.16666666666666669
+        },
+        "Resminostat": {
+          "mean": -0.18666666666666668,
+          "min": -0.36666666666666675,
+          "max": 0.0
+        },
+        "Andarine": {
+          "mean": 0.02222222222222229,
+          "min": -0.05555555555555547,
+          "max": 0.055555555555555636
+        },
+        "Iniparib (BSI-201)": {
+          "mean": 0.12500000000000003,
+          "min": 0.08333333333333337,
+          "max": 0.16666666666666669
+        },
+        "Aminoglutethimide": {
+          "mean": -0.06666666666666672,
+          "min": -0.11111111111111122,
+          "max": 0.0
+        },
+        "Busulfan": {
+          "mean": -0.19999999999999996,
+          "min": -0.22222222222222215,
+          "max": -0.16666666666666669
+        },
+        "Lomustine": {
+          "mean": -0.03333333333333331,
+          "min": -0.10416666666666663,
+          "max": 0.02083333333333337
+        },
+        "Tacedinaline (CI994)": {
+          "mean": 2.2204460492503132e-17,
+          "min": -0.0666666666666666,
+          "max": 0.033333333333333326
+        },
+        "PF-3845": {
+          "mean": -0.15416666666666665,
+          "min": -0.25,
+          "max": -0.10416666666666663
+        },
+        "Temsirolimus (CCI-779, NSC 683864)": {
+          "mean": -0.5708333333333334,
+          "min": -0.6041666666666667,
+          "max": -0.5208333333333334
+        },
+        "(+)-JQ1": {
+          "mean": -0.85,
+          "min": -0.875,
+          "max": -0.7916666666666667
+        }
+      }
+    }
+  },
+  "geometry": {
+    "Fig3": {
+      "canvas_inches": [
+        7.1,
+        3.25
+      ],
+      "outside_canvas_text": []
+    },
+    "Fig4": {
+      "canvas_inches": [
+        7.1,
+        4.65
+      ],
+      "outside_canvas_text": []
+    },
+    "Fig5": {
+      "canvas_inches": [
+        7.1,
+        5.0
+      ],
+      "outside_canvas_text": []
+    },
+    "Fig6": {
+      "canvas_inches": [
+        7.1,
+        5.9
+      ],
+      "outside_canvas_text": []
+    },
+    "S1_Fig": {
+      "canvas_inches": [
+        7.1,
+        4.05
+      ],
+      "outside_canvas_text": []
+    },
+    "S2_Fig": {
+      "canvas_inches": [
+        7.1,
+        3.0
+      ],
+      "outside_canvas_text": []
+    },
+    "S3_Fig": {
+      "canvas_inches": [
+        7.1,
+        3.2
+      ],
+      "outside_canvas_text": []
+    },
+    "S4_Fig": {
+      "canvas_inches": [
+        7.1,
+        6.6
+      ],
+      "outside_canvas_text": []
+    }
+  }
+}

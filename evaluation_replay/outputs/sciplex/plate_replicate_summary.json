@@ -6,12 +6,16 @@
   "n_drugs": 24,
   "n_items": 144,
   "n_pairs": 72,
-  "null_mean": 0.39785865162037043,
-  "null_sd": 0.018456521316117483,
+  "n_permutations": 2000,
+  "null_mean": 0.5000056423611111,
+  "null_method": "fixed cross-plate queries; target truth-label permutation within (plate, context)",
+  "null_sd": 0.02388419553323361,
   "p_positive": 0.0004997501249375312,
   "per_context": {
     "A549": 0.6902777777777778,
     "K562": 0.7517361111111112,
     "MCF7": 0.7675347222222223
-  }
+  },
+  "permutation_seed": 20260710,
+  "permutation_sha256": "c89cff288fbe156e05ba001c27bc907956a8078a7fc27760175d9cc33b584b05"
 }

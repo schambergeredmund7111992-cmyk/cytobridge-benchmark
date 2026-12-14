@@ -1,6 +1,6 @@
 # Data and Checkpoint Sources
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21912287.svg)](https://doi.org/10.5281/zenodo.21912287)
+Historical archive DOI: [10.5281/zenodo.21912287](https://doi.org/10.5281/zenodo.21912287)
 
 This repository contains only source code (~30K lines). Large binary files — datasets,
 pretrained checkpoints, cached embeddings, trained model weights, and experiment results —
@@ -8,9 +8,11 @@ are distributed via Google Drive and Zenodo.
 
 ## Current evaluation replay
 
-The current code, benchmark targets, frozen results and plotting sources are in [evaluation_replay/](evaluation_replay/). Three prediction downloads are available under [evaluation-replay-20261212](https://github.com/schambergeredmund7111992-cmyk/cytobridge-benchmark/releases/tag/evaluation-replay-20261212). Run `python run_all.py --out replayed` there after extracting the prediction assets. This covers the human-only six-model sci-Plex evaluation and the bounded four-model Tahoe check; it requires no GPU or retraining.
+The current code, benchmark targets, frozen results and plotting sources are in [evaluation_replay/](evaluation_replay/). The complete **S1-S4 Data** archives for the 14 December 2026 PLOS resubmission are provided in [evaluation-replay-20261214](https://github.com/schambergeredmund7111992-cmyk/cytobridge-benchmark/releases/tag/evaluation-replay-20261214). Extract all four archives into one directory and run `python run_all.py --out replayed`. This covers the human-only six-model sci-Plex evaluation and the bounded four-model Tahoe check; it requires no GPU or retraining.
 
-The older workflows and release_asoc/ below retain their historical protocols and results. They do not replace this version's protocol or numeric references.
+This release fixes the cross-plate negative control: cross-plate queries remain fixed while candidate truth labels are permuted within target plate/context. The observed repeat score remains 0.7365162037; the corrected null mean is 0.5000056424 (2,000 permutations, seed 20260710). It also includes the regression test and updated publication plotting sources. Earlier releases retain the previous control and should not be substituted for this version.
+
+The older workflows and release_asoc/ below retain historical protocols and results. They do not replace this version.
 
 ## Google Drive (recommended for large datasets)
 
@@ -27,7 +29,7 @@ All binary artifacts live in one shared folder:
 | `tahoe_expression_data.tar.gz` | Tahoe raw expression matrix | 173 MB |
 | `checkpoints.zip` | Trained model checkpoints | 2.43 GB |
 
-## Zenodo
+## Historical Zenodo snapshot
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21912287.svg)](https://doi.org/10.5281/zenodo.21912287)
 

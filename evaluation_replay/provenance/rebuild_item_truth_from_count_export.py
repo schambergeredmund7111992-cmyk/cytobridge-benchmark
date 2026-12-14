@@ -1,7 +1,7 @@
 from pathlib import Path
 import numpy as np,pandas as pd,json,hashlib
 root=Path('/root/sciplex_human_only_control_20261103/benchmark')
-out=Path('/root/evaluation_truth_audit_20261211');out.mkdir(exist_ok=True)
+out=Path('/root/submission_truth_audit_20261211');out.mkdir(exist_ok=True)
 m=pd.read_parquet(root/'test.parquet').reset_index(drop=True)
 treated=np.load(root/'test_treated_counts.npy',mmap_mode='r')
 ctrl=np.load(root/'test_truth_control_counts.npy',mmap_mode='r')

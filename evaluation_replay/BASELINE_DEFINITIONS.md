@@ -8,7 +8,7 @@ The old mixed-space **0.5153** and the new human-only **0.5000** are not conflic
 
 - **New 0.5000 = context-mean logFC baseline (human-only, 2,148 features).** It uses the mean of fit targets (train+val) per context as the same prediction vector for all items in that context; each context has only one unique prediction row, with no drug or plate information. 0.5000 is the single-fit baseline under the new human-only protocol.
 
-Therefore result summaries must name them separately; 0.5153 and 0.5000 must not be treated as two versions of the same Mean baseline. The old mixed-space 0.5153 may appear only in historical/sensitivity tables, labeled as the context-mean cell-embedding control.
+Therefore the main text and tables must name them separately; 0.5153 and 0.5000 must not be treated as two versions of the same Mean baseline. The old mixed-space 0.5153 may appear only in historical/sensitivity tables, labeled as the context-mean cell-embedding control.
 
 ## 2. Evidence chain for the old 0.5153
 

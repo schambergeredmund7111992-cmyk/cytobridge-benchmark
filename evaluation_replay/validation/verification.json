@@ -1,21 +1,15 @@
 {
-  "sciplex_summary_max_abs_difference": 0.0,
+  "sciplex_summary_max_abs_difference": 1.1102230246251565e-16,
   "sciplex_paired_summary_max_abs_difference": 0.0,
-  "sciplex_per_seed_max_abs_difference": 0.0,
+  "sciplex_per_seed_max_abs_difference": 2.220446049250313e-16,
   "sciplex_per_drug_max_abs_difference": 0.0,
   "sciplex_per_item_max_abs_difference": 0.0,
   "tahoe_summary_max_abs_difference": 0.0,
   "tahoe_paired_summary_max_abs_difference": 0.0,
-  "tahoe_per_seed_max_abs_difference": 0.0,
+  "tahoe_per_seed_max_abs_difference": 1.1102230246251565e-16,
   "tahoe_per_drug_max_abs_difference": 0.0,
   "tahoe_per_item_max_abs_difference": 0.0,
   "calibration_reproduced": true,
   "matched_correlation_reproduced": true,
-  "status": "PASS",
-  "scorer_property_checks": 7,
-  "independent_reference_rejection_checks": 2,
-  "plot_exports": 6,
-  "plot_export_runtime": "Python 3.11; Pillow 13",
-  "naming_check": "PASS",
-  "numeric_inputs_and_reference_outputs": "unchanged"
+  "status": "PASS"
 }

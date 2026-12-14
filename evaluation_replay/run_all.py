@@ -13,6 +13,7 @@ def run(arguments):
  subprocess.run([sys.executable,*map(str,arguments)],cwd=root,check=True)
 run([root/'tests/test_scorer.py'])
 run([root/'tests/test_item_reference.py'])
+run([root/'tests/test_replicate_control.py'])
 for ds in ['sciplex','tahoe']:
  d=out/ds;d.mkdir(exist_ok=True)
  run([root/'code/trained_stats_v2.py','--benchmark',root/'benchmark'/ds,'--pred-dir',root/'predictions'/ds,'--panels',root/'benchmark'/ds/'training_gene_panels.json','--out-prefix',d/'final','--n-perm','10000'])

@@ -14,6 +14,6 @@ keywords:
   - pathway gating
   - evaluation calibration
   - reproducible computation
-version: "2026.12.12"
-date-released: "2026-12-12"
+version: "2026.12.14"
+date-released: "2026-12-14"
 license: MIT

@@ -1,0 +1,22 @@
+{
+  "S1_Data.zip": {
+    "bytes": 5993685,
+    "md5": "ffc269f2a2c952a69940cc87c1439345",
+    "sha256": "2dbcdac1917a00b1f581ae1fd13dcd89ee3acbfaa94edb3f31e8d7fa8d387aef"
+  },
+  "S2_Data.zip": {
+    "bytes": 15706778,
+    "md5": "65d36e09591d15d29190b4acfcbd9277",
+    "sha256": "9a729d419f59d3fe14cd699db0934a518242c597e017690e72cd10f4422f7b74"
+  },
+  "S3_Data.zip": {
+    "bytes": 18164483,
+    "md5": "e65357c05a49f941dd67c2047840b207",
+    "sha256": "0f842fcae6f695471459f1e2908ff9b410e8eee486f3b328c622b9321345726d"
+  },
+  "S4_Data.zip": {
+    "bytes": 11642670,
+    "md5": "2a2272061aef6c702157f005bae929a3",
+    "sha256": "ff68665720c957b150fb7ca4697afeb3fed897a9efa83e2818d6ad7a10731d51"
+  }
+}

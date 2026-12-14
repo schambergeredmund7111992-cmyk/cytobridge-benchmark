@@ -42,9 +42,6 @@ baselines = [
     "scvi-tools>=1.1,<1.2",
     "cell-gears>=0.1.2",
 ]
-agent = [
-    "openai>=1.40.0",
-]
 dev = [
     "pytest>=8.0",
     "pytest-cov",
@@ -58,7 +55,7 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
-include = ["cytobridge*", "agent*", "data*", "eval*", "external*", "release*", "scripts*"]
+include = ["cytobridge*", "data*", "eval*", "external*", "release*", "scripts*"]
 
 [tool.ruff]
 line-length = 100

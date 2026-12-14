@@ -7,14 +7,12 @@ under its original license, citation policy, and terms of use.
 ## Models and Software
 
 - PyTorch, PyTorch Lightning, Transformers, scikit-learn, Hydra, Scanpy,
-  AnnData, gseapy, RDKit, Biopython, matplotlib, seaborn, and OpenAI's Python
-  SDK are used through package dependencies.
+  AnnData, gseapy, RDKit, Biopython, matplotlib, and seaborn are used through
+  package dependencies.
 - scGPT and MolFormer-compatible embeddings must be generated from separately
   obtained model weights or cached features.
 - GEARS integration is optional. If the `gears` package is unavailable, the
   baseline runner records a skipped baseline instead of fabricating results.
-- Open-source/OpenAI-compatible LLM providers supported by this code are Kimi,
-  DeepSeek, and local Qwen/vLLM endpoints.
 
 ## Data Resources
 

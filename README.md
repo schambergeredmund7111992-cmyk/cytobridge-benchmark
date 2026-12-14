@@ -12,6 +12,8 @@ in this repository; download links and setup steps are in [DATA_DOWNLOADS.md](DA
 
 ## Current evaluation replay
 
+The complete matching data/code archive is published as **Zenodo v8** at [10.5281/zenodo.25199279](https://doi.org/10.5281/zenodo.25199279). The GitHub replay files match its submitted S1 archive; the four archive checksums are recorded in `evaluation_replay/validation/submission_archive_manifest.json`.
+
 The current code, benchmark targets, frozen results and plotting sources are in [evaluation_replay/](evaluation_replay/). The complete **S1-S4 Data** archives for the 14 December 2026 PLOS resubmission are provided in [evaluation-replay-20261214](https://github.com/schambergeredmund7111992-cmyk/cytobridge-benchmark/releases/tag/evaluation-replay-20261214). Extract all four archives into one directory and run `python run_all.py --out replayed`. This covers the human-only six-model sci-Plex evaluation and the bounded four-model Tahoe check; it requires no GPU or retraining.
 
 This release fixes the cross-plate negative control: cross-plate queries remain fixed while candidate truth labels are permuted within target plate/context. The observed repeat score remains 0.7365162037; the corrected null mean is 0.5000056424 (2,000 permutations, seed 20260710). It also includes the regression test and updated publication plotting sources. Earlier releases retain the previous control and should not be substituted for this version.
